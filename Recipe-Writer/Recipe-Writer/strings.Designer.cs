@@ -876,6 +876,15 @@ namespace Recipe_Writer {
         }
         
         /// <summary>
+        ///   Recherche une chaîne localisée semblable à Delete.
+        /// </summary>
+        internal static string ToolStripMenuItemDeleteIngredient {
+            get {
+                return ResourceManager.GetString("ToolStripMenuItemDeleteIngredient", resourceCulture);
+            }
+        }
+        
+        /// <summary>
         ///   Recherche une chaîne localisée semblable à Delete selected ingredient from this recipe.
         /// </summary>
         internal static string ToolStripMenuItemDeleteSelectedIngredientFromThisRecipe {
@@ -971,6 +980,15 @@ namespace Recipe_Writer {
         internal static string ToolStripMenuItemPlanThisRecipeFor {
             get {
                 return ResourceManager.GetString("ToolStripMenuItemPlanThisRecipeFor", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Recherche une chaîne localisée semblable à Rename.
+        /// </summary>
+        internal static string ToolStripMenuItemRenameIngredient {
+            get {
+                return ResourceManager.GetString("ToolStripMenuItemRenameIngredient", resourceCulture);
             }
         }
         

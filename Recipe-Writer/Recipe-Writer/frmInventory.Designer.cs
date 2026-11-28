@@ -28,6 +28,7 @@
         /// </summary>
         private void InitializeComponent()
         {
+            this.components = new System.ComponentModel.Container();
             this.tabInventoryIngredients = new System.Windows.Forms.TabControl();
             this.tabPage1 = new System.Windows.Forms.TabPage();
             this.lblTypeIngredient2 = new System.Windows.Forms.Label();
@@ -59,6 +60,9 @@
             this.lblNbOfIngredientsStored = new System.Windows.Forms.Label();
             this.cmdAddNewIngredientIntoDB = new System.Windows.Forms.Button();
             this.cmdValidate = new System.Windows.Forms.Button();
+            this.cmsIngredient = new System.Windows.Forms.ContextMenuStrip(this.components);
+            this.mnuRenameIngredient = new System.Windows.Forms.ToolStripMenuItem();
+            this.mnuDeleteIngredient = new System.Windows.Forms.ToolStripMenuItem();
             this.tabInventoryIngredients.SuspendLayout();
             this.tabPage1.SuspendLayout();
             this.tabPage2.SuspendLayout();
@@ -69,6 +73,7 @@
             this.tabPage7.SuspendLayout();
             this.tabPage8.SuspendLayout();
             this.tabPage9.SuspendLayout();
+            this.cmsIngredient.SuspendLayout();
             this.SuspendLayout();
             // 
             // tabInventoryIngredients
@@ -397,6 +402,36 @@
             this.cmdValidate.UseVisualStyleBackColor = true;
             this.cmdValidate.Click += new System.EventHandler(this.cmdValidate_Click);
             // 
+            // cmsIngredient
+            // 
+            this.cmsIngredient.ImageScalingSize = new System.Drawing.Size(20, 20);
+            this.cmsIngredient.Items.AddRange(new System.Windows.Forms.ToolStripItem[] {
+            this.mnuRenameIngredient,
+            this.mnuDeleteIngredient});
+            this.cmsIngredient.Name = "cmsIngredient";
+            this.cmsIngredient.Size = new System.Drawing.Size(218, 80);
+            this.cmsIngredient.Opening += new System.ComponentModel.CancelEventHandler(this.cmsIngredient_Opening);
+            // 
+            // mnuRenameIngredient
+            // 
+            this.mnuRenameIngredient.BackgroundImage = global::Recipe_Writer.Properties.Resources.edit;
+            this.mnuRenameIngredient.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Zoom;
+            this.mnuRenameIngredient.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.mnuRenameIngredient.Name = "mnuRenameIngredient";
+            this.mnuRenameIngredient.Size = new System.Drawing.Size(217, 24);
+            this.mnuRenameIngredient.Text = "Edit ingredient name";
+            this.mnuRenameIngredient.Click += new System.EventHandler(this.mnuRenameIngredient_Click);
+            // 
+            // mnuDeleteIngredient
+            // 
+            this.mnuDeleteIngredient.BackgroundImage = global::Recipe_Writer.Properties.Resources.delete;
+            this.mnuDeleteIngredient.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Zoom;
+            this.mnuDeleteIngredient.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.mnuDeleteIngredient.Name = "mnuDeleteIngredient";
+            this.mnuDeleteIngredient.Size = new System.Drawing.Size(217, 24);
+            this.mnuDeleteIngredient.Text = "Delete ingredient";
+            this.mnuDeleteIngredient.Click += new System.EventHandler(this.mnuDeleteIngredient_Click);
+            // 
             // frmInventory
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(120F, 120F);
@@ -423,6 +458,7 @@
             this.tabPage7.ResumeLayout(false);
             this.tabPage8.ResumeLayout(false);
             this.tabPage9.ResumeLayout(false);
+            this.cmsIngredient.ResumeLayout(false);
             this.ResumeLayout(false);
 
         }
@@ -460,5 +496,8 @@
         private System.Windows.Forms.Label lblTypeIngredient12;
         private System.Windows.Forms.Label lblTypeIngredient11;
         private System.Windows.Forms.Button cmdAddNewIngredientIntoDB;
+        private System.Windows.Forms.ContextMenuStrip cmsIngredient;
+        private System.Windows.Forms.ToolStripMenuItem mnuRenameIngredient;
+        private System.Windows.Forms.ToolStripMenuItem mnuDeleteIngredient;
     }
 }

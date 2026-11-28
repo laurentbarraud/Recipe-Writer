@@ -1,13 +1,12 @@
 ﻿/// <file>frmInventory.cs</file>
 /// <author>Laurent Barraud</author>
-/// <version>1.2.1</version>
-/// <date>August, 4th 2026</date>
-/// 
+/// <version>1.2.2</version>
+/// <date>November 28th 2026</date>
+ 
 using System;
 using System.ComponentModel;
 using System.Drawing;
 using System.Linq;
-using System.Net.NetworkInformation;
 using System.Windows.Forms;
 
 namespace Recipe_Writer
@@ -16,6 +15,9 @@ namespace Recipe_Writer
     {
         // Declares the parent form to be able to access its controls
         public frmMain _frmMain;
+
+        // Ingredient currently selected in the context menu
+        private int _selectedIngredientId;
 
         // Constructor - Adds the parent form as parameter in the form constructor
         public frmInventory(frmMain parentMain)
@@ -50,6 +52,10 @@ namespace Recipe_Writer
             lblTypeIngredient11.Text = strings.lblTypeIngredient11;
             lblTypeIngredient12.Text = strings.lblTypeIngredient12;
             lblNbOfIngredientsStored.Text = strings.NbOfIngredientsStored;
+
+            // ToolStrip menu items
+            mnuRenameIngredient.Text = strings.ToolStripMenuItemRenameIngredient;
+            mnuDeleteIngredient.Text = strings.ToolStripMenuItemDeleteIngredient;
         }
 
         /// <summary>
@@ -200,6 +206,16 @@ namespace Recipe_Writer
                 lblIngredientName.Left = 0;
                 lblIngredientName.Top = 6;
                 lblIngredientName.Width = 170;
+                lblIngredientName.Tag = ingredient.Id;
+                lblIngredientName.ContextMenuStrip = cmsIngredient;
+
+                lblIngredientName.DoubleClick += (s, e) =>
+                {
+                    var formEditIngredientName =
+                        new frmEditIngredientName(this, ingredient.Id);
+
+                    formEditIngredientName.Show();
+                };
 
                 // Quantity numeric up-down
                 NumericUpDown nudIngredientQty = new NumericUpDown();
@@ -221,53 +237,11 @@ namespace Recipe_Writer
                 lblScale.Top = 6;
                 lblScale.Width = 35;
 
-                // Edit button
-                Button btnEdit = new Button();
-                btnEdit.Left = 270;
-                btnEdit.Top = 4;
-                btnEdit.Width = 22;
-                btnEdit.Height = 22;
-                btnEdit.Cursor = Cursors.Hand;
-                btnEdit.FlatStyle = FlatStyle.Flat;
-                btnEdit.FlatAppearance.BorderSize = 0;
-                btnEdit.BackgroundImage = Recipe_Writer.Properties.Resources.edit;
-                btnEdit.BackgroundImageLayout = ImageLayout.Zoom;
-
-                // Delete button
-                Button btnDelete = new Button();
-                btnDelete.Left = 295;
-                btnDelete.Top = 4;
-                btnDelete.Width = 22;
-                btnDelete.Height = 22;
-                btnDelete.Cursor = Cursors.Hand;
-                btnDelete.FlatStyle = FlatStyle.Flat;
-                btnDelete.FlatAppearance.BorderSize = 0;
-                btnDelete.BackgroundImage = Recipe_Writer.Properties.Resources.delete;
-                btnDelete.BackgroundImageLayout = ImageLayout.Zoom;
-
-                btnEdit.Click += (s, e) =>
-                {
-                    var formEditIngredientName = new frmEditIngredientName(this, ingredient.Id);
-                    formEditIngredientName.Show();
-                };
-
-                btnDelete.Click += (s, e) =>
-                {
-                    if (MessageBox.Show(strings.ConfirmDeleteIngredientFromDB, strings.ConfirmDeletion, MessageBoxButtons.YesNo,
-                        MessageBoxIcon.Question) == DialogResult.Yes)
-                    {
-                        _frmMain.dbConn.DeleteIngredientFromAllRecipesAndFromDB(ingredient.Id);
-                        RefreshInventory();
-                    }
-                };
-
                 // Adds controls to row
                 pnlRow.Controls.Add(lblIngredientName);
                 pnlRow.Controls.Add(nudIngredientQty);
                 pnlRow.Controls.Add(lblScale);
-                pnlRow.Controls.Add(btnEdit);
-                pnlRow.Controls.Add(btnDelete);
-
+           
                 // Adds row to panel
                 targetPanel.Controls.Add(pnlRow);
 
@@ -300,6 +274,45 @@ namespace Recipe_Writer
         private void cmdValidate_Click(object sender, EventArgs e)
         {
             this.Close();
+        }
+
+        private void cmsIngredient_Opening(object sender, CancelEventArgs e)
+        {
+            Control srcControl = cmsIngredient.SourceControl;
+
+            if (srcControl?.Tag != null)
+            {
+                _selectedIngredientId = (int)srcControl.Tag;
+            }
+        }
+
+        /// <summary>
+        /// Deletes the ingredient currently selected through the inventory
+        /// context menu after user confirmation, then refreshes the inventory.
+        /// </summary>
+        private void mnuDeleteIngredient_Click(object sender, EventArgs e)
+        {
+            if (MessageBox.Show(strings.ConfirmDeleteIngredientFromDB,
+                   strings.ConfirmDeletion,
+                   MessageBoxButtons.YesNo,
+                   MessageBoxIcon.Question) == DialogResult.Yes)
+            {
+                _frmMain.dbConn.DeleteIngredientFromAllRecipesAndFromDB(_selectedIngredientId);
+
+                RefreshInventory();
+            }
+        }
+
+        /// <summary>
+        /// Opens the ingredient renaming dialog for the ingredient currently
+        /// selected through the inventory context menu.
+        /// </summary>
+        private void mnuRenameIngredient_Click(object sender, EventArgs e)
+        {
+            var formEditIngredientName =
+                new frmEditIngredientName(this, _selectedIngredientId);
+
+            formEditIngredientName.Show();
         }
     }
 }

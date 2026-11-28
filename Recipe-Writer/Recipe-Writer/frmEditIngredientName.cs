@@ -1,7 +1,7 @@
 ﻿/// <file>frmEditIngredientName.cs</file>
 /// <author>Laurent Barraud</author>
-/// <version>1.2.1</version>
-/// <date>August, 4th 2026</date>
+/// <version>1.2.2</version>
+/// <date>November 28th 2026</date>
 
 using System;
 using System.Collections.Generic;
@@ -73,7 +73,7 @@ namespace Recipe_Writer
                 cmbTypesIngredientsListedInDB.SelectedIndex = readTypeId - 1;
             }
 
-            if (readTypeId > 0 && readTypeId <= cmbScaleIngredient.Items.Count)
+            if (readScaleId > 0 && readScaleId <= cmbScaleIngredient.Items.Count)
             {
                 cmbScaleIngredient.SelectedIndex = readScaleId - 1;
             }

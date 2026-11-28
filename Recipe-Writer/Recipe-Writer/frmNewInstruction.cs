@@ -1,7 +1,7 @@
 ﻿/// <file>frmNewInstruction.cs</file>
 /// <author>Laurent Barraud</author>
-/// <version>1.2.1</version>
-/// <date>August, 4th 2026</date>
+/// <version>1.2.2</version>
+/// <date>November 28th 2026</date>
 
 using System;
 using System.Windows.Forms;

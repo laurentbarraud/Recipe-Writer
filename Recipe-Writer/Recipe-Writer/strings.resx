@@ -452,4 +452,10 @@ for any improvement or bug report.</value>
   <data name="ToolStripMenuItemDecreaseInstructionFontSize" xml:space="preserve">
     <value>Decrease instruction text size</value>
   </data>
+  <data name="ToolStripMenuItemRenameIngredient" xml:space="preserve">
+    <value>Rename</value>
+  </data>
+  <data name="ToolStripMenuItemDeleteIngredient" xml:space="preserve">
+    <value>Delete</value>
+  </data>
 </root>

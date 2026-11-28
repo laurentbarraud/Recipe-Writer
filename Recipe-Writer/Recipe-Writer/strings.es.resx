@@ -452,4 +452,10 @@ o informe de errores.</value>
   <data name="ToolStripMenuItemDecreaseInstructionFontSize" xml:space="preserve">
     <value>Disminuir el tamaño de las instrucciones</value>
   </data>
+  <data name="ToolStripMenuItemRenameIngredient" xml:space="preserve">
+    <value>Renombrar</value>
+  </data>
+  <data name="ToolStripMenuItemDeleteIngredient" xml:space="preserve">
+    <value>Eliminar</value>
+  </data>
 </root>

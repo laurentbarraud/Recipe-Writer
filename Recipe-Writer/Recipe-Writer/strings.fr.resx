@@ -452,4 +452,10 @@ n’hésitez pas à me contacter.</value>
   <data name="ToolStripMenuItemDecreaseInstructionFontSize" xml:space="preserve">
     <value>Diminuer la taille des instructions</value>
   </data>
+  <data name="ToolStripMenuItemRenameIngredient" xml:space="preserve">
+    <value>Renommer</value>
+  </data>
+  <data name="ToolStripMenuItemDeleteIngredient" xml:space="preserve">
+    <value>Supprimer</value>
+  </data>
 </root>
