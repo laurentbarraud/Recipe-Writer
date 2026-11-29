@@ -1,7 +1,7 @@
 ﻿/// <file>frmAbout.cs</file>
 /// <author>Laurent Barraud</author>
 /// <version>1.2.2</version>
-/// <date>November 28th 2026</date>
+/// <date>November 29th 2026</date>
 
 
 using Recipe_Writer.Properties;

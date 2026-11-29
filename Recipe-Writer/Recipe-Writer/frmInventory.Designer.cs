@@ -369,7 +369,6 @@
             // 
             // cmdAddNewIngredientIntoDB
             // 
-            this.cmdAddNewIngredientIntoDB.BackgroundImage = global::Recipe_Writer.Properties.Resources.add_new_ingredient;
             this.cmdAddNewIngredientIntoDB.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Zoom;
             this.cmdAddNewIngredientIntoDB.Cursor = System.Windows.Forms.Cursors.Hand;
             this.cmdAddNewIngredientIntoDB.FlatAppearance.BorderSize = 0;
@@ -386,7 +385,6 @@
             // 
             // cmdValidate
             // 
-            this.cmdValidate.BackgroundImage = global::Recipe_Writer.Properties.Resources.validate;
             this.cmdValidate.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Zoom;
             this.cmdValidate.Cursor = System.Windows.Forms.Cursors.Hand;
             this.cmdValidate.DialogResult = System.Windows.Forms.DialogResult.Cancel;
@@ -409,13 +407,13 @@
             this.mnuRenameIngredient,
             this.mnuDeleteIngredient});
             this.cmsIngredient.Name = "cmsIngredient";
-            this.cmsIngredient.Size = new System.Drawing.Size(218, 80);
+            this.cmsIngredient.Size = new System.Drawing.Size(218, 52);
             this.cmsIngredient.Opening += new System.ComponentModel.CancelEventHandler(this.cmsIngredient_Opening);
             // 
             // mnuRenameIngredient
             // 
             this.mnuRenameIngredient.BackgroundImage = global::Recipe_Writer.Properties.Resources.edit;
-            this.mnuRenameIngredient.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Zoom;
+            this.mnuRenameIngredient.BackgroundImageLayout = System.Windows.Forms.ImageLayout.None;
             this.mnuRenameIngredient.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.mnuRenameIngredient.Name = "mnuRenameIngredient";
             this.mnuRenameIngredient.Size = new System.Drawing.Size(217, 24);
@@ -424,8 +422,8 @@
             // 
             // mnuDeleteIngredient
             // 
-            this.mnuDeleteIngredient.BackgroundImage = global::Recipe_Writer.Properties.Resources.delete;
-            this.mnuDeleteIngredient.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Zoom;
+            this.mnuDeleteIngredient.BackgroundImage = global::Recipe_Writer.Properties.Resources.delete_small;
+            this.mnuDeleteIngredient.BackgroundImageLayout = System.Windows.Forms.ImageLayout.None;
             this.mnuDeleteIngredient.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.mnuDeleteIngredient.Name = "mnuDeleteIngredient";
             this.mnuDeleteIngredient.Size = new System.Drawing.Size(217, 24);
