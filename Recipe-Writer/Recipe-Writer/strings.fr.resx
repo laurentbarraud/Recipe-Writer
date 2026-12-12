@@ -369,7 +369,7 @@ n’hésitez pas à me contacter.</value>
     <value>minutes</value>
   </data>
   <data name="LowBudget" xml:space="preserve">
-    <value>Pour petit budget</value>
+    <value>Petit budget</value>
   </data>
   <data name="EditRecipeBasicInfo" xml:space="preserve">
     <value>Modifier les informations de base de cette recette</value>
@@ -471,10 +471,10 @@ n’hésitez pas à me contacter.</value>
     <value>Ingrédient 3</value>
   </data>
   <data name="FilterRecipesForSmallBudget" xml:space="preserve">
-    <value>Recettes à petit budget</value>
+    <value>Petit budget</value>
   </data>
   <data name="FilterRecipesForThreeStars" xml:space="preserve">
-    <value>Recettes 3 étoiles</value>
+    <value>3 étoiles</value>
   </data>
   <data name="DataInsertionScriptNotFound" xml:space="preserve">
     <value>Script d’insertion des données introuvable.</value>

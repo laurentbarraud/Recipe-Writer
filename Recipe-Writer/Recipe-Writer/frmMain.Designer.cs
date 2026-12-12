@@ -384,31 +384,33 @@
             pnlSlideMenu.Controls.Add(cmdingredientSearch);
             pnlSlideMenu.Location = new Point(79, 100);
             pnlSlideMenu.Name = "pnlSlideMenu";
-            pnlSlideMenu.Size = new Size(17, 204);
+            pnlSlideMenu.Size = new Size(409, 204);
             pnlSlideMenu.TabIndex = 19;
             pnlSlideMenu.Visible = false;
             // 
             // chkFilterRecipesForThreeStars
             // 
+            chkFilterRecipesForThreeStars.AutoSize = true;
             chkFilterRecipesForThreeStars.CheckAlign = ContentAlignment.MiddleRight;
             chkFilterRecipesForThreeStars.Font = new Font("Microsoft Sans Serif", 7.8F);
             chkFilterRecipesForThreeStars.ImeMode = ImeMode.NoControl;
-            chkFilterRecipesForThreeStars.Location = new Point(204, 159);
+            chkFilterRecipesForThreeStars.Location = new Point(204, 158);
             chkFilterRecipesForThreeStars.Name = "chkFilterRecipesForThreeStars";
-            chkFilterRecipesForThreeStars.Size = new Size(92, 24);
+            chkFilterRecipesForThreeStars.Size = new Size(79, 20);
             chkFilterRecipesForThreeStars.TabIndex = 15;
             chkFilterRecipesForThreeStars.Text = "3 étoiles";
             chkFilterRecipesForThreeStars.UseVisualStyleBackColor = true;
             // 
             // chkFilterRecipesForSmallBudget
             // 
+            chkFilterRecipesForSmallBudget.AutoSize = true;
             chkFilterRecipesForSmallBudget.BackgroundImageLayout = ImageLayout.Zoom;
             chkFilterRecipesForSmallBudget.CheckAlign = ContentAlignment.MiddleRight;
             chkFilterRecipesForSmallBudget.Font = new Font("Microsoft Sans Serif", 7.8F);
             chkFilterRecipesForSmallBudget.ImeMode = ImeMode.NoControl;
             chkFilterRecipesForSmallBudget.Location = new Point(28, 159);
             chkFilterRecipesForSmallBudget.Name = "chkFilterRecipesForSmallBudget";
-            chkFilterRecipesForSmallBudget.Size = new Size(116, 24);
+            chkFilterRecipesForSmallBudget.Size = new Size(100, 20);
             chkFilterRecipesForSmallBudget.TabIndex = 14;
             chkFilterRecipesForSmallBudget.Text = "Petit budget";
             chkFilterRecipesForSmallBudget.UseVisualStyleBackColor = true;

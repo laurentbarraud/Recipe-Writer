@@ -369,7 +369,7 @@ for any improvement or bug report.</value>
     <value>minutes</value>
   </data>
   <data name="LowBudget" xml:space="preserve">
-    <value>Low budget</value>
+    <value>Budget-friendly</value>
   </data>
   <data name="EditRecipeBasicInfo" xml:space="preserve">
     <value>Edit basic information for this recipe</value>
@@ -471,10 +471,10 @@ for any improvement or bug report.</value>
     <value>Ingredient 3</value>
   </data>
   <data name="FilterRecipesForSmallBudget" xml:space="preserve">
-    <value>Budget-friendly recipes</value>
+    <value>Budget-friendly</value>
   </data>
   <data name="FilterRecipesForThreeStars" xml:space="preserve">
-    <value>3-star recipes</value>
+    <value>3-star</value>
   </data>
   <data name="DataInsertionScriptNotFound" xml:space="preserve">
     <value>Data insertion script not found.</value>

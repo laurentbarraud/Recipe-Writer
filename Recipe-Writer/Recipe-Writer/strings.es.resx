@@ -471,10 +471,10 @@ o informe de errores.</value>
     <value>Ingrediente 3</value>
   </data>
   <data name="FilterRecipesForSmallBudget" xml:space="preserve">
-    <value>Recetas económicas</value>
+    <value>Económicas</value>
   </data>
   <data name="FilterRecipesForThreeStars" xml:space="preserve">
-    <value>Recetas de 3 estrellas</value>
+    <value>3 estrellas</value>
   </data>
   <data name="DataInsertionScriptNotFound" xml:space="preserve">
     <value>No se encontró el script de inserción de datos.</value>

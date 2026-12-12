@@ -484,7 +484,7 @@ namespace Recipe_Writer {
         }
         
         /// <summary>
-        ///   Recherche une chaîne localisée semblable à Budget-friendly recipes.
+        ///   Recherche une chaîne localisée semblable à Budget-friendly.
         /// </summary>
         public static string FilterRecipesForSmallBudget {
             get {
@@ -493,7 +493,7 @@ namespace Recipe_Writer {
         }
         
         /// <summary>
-        ///   Recherche une chaîne localisée semblable à 3-star recipes.
+        ///   Recherche une chaîne localisée semblable à 3-star.
         /// </summary>
         public static string FilterRecipesForThreeStars {
             get {
@@ -696,7 +696,7 @@ namespace Recipe_Writer {
         }
         
         /// <summary>
-        ///   Recherche une chaîne localisée semblable à Low budget.
+        ///   Recherche une chaîne localisée semblable à Budget-friendly.
         /// </summary>
         public static string LowBudget {
             get {
