@@ -28,436 +28,436 @@
         /// </summary>
         private void InitializeComponent()
         {
-            this.components = new System.ComponentModel.Container();
-            this.tabInventoryIngredients = new System.Windows.Forms.TabControl();
-            this.tabPage1 = new System.Windows.Forms.TabPage();
-            this.lblTypeIngredient2 = new System.Windows.Forms.Label();
-            this.lblTypeIngredient1 = new System.Windows.Forms.Label();
-            this.pnlIngredientsType2 = new System.Windows.Forms.Panel();
-            this.pnlIngredientsType1 = new System.Windows.Forms.Panel();
-            this.tabPage2 = new System.Windows.Forms.TabPage();
-            this.lblTypeIngredient4 = new System.Windows.Forms.Label();
-            this.lblTypeIngredient3 = new System.Windows.Forms.Label();
-            this.pnlIngredientsType4 = new System.Windows.Forms.Panel();
-            this.pnlIngredientsType3 = new System.Windows.Forms.Panel();
-            this.tabPage3 = new System.Windows.Forms.TabPage();
-            this.pnlIngredientsType5 = new System.Windows.Forms.Panel();
-            this.tabPage4 = new System.Windows.Forms.TabPage();
-            this.pnlIngredientsType6 = new System.Windows.Forms.Panel();
-            this.tabPage5 = new System.Windows.Forms.TabPage();
-            this.pnlIngredientsType7 = new System.Windows.Forms.Panel();
-            this.tabPage6 = new System.Windows.Forms.TabPage();
-            this.pnlIngredientsType8 = new System.Windows.Forms.Panel();
-            this.tabPage7 = new System.Windows.Forms.TabPage();
-            this.pnlIngredientsType9 = new System.Windows.Forms.Panel();
-            this.tabPage8 = new System.Windows.Forms.TabPage();
-            this.pnlIngredientsType10 = new System.Windows.Forms.Panel();
-            this.tabPage9 = new System.Windows.Forms.TabPage();
-            this.lblTypeIngredient12 = new System.Windows.Forms.Label();
-            this.lblTypeIngredient11 = new System.Windows.Forms.Label();
-            this.pnlIngredientsType12 = new System.Windows.Forms.Panel();
-            this.pnlIngredientsType11 = new System.Windows.Forms.Panel();
-            this.lblNbOfIngredientsStored = new System.Windows.Forms.Label();
-            this.cmdAddNewIngredientIntoDB = new System.Windows.Forms.Button();
-            this.cmdValidate = new System.Windows.Forms.Button();
-            this.cmsIngredient = new System.Windows.Forms.ContextMenuStrip(this.components);
-            this.mnuRenameIngredient = new System.Windows.Forms.ToolStripMenuItem();
-            this.mnuDeleteIngredient = new System.Windows.Forms.ToolStripMenuItem();
-            this.tabInventoryIngredients.SuspendLayout();
-            this.tabPage1.SuspendLayout();
-            this.tabPage2.SuspendLayout();
-            this.tabPage3.SuspendLayout();
-            this.tabPage4.SuspendLayout();
-            this.tabPage5.SuspendLayout();
-            this.tabPage6.SuspendLayout();
-            this.tabPage7.SuspendLayout();
-            this.tabPage8.SuspendLayout();
-            this.tabPage9.SuspendLayout();
-            this.cmsIngredient.SuspendLayout();
-            this.SuspendLayout();
+            components = new System.ComponentModel.Container();
+            tabInventoryIngredients = new TabControl();
+            tabPage1 = new TabPage();
+            lblTypeIngredient2 = new Label();
+            lblTypeIngredient1 = new Label();
+            pnlIngredientsType2 = new Panel();
+            pnlIngredientsType1 = new Panel();
+            tabPage2 = new TabPage();
+            lblTypeIngredient4 = new Label();
+            lblTypeIngredient3 = new Label();
+            pnlIngredientsType4 = new Panel();
+            pnlIngredientsType3 = new Panel();
+            tabPage3 = new TabPage();
+            pnlIngredientsType5 = new Panel();
+            tabPage4 = new TabPage();
+            pnlIngredientsType6 = new Panel();
+            tabPage5 = new TabPage();
+            pnlIngredientsType7 = new Panel();
+            tabPage6 = new TabPage();
+            pnlIngredientsType8 = new Panel();
+            tabPage7 = new TabPage();
+            pnlIngredientsType9 = new Panel();
+            tabPage8 = new TabPage();
+            pnlIngredientsType10 = new Panel();
+            tabPage9 = new TabPage();
+            lblTypeIngredient12 = new Label();
+            lblTypeIngredient11 = new Label();
+            pnlIngredientsType12 = new Panel();
+            pnlIngredientsType11 = new Panel();
+            lblNbOfIngredientsStored = new Label();
+            cmdAddNewIngredientIntoDB = new Button();
+            cmdValidate = new Button();
+            cmsIngredient = new ContextMenuStrip(components);
+            mnuRenameIngredient = new ToolStripMenuItem();
+            mnuDeleteIngredient = new ToolStripMenuItem();
+            tabInventoryIngredients.SuspendLayout();
+            tabPage1.SuspendLayout();
+            tabPage2.SuspendLayout();
+            tabPage3.SuspendLayout();
+            tabPage4.SuspendLayout();
+            tabPage5.SuspendLayout();
+            tabPage6.SuspendLayout();
+            tabPage7.SuspendLayout();
+            tabPage8.SuspendLayout();
+            tabPage9.SuspendLayout();
+            cmsIngredient.SuspendLayout();
+            SuspendLayout();
             // 
             // tabInventoryIngredients
             // 
-            this.tabInventoryIngredients.Controls.Add(this.tabPage1);
-            this.tabInventoryIngredients.Controls.Add(this.tabPage2);
-            this.tabInventoryIngredients.Controls.Add(this.tabPage3);
-            this.tabInventoryIngredients.Controls.Add(this.tabPage4);
-            this.tabInventoryIngredients.Controls.Add(this.tabPage5);
-            this.tabInventoryIngredients.Controls.Add(this.tabPage6);
-            this.tabInventoryIngredients.Controls.Add(this.tabPage7);
-            this.tabInventoryIngredients.Controls.Add(this.tabPage8);
-            this.tabInventoryIngredients.Controls.Add(this.tabPage9);
-            this.tabInventoryIngredients.Location = new System.Drawing.Point(13, 13);
-            this.tabInventoryIngredients.Multiline = true;
-            this.tabInventoryIngredients.Name = "tabInventoryIngredients";
-            this.tabInventoryIngredients.SelectedIndex = 0;
-            this.tabInventoryIngredients.Size = new System.Drawing.Size(983, 416);
-            this.tabInventoryIngredients.TabIndex = 0;
+            tabInventoryIngredients.Controls.Add(tabPage1);
+            tabInventoryIngredients.Controls.Add(tabPage2);
+            tabInventoryIngredients.Controls.Add(tabPage3);
+            tabInventoryIngredients.Controls.Add(tabPage4);
+            tabInventoryIngredients.Controls.Add(tabPage5);
+            tabInventoryIngredients.Controls.Add(tabPage6);
+            tabInventoryIngredients.Controls.Add(tabPage7);
+            tabInventoryIngredients.Controls.Add(tabPage8);
+            tabInventoryIngredients.Controls.Add(tabPage9);
+            tabInventoryIngredients.Location = new Point(13, 13);
+            tabInventoryIngredients.Multiline = true;
+            tabInventoryIngredients.Name = "tabInventoryIngredients";
+            tabInventoryIngredients.SelectedIndex = 0;
+            tabInventoryIngredients.Size = new Size(983, 416);
+            tabInventoryIngredients.TabIndex = 0;
             // 
             // tabPage1
             // 
-            this.tabPage1.Controls.Add(this.lblTypeIngredient2);
-            this.tabPage1.Controls.Add(this.lblTypeIngredient1);
-            this.tabPage1.Controls.Add(this.pnlIngredientsType2);
-            this.tabPage1.Controls.Add(this.pnlIngredientsType1);
-            this.tabPage1.Location = new System.Drawing.Point(4, 46);
-            this.tabPage1.Name = "tabPage1";
-            this.tabPage1.Padding = new System.Windows.Forms.Padding(3);
-            this.tabPage1.Size = new System.Drawing.Size(975, 366);
-            this.tabPage1.TabIndex = 0;
-            this.tabPage1.Text = "Viandes/Poissons/Crustacés";
-            this.tabPage1.UseVisualStyleBackColor = true;
+            tabPage1.Controls.Add(lblTypeIngredient2);
+            tabPage1.Controls.Add(lblTypeIngredient1);
+            tabPage1.Controls.Add(pnlIngredientsType2);
+            tabPage1.Controls.Add(pnlIngredientsType1);
+            tabPage1.Location = new Point(4, 54);
+            tabPage1.Name = "tabPage1";
+            tabPage1.Padding = new Padding(3);
+            tabPage1.Size = new Size(975, 358);
+            tabPage1.TabIndex = 0;
+            tabPage1.Text = "Viandes/Poissons/Crustacés";
+            tabPage1.UseVisualStyleBackColor = true;
             // 
             // lblTypeIngredient2
             // 
-            this.lblTypeIngredient2.Font = new System.Drawing.Font("Microsoft Sans Serif", 10.2F);
-            this.lblTypeIngredient2.ImeMode = System.Windows.Forms.ImeMode.NoControl;
-            this.lblTypeIngredient2.Location = new System.Drawing.Point(511, 13);
-            this.lblTypeIngredient2.Name = "lblTypeIngredient2";
-            this.lblTypeIngredient2.Size = new System.Drawing.Size(458, 37);
-            this.lblTypeIngredient2.TabIndex = 2;
-            this.lblTypeIngredient2.Text = "Poissons et crustacés";
-            this.lblTypeIngredient2.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
+            lblTypeIngredient2.Font = new Font("Microsoft Sans Serif", 10.2F);
+            lblTypeIngredient2.ImeMode = ImeMode.NoControl;
+            lblTypeIngredient2.Location = new Point(511, 13);
+            lblTypeIngredient2.Name = "lblTypeIngredient2";
+            lblTypeIngredient2.Size = new Size(458, 37);
+            lblTypeIngredient2.TabIndex = 2;
+            lblTypeIngredient2.Text = "Poissons et crustacés";
+            lblTypeIngredient2.TextAlign = ContentAlignment.MiddleCenter;
             // 
             // lblTypeIngredient1
             // 
-            this.lblTypeIngredient1.Font = new System.Drawing.Font("Microsoft Sans Serif", 10.2F);
-            this.lblTypeIngredient1.ImeMode = System.Windows.Forms.ImeMode.NoControl;
-            this.lblTypeIngredient1.Location = new System.Drawing.Point(6, 13);
-            this.lblTypeIngredient1.Name = "lblTypeIngredient1";
-            this.lblTypeIngredient1.Size = new System.Drawing.Size(421, 37);
-            this.lblTypeIngredient1.TabIndex = 0;
-            this.lblTypeIngredient1.Text = "Viandes";
-            this.lblTypeIngredient1.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
+            lblTypeIngredient1.Font = new Font("Microsoft Sans Serif", 10.2F);
+            lblTypeIngredient1.ImeMode = ImeMode.NoControl;
+            lblTypeIngredient1.Location = new Point(6, 13);
+            lblTypeIngredient1.Name = "lblTypeIngredient1";
+            lblTypeIngredient1.Size = new Size(421, 37);
+            lblTypeIngredient1.TabIndex = 0;
+            lblTypeIngredient1.Text = "Viandes";
+            lblTypeIngredient1.TextAlign = ContentAlignment.MiddleCenter;
             // 
             // pnlIngredientsType2
             // 
-            this.pnlIngredientsType2.AutoScroll = true;
-            this.pnlIngredientsType2.Location = new System.Drawing.Point(511, 53);
-            this.pnlIngredientsType2.Name = "pnlIngredientsType2";
-            this.pnlIngredientsType2.Size = new System.Drawing.Size(458, 317);
-            this.pnlIngredientsType2.TabIndex = 3;
+            pnlIngredientsType2.AutoScroll = true;
+            pnlIngredientsType2.Location = new Point(511, 53);
+            pnlIngredientsType2.Name = "pnlIngredientsType2";
+            pnlIngredientsType2.Size = new Size(458, 317);
+            pnlIngredientsType2.TabIndex = 3;
             // 
             // pnlIngredientsType1
             // 
-            this.pnlIngredientsType1.AutoScroll = true;
-            this.pnlIngredientsType1.Location = new System.Drawing.Point(7, 50);
-            this.pnlIngredientsType1.Name = "pnlIngredientsType1";
-            this.pnlIngredientsType1.Size = new System.Drawing.Size(420, 317);
-            this.pnlIngredientsType1.TabIndex = 1;
+            pnlIngredientsType1.AutoScroll = true;
+            pnlIngredientsType1.Location = new Point(7, 50);
+            pnlIngredientsType1.Name = "pnlIngredientsType1";
+            pnlIngredientsType1.Size = new Size(420, 317);
+            pnlIngredientsType1.TabIndex = 1;
             // 
             // tabPage2
             // 
-            this.tabPage2.Controls.Add(this.lblTypeIngredient4);
-            this.tabPage2.Controls.Add(this.lblTypeIngredient3);
-            this.tabPage2.Controls.Add(this.pnlIngredientsType4);
-            this.tabPage2.Controls.Add(this.pnlIngredientsType3);
-            this.tabPage2.Location = new System.Drawing.Point(4, 46);
-            this.tabPage2.Name = "tabPage2";
-            this.tabPage2.Padding = new System.Windows.Forms.Padding(3);
-            this.tabPage2.Size = new System.Drawing.Size(975, 366);
-            this.tabPage2.TabIndex = 1;
-            this.tabPage2.Text = "Fruits/Légumes/Légumineuses/Champignons";
-            this.tabPage2.UseVisualStyleBackColor = true;
+            tabPage2.Controls.Add(lblTypeIngredient4);
+            tabPage2.Controls.Add(lblTypeIngredient3);
+            tabPage2.Controls.Add(pnlIngredientsType4);
+            tabPage2.Controls.Add(pnlIngredientsType3);
+            tabPage2.Location = new Point(4, 54);
+            tabPage2.Name = "tabPage2";
+            tabPage2.Padding = new Padding(3);
+            tabPage2.Size = new Size(975, 358);
+            tabPage2.TabIndex = 1;
+            tabPage2.Text = "Fruits/Légumes/Légumineuses/Champignons";
+            tabPage2.UseVisualStyleBackColor = true;
             // 
             // lblTypeIngredient4
             // 
-            this.lblTypeIngredient4.Font = new System.Drawing.Font("Microsoft Sans Serif", 10.2F);
-            this.lblTypeIngredient4.ImeMode = System.Windows.Forms.ImeMode.NoControl;
-            this.lblTypeIngredient4.Location = new System.Drawing.Point(518, 7);
-            this.lblTypeIngredient4.Name = "lblTypeIngredient4";
-            this.lblTypeIngredient4.Size = new System.Drawing.Size(457, 34);
-            this.lblTypeIngredient4.TabIndex = 9;
-            this.lblTypeIngredient4.Text = "Légumes légumineuses et champignons";
-            this.lblTypeIngredient4.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
+            lblTypeIngredient4.Font = new Font("Microsoft Sans Serif", 10.2F);
+            lblTypeIngredient4.ImeMode = ImeMode.NoControl;
+            lblTypeIngredient4.Location = new Point(518, 7);
+            lblTypeIngredient4.Name = "lblTypeIngredient4";
+            lblTypeIngredient4.Size = new Size(457, 34);
+            lblTypeIngredient4.TabIndex = 9;
+            lblTypeIngredient4.Text = "Légumes légumineuses et champignons";
+            lblTypeIngredient4.TextAlign = ContentAlignment.MiddleCenter;
             // 
             // lblTypeIngredient3
             // 
-            this.lblTypeIngredient3.Font = new System.Drawing.Font("Microsoft Sans Serif", 10.2F);
-            this.lblTypeIngredient3.ImeMode = System.Windows.Forms.ImeMode.NoControl;
-            this.lblTypeIngredient3.Location = new System.Drawing.Point(0, 7);
-            this.lblTypeIngredient3.Name = "lblTypeIngredient3";
-            this.lblTypeIngredient3.Size = new System.Drawing.Size(410, 34);
-            this.lblTypeIngredient3.TabIndex = 7;
-            this.lblTypeIngredient3.Text = "Fruits";
-            this.lblTypeIngredient3.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
+            lblTypeIngredient3.Font = new Font("Microsoft Sans Serif", 10.2F);
+            lblTypeIngredient3.ImeMode = ImeMode.NoControl;
+            lblTypeIngredient3.Location = new Point(0, 7);
+            lblTypeIngredient3.Name = "lblTypeIngredient3";
+            lblTypeIngredient3.Size = new Size(410, 34);
+            lblTypeIngredient3.TabIndex = 7;
+            lblTypeIngredient3.Text = "Fruits";
+            lblTypeIngredient3.TextAlign = ContentAlignment.MiddleCenter;
             // 
             // pnlIngredientsType4
             // 
-            this.pnlIngredientsType4.AutoScroll = true;
-            this.pnlIngredientsType4.Location = new System.Drawing.Point(518, 44);
-            this.pnlIngredientsType4.Name = "pnlIngredientsType4";
-            this.pnlIngredientsType4.Size = new System.Drawing.Size(457, 322);
-            this.pnlIngredientsType4.TabIndex = 10;
+            pnlIngredientsType4.AutoScroll = true;
+            pnlIngredientsType4.Location = new Point(518, 44);
+            pnlIngredientsType4.Name = "pnlIngredientsType4";
+            pnlIngredientsType4.Size = new Size(457, 322);
+            pnlIngredientsType4.TabIndex = 10;
             // 
             // pnlIngredientsType3
             // 
-            this.pnlIngredientsType3.AutoScroll = true;
-            this.pnlIngredientsType3.Location = new System.Drawing.Point(0, 44);
-            this.pnlIngredientsType3.Name = "pnlIngredientsType3";
-            this.pnlIngredientsType3.Size = new System.Drawing.Size(419, 326);
-            this.pnlIngredientsType3.TabIndex = 8;
+            pnlIngredientsType3.AutoScroll = true;
+            pnlIngredientsType3.Location = new Point(0, 44);
+            pnlIngredientsType3.Name = "pnlIngredientsType3";
+            pnlIngredientsType3.Size = new Size(419, 326);
+            pnlIngredientsType3.TabIndex = 8;
             // 
             // tabPage3
             // 
-            this.tabPage3.Controls.Add(this.pnlIngredientsType5);
-            this.tabPage3.Location = new System.Drawing.Point(4, 46);
-            this.tabPage3.Name = "tabPage3";
-            this.tabPage3.Size = new System.Drawing.Size(975, 366);
-            this.tabPage3.TabIndex = 2;
-            this.tabPage3.Text = "Produits laitiers/Oeufs";
-            this.tabPage3.UseVisualStyleBackColor = true;
+            tabPage3.Controls.Add(pnlIngredientsType5);
+            tabPage3.Location = new Point(4, 54);
+            tabPage3.Name = "tabPage3";
+            tabPage3.Size = new Size(975, 358);
+            tabPage3.TabIndex = 2;
+            tabPage3.Text = "Produits laitiers/Oeufs";
+            tabPage3.UseVisualStyleBackColor = true;
             // 
             // pnlIngredientsType5
             // 
-            this.pnlIngredientsType5.AutoScroll = true;
-            this.pnlIngredientsType5.Location = new System.Drawing.Point(237, 34);
-            this.pnlIngredientsType5.Name = "pnlIngredientsType5";
-            this.pnlIngredientsType5.Size = new System.Drawing.Size(455, 330);
-            this.pnlIngredientsType5.TabIndex = 11;
+            pnlIngredientsType5.AutoScroll = true;
+            pnlIngredientsType5.Location = new Point(237, 34);
+            pnlIngredientsType5.Name = "pnlIngredientsType5";
+            pnlIngredientsType5.Size = new Size(455, 330);
+            pnlIngredientsType5.TabIndex = 11;
             // 
             // tabPage4
             // 
-            this.tabPage4.Controls.Add(this.pnlIngredientsType6);
-            this.tabPage4.Location = new System.Drawing.Point(4, 46);
-            this.tabPage4.Name = "tabPage4";
-            this.tabPage4.Size = new System.Drawing.Size(975, 366);
-            this.tabPage4.TabIndex = 8;
-            this.tabPage4.Text = "Céréales/Féculents";
-            this.tabPage4.UseVisualStyleBackColor = true;
+            tabPage4.Controls.Add(pnlIngredientsType6);
+            tabPage4.Location = new Point(4, 54);
+            tabPage4.Name = "tabPage4";
+            tabPage4.Size = new Size(975, 358);
+            tabPage4.TabIndex = 8;
+            tabPage4.Text = "Céréales/Féculents";
+            tabPage4.UseVisualStyleBackColor = true;
             // 
             // pnlIngredientsType6
             // 
-            this.pnlIngredientsType6.AutoScroll = true;
-            this.pnlIngredientsType6.Location = new System.Drawing.Point(253, 34);
-            this.pnlIngredientsType6.Name = "pnlIngredientsType6";
-            this.pnlIngredientsType6.Size = new System.Drawing.Size(441, 329);
-            this.pnlIngredientsType6.TabIndex = 12;
+            pnlIngredientsType6.AutoScroll = true;
+            pnlIngredientsType6.Location = new Point(253, 34);
+            pnlIngredientsType6.Name = "pnlIngredientsType6";
+            pnlIngredientsType6.Size = new Size(441, 329);
+            pnlIngredientsType6.TabIndex = 12;
             // 
             // tabPage5
             // 
-            this.tabPage5.Controls.Add(this.pnlIngredientsType7);
-            this.tabPage5.Location = new System.Drawing.Point(4, 46);
-            this.tabPage5.Name = "tabPage5";
-            this.tabPage5.Size = new System.Drawing.Size(975, 366);
-            this.tabPage5.TabIndex = 3;
-            this.tabPage5.Text = "Épices/Herbes/Condiments";
-            this.tabPage5.UseVisualStyleBackColor = true;
+            tabPage5.Controls.Add(pnlIngredientsType7);
+            tabPage5.Location = new Point(4, 54);
+            tabPage5.Name = "tabPage5";
+            tabPage5.Size = new Size(975, 358);
+            tabPage5.TabIndex = 3;
+            tabPage5.Text = "Épices/Herbes/Condiments";
+            tabPage5.UseVisualStyleBackColor = true;
             // 
             // pnlIngredientsType7
             // 
-            this.pnlIngredientsType7.AutoScroll = true;
-            this.pnlIngredientsType7.Location = new System.Drawing.Point(252, 33);
-            this.pnlIngredientsType7.Name = "pnlIngredientsType7";
-            this.pnlIngredientsType7.Size = new System.Drawing.Size(435, 330);
-            this.pnlIngredientsType7.TabIndex = 13;
+            pnlIngredientsType7.AutoScroll = true;
+            pnlIngredientsType7.Location = new Point(252, 33);
+            pnlIngredientsType7.Name = "pnlIngredientsType7";
+            pnlIngredientsType7.Size = new Size(435, 330);
+            pnlIngredientsType7.TabIndex = 13;
             // 
             // tabPage6
             // 
-            this.tabPage6.Controls.Add(this.pnlIngredientsType8);
-            this.tabPage6.Location = new System.Drawing.Point(4, 46);
-            this.tabPage6.Name = "tabPage6";
-            this.tabPage6.Size = new System.Drawing.Size(975, 366);
-            this.tabPage6.TabIndex = 4;
-            this.tabPage6.Text = "Noix/Graines";
-            this.tabPage6.UseVisualStyleBackColor = true;
+            tabPage6.Controls.Add(pnlIngredientsType8);
+            tabPage6.Location = new Point(4, 54);
+            tabPage6.Name = "tabPage6";
+            tabPage6.Size = new Size(975, 358);
+            tabPage6.TabIndex = 4;
+            tabPage6.Text = "Noix/Graines";
+            tabPage6.UseVisualStyleBackColor = true;
             // 
             // pnlIngredientsType8
             // 
-            this.pnlIngredientsType8.AutoScroll = true;
-            this.pnlIngredientsType8.Location = new System.Drawing.Point(266, 33);
-            this.pnlIngredientsType8.Name = "pnlIngredientsType8";
-            this.pnlIngredientsType8.Size = new System.Drawing.Size(420, 330);
-            this.pnlIngredientsType8.TabIndex = 14;
+            pnlIngredientsType8.AutoScroll = true;
+            pnlIngredientsType8.Location = new Point(266, 33);
+            pnlIngredientsType8.Name = "pnlIngredientsType8";
+            pnlIngredientsType8.Size = new Size(420, 330);
+            pnlIngredientsType8.TabIndex = 14;
             // 
             // tabPage7
             // 
-            this.tabPage7.Controls.Add(this.pnlIngredientsType9);
-            this.tabPage7.Location = new System.Drawing.Point(4, 46);
-            this.tabPage7.Name = "tabPage7";
-            this.tabPage7.Size = new System.Drawing.Size(975, 366);
-            this.tabPage7.TabIndex = 7;
-            this.tabPage7.Text = "Huiles/Graisses";
-            this.tabPage7.UseVisualStyleBackColor = true;
+            tabPage7.Controls.Add(pnlIngredientsType9);
+            tabPage7.Location = new Point(4, 54);
+            tabPage7.Name = "tabPage7";
+            tabPage7.Size = new Size(975, 358);
+            tabPage7.TabIndex = 7;
+            tabPage7.Text = "Huiles/Graisses";
+            tabPage7.UseVisualStyleBackColor = true;
             // 
             // pnlIngredientsType9
             // 
-            this.pnlIngredientsType9.AutoScroll = true;
-            this.pnlIngredientsType9.Location = new System.Drawing.Point(264, 40);
-            this.pnlIngredientsType9.Name = "pnlIngredientsType9";
-            this.pnlIngredientsType9.Size = new System.Drawing.Size(428, 323);
-            this.pnlIngredientsType9.TabIndex = 15;
+            pnlIngredientsType9.AutoScroll = true;
+            pnlIngredientsType9.Location = new Point(264, 40);
+            pnlIngredientsType9.Name = "pnlIngredientsType9";
+            pnlIngredientsType9.Size = new Size(428, 323);
+            pnlIngredientsType9.TabIndex = 15;
             // 
             // tabPage8
             // 
-            this.tabPage8.Controls.Add(this.pnlIngredientsType10);
-            this.tabPage8.Location = new System.Drawing.Point(4, 46);
-            this.tabPage8.Name = "tabPage8";
-            this.tabPage8.Size = new System.Drawing.Size(975, 366);
-            this.tabPage8.TabIndex = 5;
-            this.tabPage8.Text = "Produits boulangerie/pâtisserie";
-            this.tabPage8.UseVisualStyleBackColor = true;
+            tabPage8.Controls.Add(pnlIngredientsType10);
+            tabPage8.Location = new Point(4, 54);
+            tabPage8.Name = "tabPage8";
+            tabPage8.Size = new Size(975, 358);
+            tabPage8.TabIndex = 5;
+            tabPage8.Text = "Produits boulangerie/pâtisserie";
+            tabPage8.UseVisualStyleBackColor = true;
             // 
             // pnlIngredientsType10
             // 
-            this.pnlIngredientsType10.AutoScroll = true;
-            this.pnlIngredientsType10.Location = new System.Drawing.Point(268, 40);
-            this.pnlIngredientsType10.Name = "pnlIngredientsType10";
-            this.pnlIngredientsType10.Size = new System.Drawing.Size(412, 323);
-            this.pnlIngredientsType10.TabIndex = 16;
+            pnlIngredientsType10.AutoScroll = true;
+            pnlIngredientsType10.Location = new Point(268, 40);
+            pnlIngredientsType10.Name = "pnlIngredientsType10";
+            pnlIngredientsType10.Size = new Size(412, 323);
+            pnlIngredientsType10.TabIndex = 16;
             // 
             // tabPage9
             // 
-            this.tabPage9.Controls.Add(this.lblTypeIngredient12);
-            this.tabPage9.Controls.Add(this.lblTypeIngredient11);
-            this.tabPage9.Controls.Add(this.pnlIngredientsType12);
-            this.tabPage9.Controls.Add(this.pnlIngredientsType11);
-            this.tabPage9.Location = new System.Drawing.Point(4, 46);
-            this.tabPage9.Name = "tabPage9";
-            this.tabPage9.Size = new System.Drawing.Size(975, 366);
-            this.tabPage9.TabIndex = 6;
-            this.tabPage9.Text = "Alcool/spiritueux/sauces/eau";
-            this.tabPage9.UseVisualStyleBackColor = true;
+            tabPage9.Controls.Add(lblTypeIngredient12);
+            tabPage9.Controls.Add(lblTypeIngredient11);
+            tabPage9.Controls.Add(pnlIngredientsType12);
+            tabPage9.Controls.Add(pnlIngredientsType11);
+            tabPage9.Location = new Point(4, 54);
+            tabPage9.Name = "tabPage9";
+            tabPage9.Size = new Size(975, 358);
+            tabPage9.TabIndex = 6;
+            tabPage9.Text = "Alcool/spiritueux/sauces/eau";
+            tabPage9.UseVisualStyleBackColor = true;
             // 
             // lblTypeIngredient12
             // 
-            this.lblTypeIngredient12.Font = new System.Drawing.Font("Microsoft Sans Serif", 10.2F);
-            this.lblTypeIngredient12.ImeMode = System.Windows.Forms.ImeMode.NoControl;
-            this.lblTypeIngredient12.Location = new System.Drawing.Point(528, 10);
-            this.lblTypeIngredient12.Name = "lblTypeIngredient12";
-            this.lblTypeIngredient12.Size = new System.Drawing.Size(444, 40);
-            this.lblTypeIngredient12.TabIndex = 19;
-            this.lblTypeIngredient12.Text = "Sauces et eau";
-            this.lblTypeIngredient12.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
+            lblTypeIngredient12.Font = new Font("Microsoft Sans Serif", 10.2F);
+            lblTypeIngredient12.ImeMode = ImeMode.NoControl;
+            lblTypeIngredient12.Location = new Point(528, 10);
+            lblTypeIngredient12.Name = "lblTypeIngredient12";
+            lblTypeIngredient12.Size = new Size(444, 40);
+            lblTypeIngredient12.TabIndex = 19;
+            lblTypeIngredient12.Text = "Sauces et eau";
+            lblTypeIngredient12.TextAlign = ContentAlignment.MiddleCenter;
             // 
             // lblTypeIngredient11
             // 
-            this.lblTypeIngredient11.Font = new System.Drawing.Font("Microsoft Sans Serif", 10.2F);
-            this.lblTypeIngredient11.ImeMode = System.Windows.Forms.ImeMode.NoControl;
-            this.lblTypeIngredient11.Location = new System.Drawing.Point(4, 10);
-            this.lblTypeIngredient11.Name = "lblTypeIngredient11";
-            this.lblTypeIngredient11.Size = new System.Drawing.Size(398, 40);
-            this.lblTypeIngredient11.TabIndex = 17;
-            this.lblTypeIngredient11.Text = "Alcool et spiritueux";
-            this.lblTypeIngredient11.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
+            lblTypeIngredient11.Font = new Font("Microsoft Sans Serif", 10.2F);
+            lblTypeIngredient11.ImeMode = ImeMode.NoControl;
+            lblTypeIngredient11.Location = new Point(4, 10);
+            lblTypeIngredient11.Name = "lblTypeIngredient11";
+            lblTypeIngredient11.Size = new Size(398, 40);
+            lblTypeIngredient11.TabIndex = 17;
+            lblTypeIngredient11.Text = "Alcool et spiritueux";
+            lblTypeIngredient11.TextAlign = ContentAlignment.MiddleCenter;
             // 
             // pnlIngredientsType12
             // 
-            this.pnlIngredientsType12.AutoScroll = true;
-            this.pnlIngredientsType12.Location = new System.Drawing.Point(528, 53);
-            this.pnlIngredientsType12.Name = "pnlIngredientsType12";
-            this.pnlIngredientsType12.Size = new System.Drawing.Size(444, 310);
-            this.pnlIngredientsType12.TabIndex = 20;
+            pnlIngredientsType12.AutoScroll = true;
+            pnlIngredientsType12.Location = new Point(528, 53);
+            pnlIngredientsType12.Name = "pnlIngredientsType12";
+            pnlIngredientsType12.Size = new Size(444, 310);
+            pnlIngredientsType12.TabIndex = 20;
             // 
             // pnlIngredientsType11
             // 
-            this.pnlIngredientsType11.AutoScroll = true;
-            this.pnlIngredientsType11.Location = new System.Drawing.Point(0, 53);
-            this.pnlIngredientsType11.Name = "pnlIngredientsType11";
-            this.pnlIngredientsType11.Size = new System.Drawing.Size(402, 310);
-            this.pnlIngredientsType11.TabIndex = 18;
+            pnlIngredientsType11.AutoScroll = true;
+            pnlIngredientsType11.Location = new Point(0, 53);
+            pnlIngredientsType11.Name = "pnlIngredientsType11";
+            pnlIngredientsType11.Size = new Size(402, 310);
+            pnlIngredientsType11.TabIndex = 18;
             // 
             // lblNbOfIngredientsStored
             // 
-            this.lblNbOfIngredientsStored.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F);
-            this.lblNbOfIngredientsStored.ImeMode = System.Windows.Forms.ImeMode.NoControl;
-            this.lblNbOfIngredientsStored.Location = new System.Drawing.Point(622, 450);
-            this.lblNbOfIngredientsStored.Name = "lblNbOfIngredientsStored";
-            this.lblNbOfIngredientsStored.Size = new System.Drawing.Size(269, 23);
-            this.lblNbOfIngredientsStored.TabIndex = 6;
-            this.lblNbOfIngredientsStored.Text = "Nombre d\'ingrédients stockés : ";
+            lblNbOfIngredientsStored.Font = new Font("Microsoft Sans Serif", 9F);
+            lblNbOfIngredientsStored.ImeMode = ImeMode.NoControl;
+            lblNbOfIngredientsStored.Location = new Point(622, 450);
+            lblNbOfIngredientsStored.Name = "lblNbOfIngredientsStored";
+            lblNbOfIngredientsStored.Size = new Size(269, 23);
+            lblNbOfIngredientsStored.TabIndex = 6;
+            lblNbOfIngredientsStored.Text = "Nombre d'ingrédients stockés : ";
             // 
             // cmdAddNewIngredientIntoDB
             // 
-            this.cmdAddNewIngredientIntoDB.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Zoom;
-            this.cmdAddNewIngredientIntoDB.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.cmdAddNewIngredientIntoDB.FlatAppearance.BorderSize = 0;
-            this.cmdAddNewIngredientIntoDB.FlatAppearance.MouseDownBackColor = System.Drawing.Color.Transparent;
-            this.cmdAddNewIngredientIntoDB.FlatAppearance.MouseOverBackColor = System.Drawing.Color.Transparent;
-            this.cmdAddNewIngredientIntoDB.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.cmdAddNewIngredientIntoDB.ImeMode = System.Windows.Forms.ImeMode.NoControl;
-            this.cmdAddNewIngredientIntoDB.Location = new System.Drawing.Point(432, 444);
-            this.cmdAddNewIngredientIntoDB.Name = "cmdAddNewIngredientIntoDB";
-            this.cmdAddNewIngredientIntoDB.Size = new System.Drawing.Size(44, 35);
-            this.cmdAddNewIngredientIntoDB.TabIndex = 4;
-            this.cmdAddNewIngredientIntoDB.UseVisualStyleBackColor = true;
-            this.cmdAddNewIngredientIntoDB.Click += new System.EventHandler(this.cmdAddNewIngredientIntoDB_Click);
+            cmdAddNewIngredientIntoDB.BackgroundImage = Resources.add_new_ingredient_into_db;
+            cmdAddNewIngredientIntoDB.BackgroundImageLayout = ImageLayout.Zoom;
+            cmdAddNewIngredientIntoDB.Cursor = Cursors.Hand;
+            cmdAddNewIngredientIntoDB.FlatAppearance.BorderSize = 0;
+            cmdAddNewIngredientIntoDB.FlatAppearance.MouseDownBackColor = Color.Transparent;
+            cmdAddNewIngredientIntoDB.FlatAppearance.MouseOverBackColor = Color.Transparent;
+            cmdAddNewIngredientIntoDB.FlatStyle = FlatStyle.Flat;
+            cmdAddNewIngredientIntoDB.ImeMode = ImeMode.NoControl;
+            cmdAddNewIngredientIntoDB.Location = new Point(432, 444);
+            cmdAddNewIngredientIntoDB.Name = "cmdAddNewIngredientIntoDB";
+            cmdAddNewIngredientIntoDB.Size = new Size(44, 35);
+            cmdAddNewIngredientIntoDB.TabIndex = 4;
+            cmdAddNewIngredientIntoDB.UseVisualStyleBackColor = true;
+            cmdAddNewIngredientIntoDB.Click += cmdAddNewIngredientIntoDB_Click;
             // 
             // cmdValidate
             // 
-            this.cmdValidate.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Zoom;
-            this.cmdValidate.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.cmdValidate.DialogResult = System.Windows.Forms.DialogResult.Cancel;
-            this.cmdValidate.FlatAppearance.BorderSize = 0;
-            this.cmdValidate.FlatAppearance.MouseDownBackColor = System.Drawing.Color.Transparent;
-            this.cmdValidate.FlatAppearance.MouseOverBackColor = System.Drawing.Color.Transparent;
-            this.cmdValidate.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.cmdValidate.ImeMode = System.Windows.Forms.ImeMode.NoControl;
-            this.cmdValidate.Location = new System.Drawing.Point(487, 445);
-            this.cmdValidate.Name = "cmdValidate";
-            this.cmdValidate.Size = new System.Drawing.Size(44, 35);
-            this.cmdValidate.TabIndex = 5;
-            this.cmdValidate.UseVisualStyleBackColor = true;
-            this.cmdValidate.Click += new System.EventHandler(this.cmdValidate_Click);
+            cmdValidate.BackgroundImage = Resources.validate;
+            cmdValidate.BackgroundImageLayout = ImageLayout.Zoom;
+            cmdValidate.Cursor = Cursors.Hand;
+            cmdValidate.DialogResult = DialogResult.Cancel;
+            cmdValidate.FlatAppearance.BorderSize = 0;
+            cmdValidate.FlatAppearance.MouseDownBackColor = Color.Transparent;
+            cmdValidate.FlatAppearance.MouseOverBackColor = Color.Transparent;
+            cmdValidate.FlatStyle = FlatStyle.Flat;
+            cmdValidate.ImeMode = ImeMode.NoControl;
+            cmdValidate.Location = new Point(487, 445);
+            cmdValidate.Name = "cmdValidate";
+            cmdValidate.Size = new Size(44, 35);
+            cmdValidate.TabIndex = 5;
+            cmdValidate.UseVisualStyleBackColor = true;
+            cmdValidate.Click += cmdValidate_Click;
             // 
             // cmsIngredient
             // 
-            this.cmsIngredient.ImageScalingSize = new System.Drawing.Size(20, 20);
-            this.cmsIngredient.Items.AddRange(new System.Windows.Forms.ToolStripItem[] {
-            this.mnuRenameIngredient,
-            this.mnuDeleteIngredient});
-            this.cmsIngredient.Name = "cmsIngredient";
-            this.cmsIngredient.Size = new System.Drawing.Size(218, 52);
-            this.cmsIngredient.Opening += new System.ComponentModel.CancelEventHandler(this.cmsIngredient_Opening);
+            cmsIngredient.ImageScalingSize = new Size(20, 20);
+            cmsIngredient.Items.AddRange(new ToolStripItem[] { mnuRenameIngredient, mnuDeleteIngredient });
+            cmsIngredient.Name = "cmsIngredient";
+            cmsIngredient.Size = new Size(218, 52);
+            cmsIngredient.Opening += cmsIngredient_Opening;
             // 
             // mnuRenameIngredient
             // 
-            this.mnuRenameIngredient.BackgroundImage = global::Recipe_Writer.Properties.Resources.edit;
-            this.mnuRenameIngredient.BackgroundImageLayout = System.Windows.Forms.ImageLayout.None;
-            this.mnuRenameIngredient.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.mnuRenameIngredient.Name = "mnuRenameIngredient";
-            this.mnuRenameIngredient.Size = new System.Drawing.Size(217, 24);
-            this.mnuRenameIngredient.Text = "Edit ingredient name";
-            this.mnuRenameIngredient.Click += new System.EventHandler(this.mnuRenameIngredient_Click);
+            mnuRenameIngredient.BackgroundImage = Resources.edit;
+            mnuRenameIngredient.BackgroundImageLayout = ImageLayout.None;
+            mnuRenameIngredient.ImageAlign = ContentAlignment.MiddleLeft;
+            mnuRenameIngredient.Name = "mnuRenameIngredient";
+            mnuRenameIngredient.Size = new Size(217, 24);
+            mnuRenameIngredient.Text = "Edit ingredient name";
+            mnuRenameIngredient.Click += mnuRenameIngredient_Click;
             // 
             // mnuDeleteIngredient
             // 
-            this.mnuDeleteIngredient.BackgroundImage = global::Recipe_Writer.Properties.Resources.delete_small;
-            this.mnuDeleteIngredient.BackgroundImageLayout = System.Windows.Forms.ImageLayout.None;
-            this.mnuDeleteIngredient.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.mnuDeleteIngredient.Name = "mnuDeleteIngredient";
-            this.mnuDeleteIngredient.Size = new System.Drawing.Size(217, 24);
-            this.mnuDeleteIngredient.Text = "Delete ingredient";
-            this.mnuDeleteIngredient.Click += new System.EventHandler(this.mnuDeleteIngredient_Click);
+            mnuDeleteIngredient.BackgroundImage = Resources.delete_small;
+            mnuDeleteIngredient.BackgroundImageLayout = ImageLayout.None;
+            mnuDeleteIngredient.ImageAlign = ContentAlignment.MiddleLeft;
+            mnuDeleteIngredient.Name = "mnuDeleteIngredient";
+            mnuDeleteIngredient.Size = new Size(217, 24);
+            mnuDeleteIngredient.Text = "Delete ingredient";
+            mnuDeleteIngredient.Click += mnuDeleteIngredient_Click;
             // 
             // frmInventory
             // 
-            this.AutoScaleDimensions = new System.Drawing.SizeF(120F, 120F);
-            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Dpi;
-            this.ClientSize = new System.Drawing.Size(1008, 486);
-            this.Controls.Add(this.cmdAddNewIngredientIntoDB);
-            this.Controls.Add(this.lblNbOfIngredientsStored);
-            this.Controls.Add(this.tabInventoryIngredients);
-            this.Controls.Add(this.cmdValidate);
-            this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedToolWindow;
-            this.MaximizeBox = false;
-            this.MinimizeBox = false;
-            this.Name = "frmInventory";
-            this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
-            this.Text = "Inventaire des ingrédients";
-            this.Load += new System.EventHandler(this.frmInventory_Load);
-            this.tabInventoryIngredients.ResumeLayout(false);
-            this.tabPage1.ResumeLayout(false);
-            this.tabPage2.ResumeLayout(false);
-            this.tabPage3.ResumeLayout(false);
-            this.tabPage4.ResumeLayout(false);
-            this.tabPage5.ResumeLayout(false);
-            this.tabPage6.ResumeLayout(false);
-            this.tabPage7.ResumeLayout(false);
-            this.tabPage8.ResumeLayout(false);
-            this.tabPage9.ResumeLayout(false);
-            this.cmsIngredient.ResumeLayout(false);
-            this.ResumeLayout(false);
+            AutoScaleDimensions = new SizeF(120F, 120F);
+            AutoScaleMode = AutoScaleMode.Dpi;
+            ClientSize = new Size(1008, 486);
+            Controls.Add(cmdAddNewIngredientIntoDB);
+            Controls.Add(lblNbOfIngredientsStored);
+            Controls.Add(tabInventoryIngredients);
+            Controls.Add(cmdValidate);
+            FormBorderStyle = FormBorderStyle.FixedToolWindow;
+            MaximizeBox = false;
+            MinimizeBox = false;
+            Name = "frmInventory";
+            StartPosition = FormStartPosition.CenterScreen;
+            Text = "Inventaire des ingrédients";
+            Load += frmInventory_Load;
+            tabInventoryIngredients.ResumeLayout(false);
+            tabPage1.ResumeLayout(false);
+            tabPage2.ResumeLayout(false);
+            tabPage3.ResumeLayout(false);
+            tabPage4.ResumeLayout(false);
+            tabPage5.ResumeLayout(false);
+            tabPage6.ResumeLayout(false);
+            tabPage7.ResumeLayout(false);
+            tabPage8.ResumeLayout(false);
+            tabPage9.ResumeLayout(false);
+            cmsIngredient.ResumeLayout(false);
+            ResumeLayout(false);
 
         }
 

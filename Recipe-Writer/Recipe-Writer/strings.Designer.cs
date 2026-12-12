@@ -22,7 +22,7 @@ namespace Recipe_Writer {
     [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Resources.Tools.StronglyTypedResourceBuilder", "17.0.0.0")]
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
     [global::System.Runtime.CompilerServices.CompilerGeneratedAttribute()]
-    internal class strings {
+    public class strings {
         
         private static global::System.Resources.ResourceManager resourceMan;
         
@@ -36,7 +36,7 @@ namespace Recipe_Writer {
         ///   Retourne l'instance ResourceManager mise en cache utilisée par cette classe.
         /// </summary>
         [global::System.ComponentModel.EditorBrowsableAttribute(global::System.ComponentModel.EditorBrowsableState.Advanced)]
-        internal static global::System.Resources.ResourceManager ResourceManager {
+        public static global::System.Resources.ResourceManager ResourceManager {
             get {
                 if (object.ReferenceEquals(resourceMan, null)) {
                     global::System.Resources.ResourceManager temp = new global::System.Resources.ResourceManager("Recipe_Writer.strings", typeof(strings).Assembly);
@@ -51,7 +51,7 @@ namespace Recipe_Writer {
         ///   les recherches de ressources à l'aide de cette classe de ressource fortement typée.
         /// </summary>
         [global::System.ComponentModel.EditorBrowsableAttribute(global::System.ComponentModel.EditorBrowsableState.Advanced)]
-        internal static global::System.Globalization.CultureInfo Culture {
+        public static global::System.Globalization.CultureInfo Culture {
             get {
                 return resourceCulture;
             }
@@ -63,7 +63,7 @@ namespace Recipe_Writer {
         /// <summary>
         ///   Recherche une chaîne localisée semblable à Add new ingredient to the database.
         /// </summary>
-        internal static string AddNewIngredientToBase {
+        public static string AddNewIngredientToBase {
             get {
                 return ResourceManager.GetString("AddNewIngredientToBase", resourceCulture);
             }
@@ -72,7 +72,7 @@ namespace Recipe_Writer {
         /// <summary>
         ///   Recherche une chaîne localisée semblable à Add new ingredient to this recipe.
         /// </summary>
-        internal static string AddNewIngredientToRecipe {
+        public static string AddNewIngredientToRecipe {
             get {
                 return ResourceManager.GetString("AddNewIngredientToRecipe", resourceCulture);
             }
@@ -81,7 +81,7 @@ namespace Recipe_Writer {
         /// <summary>
         ///   Recherche une chaîne localisée semblable à Add a new instruction to this recipe.
         /// </summary>
-        internal static string AddNewInstructionToThisRecipe {
+        public static string AddNewInstructionToThisRecipe {
             get {
                 return ResourceManager.GetString("AddNewInstructionToThisRecipe", resourceCulture);
             }
@@ -90,7 +90,7 @@ namespace Recipe_Writer {
         /// <summary>
         ///   Recherche une chaîne localisée semblable à Application language.
         /// </summary>
-        internal static string AppLanguage {
+        public static string AppLanguage {
             get {
                 return ResourceManager.GetString("AppLanguage", resourceCulture);
             }
@@ -99,7 +99,7 @@ namespace Recipe_Writer {
         /// <summary>
         ///   Recherche une chaîne localisée semblable à The base will be rebuilt..
         /// </summary>
-        internal static string BaseWillBeRebuilt {
+        public static string BaseWillBeRebuilt {
             get {
                 return ResourceManager.GetString("BaseWillBeRebuilt", resourceCulture);
             }
@@ -108,7 +108,7 @@ namespace Recipe_Writer {
         /// <summary>
         ///   Recherche une chaîne localisée semblable à Completion time :.
         /// </summary>
-        internal static string CompletionTime {
+        public static string CompletionTime {
             get {
                 return ResourceManager.GetString("CompletionTime", resourceCulture);
             }
@@ -117,7 +117,7 @@ namespace Recipe_Writer {
         /// <summary>
         ///   Recherche une chaîne localisée semblable à Really delete the displayed recipe?.
         /// </summary>
-        internal static string ConfirmDeleteDisplayedRecipeFromDB {
+        public static string ConfirmDeleteDisplayedRecipeFromDB {
             get {
                 return ResourceManager.GetString("ConfirmDeleteDisplayedRecipeFromDB", resourceCulture);
             }
@@ -126,7 +126,7 @@ namespace Recipe_Writer {
         /// <summary>
         ///   Recherche une chaîne localisée semblable à Remove this ingredient definitely ?.
         /// </summary>
-        internal static string ConfirmDeleteIngredientFromDB {
+        public static string ConfirmDeleteIngredientFromDB {
             get {
                 return ResourceManager.GetString("ConfirmDeleteIngredientFromDB", resourceCulture);
             }
@@ -135,7 +135,7 @@ namespace Recipe_Writer {
         /// <summary>
         ///   Recherche une chaîne localisée semblable à Really delete the instruction ?.
         /// </summary>
-        internal static string ConfirmDeleteInstruction {
+        public static string ConfirmDeleteInstruction {
             get {
                 return ResourceManager.GetString("ConfirmDeleteInstruction", resourceCulture);
             }
@@ -144,7 +144,7 @@ namespace Recipe_Writer {
         /// <summary>
         ///   Recherche une chaîne localisée semblable à Confirm deletion.
         /// </summary>
-        internal static string ConfirmDeletion {
+        public static string ConfirmDeletion {
             get {
                 return ResourceManager.GetString("ConfirmDeletion", resourceCulture);
             }
@@ -153,16 +153,34 @@ namespace Recipe_Writer {
         /// <summary>
         ///   Recherche une chaîne localisée semblable à Keep the old image file ?.
         /// </summary>
-        internal static string ConfirmKeepOldImageFile {
+        public static string ConfirmKeepOldImageFile {
             get {
                 return ResourceManager.GetString("ConfirmKeepOldImageFile", resourceCulture);
             }
         }
         
         /// <summary>
+        ///   Recherche une chaîne localisée semblable à Database integrity check failed: {0}.
+        /// </summary>
+        public static string DatabaseIntegrityCheckFailed {
+            get {
+                return ResourceManager.GetString("DatabaseIntegrityCheckFailed", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Recherche une chaîne localisée semblable à Data insertion script not found..
+        /// </summary>
+        public static string DataInsertionScriptNotFound {
+            get {
+                return ResourceManager.GetString("DataInsertionScriptNotFound", resourceCulture);
+            }
+        }
+        
+        /// <summary>
         ///   Recherche une chaîne localisée semblable à Database file not found..
         /// </summary>
-        internal static string DBfileNotFound {
+        public static string DBfileNotFound {
             get {
                 return ResourceManager.GetString("DBfileNotFound", resourceCulture);
             }
@@ -171,7 +189,7 @@ namespace Recipe_Writer {
         /// <summary>
         ///   Recherche une chaîne localisée semblable à The database will be built with the initial data..
         /// </summary>
-        internal static string DBWillBeBuiltWithInitialData {
+        public static string DBWillBeBuiltWithInitialData {
             get {
                 return ResourceManager.GetString("DBWillBeBuiltWithInitialData", resourceCulture);
             }
@@ -180,16 +198,25 @@ namespace Recipe_Writer {
         /// <summary>
         ///   Recherche une chaîne localisée semblable à Deduction from inventory.
         /// </summary>
-        internal static string DeductionFromInventory {
+        public static string DeductionFromInventory {
             get {
                 return ResourceManager.GetString("DeductionFromInventory", resourceCulture);
             }
         }
         
         /// <summary>
+        ///   Recherche une chaîne localisée semblable à Delete all ingredients and recipes.
+        /// </summary>
+        public static string DeleteAllIngredientsAndRecipes {
+            get {
+                return ResourceManager.GetString("DeleteAllIngredientsAndRecipes", resourceCulture);
+            }
+        }
+        
+        /// <summary>
         ///   Recherche une chaîne localisée semblable à Edit ingredient name.
         /// </summary>
-        internal static string EditIngredientName {
+        public static string EditIngredientName {
             get {
                 return ResourceManager.GetString("EditIngredientName", resourceCulture);
             }
@@ -198,7 +225,7 @@ namespace Recipe_Writer {
         /// <summary>
         ///   Recherche une chaîne localisée semblable à Edit basic information for this recipe.
         /// </summary>
-        internal static string EditRecipeBasicInfo {
+        public static string EditRecipeBasicInfo {
             get {
                 return ResourceManager.GetString("EditRecipeBasicInfo", resourceCulture);
             }
@@ -207,7 +234,7 @@ namespace Recipe_Writer {
         /// <summary>
         ///   Recherche une chaîne localisée semblable à English.
         /// </summary>
-        internal static string English {
+        public static string English {
             get {
                 return ResourceManager.GetString("English", resourceCulture);
             }
@@ -216,7 +243,7 @@ namespace Recipe_Writer {
         /// <summary>
         ///   Recherche une chaîne localisée semblable à Enter basic information for the new recipe.
         /// </summary>
-        internal static string EnterBasicInfoForNewRecipe {
+        public static string EnterBasicInfoForNewRecipe {
             get {
                 return ResourceManager.GetString("EnterBasicInfoForNewRecipe", resourceCulture);
             }
@@ -225,7 +252,7 @@ namespace Recipe_Writer {
         /// <summary>
         ///   Recherche une chaîne localisée semblable à Enter a name for the illustration image :.
         /// </summary>
-        internal static string EnterNameForIllustrationImage {
+        public static string EnterNameForIllustrationImage {
             get {
                 return ResourceManager.GetString("EnterNameForIllustrationImage", resourceCulture);
             }
@@ -234,7 +261,7 @@ namespace Recipe_Writer {
         /// <summary>
         ///   Recherche une chaîne localisée semblable à Erreur.
         /// </summary>
-        internal static string Error {
+        public static string Error {
             get {
                 return ResourceManager.GetString("Error", resourceCulture);
             }
@@ -243,16 +270,34 @@ namespace Recipe_Writer {
         /// <summary>
         ///   Recherche une chaîne localisée semblable à The database is corrupted..
         /// </summary>
-        internal static string ErrorDatabaseCorrupted {
+        public static string ErrorDatabaseCorrupted {
             get {
                 return ResourceManager.GetString("ErrorDatabaseCorrupted", resourceCulture);
             }
         }
         
         /// <summary>
+        ///   Recherche une chaîne localisée semblable à Error while deleting the ingredient: {0}.
+        /// </summary>
+        public static string ErrorDeletingIngredient {
+            get {
+                return ResourceManager.GetString("ErrorDeletingIngredient", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Recherche une chaîne localisée semblable à Error while deleting the ingredient from the recipe: {0}.
+        /// </summary>
+        public static string ErrorDeletingIngredientFromRecipe {
+            get {
+                return ResourceManager.GetString("ErrorDeletingIngredientFromRecipe", resourceCulture);
+            }
+        }
+        
+        /// <summary>
         ///   Recherche une chaîne localisée semblable à Please fill in all fields..
         /// </summary>
-        internal static string ErrorEmptyFields {
+        public static string ErrorEmptyFields {
             get {
                 return ResourceManager.GetString("ErrorEmptyFields", resourceCulture);
             }
@@ -261,7 +306,7 @@ namespace Recipe_Writer {
         /// <summary>
         ///   Recherche une chaîne localisée semblable à Error during export : {0}.
         /// </summary>
-        internal static string ErrorExport {
+        public static string ErrorExport {
             get {
                 return ResourceManager.GetString("ErrorExport", resourceCulture);
             }
@@ -270,7 +315,7 @@ namespace Recipe_Writer {
         /// <summary>
         ///   Recherche une chaîne localisée semblable à Error while adding ingredient : {0}.
         /// </summary>
-        internal static string ErrorIngredientAdd {
+        public static string ErrorIngredientAdd {
             get {
                 return ResourceManager.GetString("ErrorIngredientAdd", resourceCulture);
             }
@@ -279,16 +324,34 @@ namespace Recipe_Writer {
         /// <summary>
         ///   Recherche une chaîne localisée semblable à Error inserting an ingredient : {0}.
         /// </summary>
-        internal static string ErrorIngredientInsert {
+        public static string ErrorIngredientInsert {
             get {
                 return ResourceManager.GetString("ErrorIngredientInsert", resourceCulture);
             }
         }
         
         /// <summary>
+        ///   Recherche une chaîne localisée semblable à An error occurred while adding the instruction: {0}.
+        /// </summary>
+        public static string ErrorInstructionInsert {
+            get {
+                return ResourceManager.GetString("ErrorInstructionInsert", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Recherche une chaîne localisée semblable à Please enter a valid decimal number for the ingredient quantity..
+        /// </summary>
+        public static string ErrorInvalidIngredientQuantity {
+            get {
+                return ResourceManager.GetString("ErrorInvalidIngredientQuantity", resourceCulture);
+            }
+        }
+        
+        /// <summary>
         ///   Recherche une chaîne localisée semblable à Maximum number of ingredients for the recipe reached..
         /// </summary>
-        internal static string ErrorMaxIngredientsNbReached {
+        public static string ErrorMaxIngredientsNbReached {
             get {
                 return ResourceManager.GetString("ErrorMaxIngredientsNbReached", resourceCulture);
             }
@@ -297,7 +360,7 @@ namespace Recipe_Writer {
         /// <summary>
         ///   Recherche une chaîne localisée semblable à Please enter a completion time for the recipe..
         /// </summary>
-        internal static string ErrorMustEnterACompletionTime {
+        public static string ErrorMustEnterACompletionTime {
             get {
                 return ResourceManager.GetString("ErrorMustEnterACompletionTime", resourceCulture);
             }
@@ -306,7 +369,7 @@ namespace Recipe_Writer {
         /// <summary>
         ///   Recherche une chaîne localisée semblable à Please enter a title for the recipe.
         /// </summary>
-        internal static string ErrorMustEnterATitle {
+        public static string ErrorMustEnterATitle {
             get {
                 return ResourceManager.GetString("ErrorMustEnterATitle", resourceCulture);
             }
@@ -315,7 +378,7 @@ namespace Recipe_Writer {
         /// <summary>
         ///   Recherche une chaîne localisée semblable à Please enter a title for the new recipe..
         /// </summary>
-        internal static string ErrorMustEnterATitleForNewRecipe {
+        public static string ErrorMustEnterATitleForNewRecipe {
             get {
                 return ResourceManager.GetString("ErrorMustEnterATitleForNewRecipe", resourceCulture);
             }
@@ -324,7 +387,7 @@ namespace Recipe_Writer {
         /// <summary>
         ///   Recherche une chaîne localisée semblable à Please enter at least one ingredient..
         /// </summary>
-        internal static string ErrorMustEnterAtLeastOneIngredient {
+        public static string ErrorMustEnterAtLeastOneIngredient {
             get {
                 return ResourceManager.GetString("ErrorMustEnterAtLeastOneIngredient", resourceCulture);
             }
@@ -333,7 +396,7 @@ namespace Recipe_Writer {
         /// <summary>
         ///   Recherche une chaîne localisée semblable à Please enter a valid number for the time of completion of the recipe.
         /// </summary>
-        internal static string ErrorMustEnterValidNumberForTimeCompletion {
+        public static string ErrorMustEnterValidNumberForTimeCompletion {
             get {
                 return ResourceManager.GetString("ErrorMustEnterValidNumberForTimeCompletion", resourceCulture);
             }
@@ -342,7 +405,7 @@ namespace Recipe_Writer {
         /// <summary>
         ///   Recherche une chaîne localisée semblable à You must select a language for the recipe..
         /// </summary>
-        internal static string ErrorMustSelectLanguage {
+        public static string ErrorMustSelectLanguage {
             get {
                 return ResourceManager.GetString("ErrorMustSelectLanguage", resourceCulture);
             }
@@ -351,7 +414,7 @@ namespace Recipe_Writer {
         /// <summary>
         ///   Recherche une chaîne localisée semblable à Please use only letters from A to Z without accents, hyphens, underscores or numbers for the file name..
         /// </summary>
-        internal static string ErrorMustUseOnlyLettersForTheFileName {
+        public static string ErrorMustUseOnlyLettersForTheFileName {
             get {
                 return ResourceManager.GetString("ErrorMustUseOnlyLettersForTheFileName", resourceCulture);
             }
@@ -360,7 +423,7 @@ namespace Recipe_Writer {
         /// <summary>
         ///   Recherche une chaîne localisée semblable à No ingredient was selected.
         /// </summary>
-        internal static string ErrorNoIngredientSelected {
+        public static string ErrorNoIngredientSelected {
             get {
                 return ResourceManager.GetString("ErrorNoIngredientSelected", resourceCulture);
             }
@@ -369,16 +432,43 @@ namespace Recipe_Writer {
         /// <summary>
         ///   Recherche une chaîne localisée semblable à Please enter a valid actual number for the quantity of the ingredient..
         /// </summary>
-        internal static string ErrorNotANumber {
+        public static string ErrorNotANumber {
             get {
                 return ResourceManager.GetString("ErrorNotANumber", resourceCulture);
             }
         }
         
         /// <summary>
+        ///   Recherche une chaîne localisée semblable à An error occurred while offsetting column values: {0}.
+        /// </summary>
+        public static string ErrorOffsettingColumnValues {
+            get {
+                return ResourceManager.GetString("ErrorOffsettingColumnValues", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Recherche une chaîne localisée semblable à An error occurred while reorganizing IDs: {0}.
+        /// </summary>
+        public static string ErrorReorganizingIDs {
+            get {
+                return ResourceManager.GetString("ErrorReorganizingIDs", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Recherche une chaîne localisée semblable à Export all ingredients and recipes.
+        /// </summary>
+        public static string ExportAllIngredientsAndRecipes {
+            get {
+                return ResourceManager.GetString("ExportAllIngredientsAndRecipes", resourceCulture);
+            }
+        }
+        
+        /// <summary>
         ///   Recherche une chaîne localisée semblable à Web pages|*.html;*.htm.
         /// </summary>
-        internal static string ExportToHTMLDialogFilter {
+        public static string ExportToHTMLDialogFilter {
             get {
                 return ResourceManager.GetString("ExportToHTMLDialogFilter", resourceCulture);
             }
@@ -387,16 +477,34 @@ namespace Recipe_Writer {
         /// <summary>
         ///   Recherche une chaîne localisée semblable à Export the recipe to a web page..
         /// </summary>
-        internal static string ExportToHTMLDialogTitle {
+        public static string ExportToHTMLDialogTitle {
             get {
                 return ResourceManager.GetString("ExportToHTMLDialogTitle", resourceCulture);
             }
         }
         
         /// <summary>
+        ///   Recherche une chaîne localisée semblable à Budget-friendly recipes.
+        /// </summary>
+        public static string FilterRecipesForSmallBudget {
+            get {
+                return ResourceManager.GetString("FilterRecipesForSmallBudget", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Recherche une chaîne localisée semblable à 3-star recipes.
+        /// </summary>
+        public static string FilterRecipesForThreeStars {
+            get {
+                return ResourceManager.GetString("FilterRecipesForThreeStars", resourceCulture);
+            }
+        }
+        
+        /// <summary>
         ///   Recherche une chaîne localisée semblable à French.
         /// </summary>
-        internal static string French {
+        public static string French {
             get {
                 return ResourceManager.GetString("French", resourceCulture);
             }
@@ -405,7 +513,7 @@ namespace Recipe_Writer {
         /// <summary>
         ///   Recherche une chaîne localisée semblable à Friday.
         /// </summary>
-        internal static string Friday {
+        public static string Friday {
             get {
                 return ResourceManager.GetString("Friday", resourceCulture);
             }
@@ -414,7 +522,7 @@ namespace Recipe_Writer {
         /// <summary>
         ///   Recherche une chaîne localisée semblable à Drag and drop a recipe title into the box of your choice, or select its title and double-click on an empty box to assign it..
         /// </summary>
-        internal static string HowToUsePlannerText {
+        public static string HowToUsePlannerText {
             get {
                 return ResourceManager.GetString("HowToUsePlannerText", resourceCulture);
             }
@@ -423,16 +531,25 @@ namespace Recipe_Writer {
         /// <summary>
         ///   Recherche une chaîne localisée semblable à File name to give the image :.
         /// </summary>
-        internal static string ImageFilename {
+        public static string ImageFilename {
             get {
                 return ResourceManager.GetString("ImageFilename", resourceCulture);
             }
         }
         
         /// <summary>
+        ///   Recherche une chaîne localisée semblable à Import ingredients and recipes.
+        /// </summary>
+        public static string ImportIngredientsAndRecipes {
+            get {
+                return ResourceManager.GetString("ImportIngredientsAndRecipes", resourceCulture);
+            }
+        }
+        
+        /// <summary>
         ///   Recherche une chaîne localisée semblable à The amount of ingredients needed to make this recipe has been deducted..
         /// </summary>
-        internal static string InfoAmountOfIngredientsNeededDeducted {
+        public static string InfoAmountOfIngredientsNeededDeducted {
             get {
                 return ResourceManager.GetString("InfoAmountOfIngredientsNeededDeducted", resourceCulture);
             }
@@ -441,7 +558,7 @@ namespace Recipe_Writer {
         /// <summary>
         ///   Recherche une chaîne localisée semblable à Ingredient successfully deleted from the database..
         /// </summary>
-        internal static string InfoIngredientDeletedFromDB {
+        public static string InfoIngredientDeletedFromDB {
             get {
                 return ResourceManager.GetString("InfoIngredientDeletedFromDB", resourceCulture);
             }
@@ -450,16 +567,25 @@ namespace Recipe_Writer {
         /// <summary>
         ///   Recherche une chaîne localisée semblable à The recipe has been successfully exported !.
         /// </summary>
-        internal static string InfoRecipeExported {
+        public static string InfoRecipeExported {
             get {
                 return ResourceManager.GetString("InfoRecipeExported", resourceCulture);
             }
         }
         
         /// <summary>
+        ///   Recherche une chaîne localisée semblable à Information.
+        /// </summary>
+        public static string Information {
+            get {
+                return ResourceManager.GetString("Information", resourceCulture);
+            }
+        }
+        
+        /// <summary>
         ///   Recherche une chaîne localisée semblable à of.
         /// </summary>
-        internal static string IngredientConnector {
+        public static string IngredientConnector {
             get {
                 return ResourceManager.GetString("IngredientConnector", resourceCulture);
             }
@@ -468,7 +594,7 @@ namespace Recipe_Writer {
         /// <summary>
         ///   Recherche une chaîne localisée semblable à Instruction :.
         /// </summary>
-        internal static string Instruction {
+        public static string Instruction {
             get {
                 return ResourceManager.GetString("Instruction", resourceCulture);
             }
@@ -477,7 +603,7 @@ namespace Recipe_Writer {
         /// <summary>
         ///   Recherche une chaîne localisée semblable à Inventory of ingredients.
         /// </summary>
-        internal static string Inventory {
+        public static string Inventory {
             get {
                 return ResourceManager.GetString("Inventory", resourceCulture);
             }
@@ -486,7 +612,7 @@ namespace Recipe_Writer {
         /// <summary>
         ///   Recherche une chaîne localisée semblable à Meat.
         /// </summary>
-        internal static string lblTypeIngredient1 {
+        public static string lblTypeIngredient1 {
             get {
                 return ResourceManager.GetString("lblTypeIngredient1", resourceCulture);
             }
@@ -495,7 +621,7 @@ namespace Recipe_Writer {
         /// <summary>
         ///   Recherche une chaîne localisée semblable à Alcohols and spirits.
         /// </summary>
-        internal static string lblTypeIngredient11 {
+        public static string lblTypeIngredient11 {
             get {
                 return ResourceManager.GetString("lblTypeIngredient11", resourceCulture);
             }
@@ -504,7 +630,7 @@ namespace Recipe_Writer {
         /// <summary>
         ///   Recherche une chaîne localisée semblable à Sauces and water.
         /// </summary>
-        internal static string lblTypeIngredient12 {
+        public static string lblTypeIngredient12 {
             get {
                 return ResourceManager.GetString("lblTypeIngredient12", resourceCulture);
             }
@@ -513,7 +639,7 @@ namespace Recipe_Writer {
         /// <summary>
         ///   Recherche une chaîne localisée semblable à Fish and seafood.
         /// </summary>
-        internal static string lblTypeIngredient2 {
+        public static string lblTypeIngredient2 {
             get {
                 return ResourceManager.GetString("lblTypeIngredient2", resourceCulture);
             }
@@ -522,7 +648,7 @@ namespace Recipe_Writer {
         /// <summary>
         ///   Recherche une chaîne localisée semblable à Fruit.
         /// </summary>
-        internal static string lblTypeIngredient3 {
+        public static string lblTypeIngredient3 {
             get {
                 return ResourceManager.GetString("lblTypeIngredient3", resourceCulture);
             }
@@ -531,7 +657,7 @@ namespace Recipe_Writer {
         /// <summary>
         ///   Recherche une chaîne localisée semblable à Vegetables, legumes and mushrooms.
         /// </summary>
-        internal static string lblTypeIngredient4 {
+        public static string lblTypeIngredient4 {
             get {
                 return ResourceManager.GetString("lblTypeIngredient4", resourceCulture);
             }
@@ -540,7 +666,7 @@ namespace Recipe_Writer {
         /// <summary>
         ///   Recherche une chaîne localisée semblable à Created by Laurent Barraud..
         /// </summary>
-        internal static string LicenceAuthor {
+        public static string LicenceAuthor {
             get {
                 return ResourceManager.GetString("LicenceAuthor", resourceCulture);
             }
@@ -554,16 +680,16 @@ namespace Recipe_Writer {
         ///Feel free to contact me
         ///for any improvement or bug report..
         /// </summary>
-        internal static string LicenceInfo {
+        public static string LicenceInfo {
             get {
                 return ResourceManager.GetString("LicenceInfo", resourceCulture);
             }
         }
         
         /// <summary>
-        ///   Recherche une chaîne localisée semblable à v.1.2.1 - august 2026.
+        ///   Recherche une chaîne localisée semblable à v.1.2.3 - december 2026.
         /// </summary>
-        internal static string LicenceVersion {
+        public static string LicenceVersion {
             get {
                 return ResourceManager.GetString("LicenceVersion", resourceCulture);
             }
@@ -572,7 +698,7 @@ namespace Recipe_Writer {
         /// <summary>
         ///   Recherche une chaîne localisée semblable à Low budget.
         /// </summary>
-        internal static string LowBudget {
+        public static string LowBudget {
             get {
                 return ResourceManager.GetString("LowBudget", resourceCulture);
             }
@@ -581,7 +707,7 @@ namespace Recipe_Writer {
         /// <summary>
         ///   Recherche une chaîne localisée semblable à Meal planner.
         /// </summary>
-        internal static string MealPlanner {
+        public static string MealPlanner {
             get {
                 return ResourceManager.GetString("MealPlanner", resourceCulture);
             }
@@ -590,7 +716,7 @@ namespace Recipe_Writer {
         /// <summary>
         ///   Recherche une chaîne localisée semblable à minutes.
         /// </summary>
-        internal static string Minutes {
+        public static string Minutes {
             get {
                 return ResourceManager.GetString("Minutes", resourceCulture);
             }
@@ -599,7 +725,7 @@ namespace Recipe_Writer {
         /// <summary>
         ///   Recherche une chaîne localisée semblable à Monday.
         /// </summary>
-        internal static string Monday {
+        public static string Monday {
             get {
                 return ResourceManager.GetString("Monday", resourceCulture);
             }
@@ -608,7 +734,7 @@ namespace Recipe_Writer {
         /// <summary>
         ///   Recherche une chaîne localisée semblable à Number of ingredients stored :.
         /// </summary>
-        internal static string NbOfIngredientsStored {
+        public static string NbOfIngredientsStored {
             get {
                 return ResourceManager.GetString("NbOfIngredientsStored", resourceCulture);
             }
@@ -617,7 +743,7 @@ namespace Recipe_Writer {
         /// <summary>
         ///   Recherche une chaîne localisée semblable à Necessary ingredients.
         /// </summary>
-        internal static string NecessaryIngredients {
+        public static string NecessaryIngredients {
             get {
                 return ResourceManager.GetString("NecessaryIngredients", resourceCulture);
             }
@@ -626,7 +752,7 @@ namespace Recipe_Writer {
         /// <summary>
         ///   Recherche une chaîne localisée semblable à New ingredient inserted into base..
         /// </summary>
-        internal static string NewIngredientInsertedIntoBase {
+        public static string NewIngredientInsertedIntoBase {
             get {
                 return ResourceManager.GetString("NewIngredientInsertedIntoBase", resourceCulture);
             }
@@ -635,7 +761,7 @@ namespace Recipe_Writer {
         /// <summary>
         ///   Recherche une chaîne localisée semblable à New ingredient name :.
         /// </summary>
-        internal static string NewIngredientName {
+        public static string NewIngredientName {
             get {
                 return ResourceManager.GetString("NewIngredientName", resourceCulture);
             }
@@ -644,7 +770,7 @@ namespace Recipe_Writer {
         /// <summary>
         ///   Recherche une chaîne localisée semblable à New ingredient name (En) :.
         /// </summary>
-        internal static string NewIngredientNameEn {
+        public static string NewIngredientNameEn {
             get {
                 return ResourceManager.GetString("NewIngredientNameEn", resourceCulture);
             }
@@ -653,7 +779,7 @@ namespace Recipe_Writer {
         /// <summary>
         ///   Recherche une chaîne localisée semblable à New ingredient name (Es) :.
         /// </summary>
-        internal static string NewIngredientNameEs {
+        public static string NewIngredientNameEs {
             get {
                 return ResourceManager.GetString("NewIngredientNameEs", resourceCulture);
             }
@@ -662,7 +788,7 @@ namespace Recipe_Writer {
         /// <summary>
         ///   Recherche une chaîne localisée semblable à New ingredient name (Fr) :.
         /// </summary>
-        internal static string NewIngredientNameFr {
+        public static string NewIngredientNameFr {
             get {
                 return ResourceManager.GetString("NewIngredientNameFr", resourceCulture);
             }
@@ -671,7 +797,7 @@ namespace Recipe_Writer {
         /// <summary>
         ///   Recherche une chaîne localisée semblable à portions.
         /// </summary>
-        internal static string Portions {
+        public static string Portions {
             get {
                 return ResourceManager.GetString("Portions", resourceCulture);
             }
@@ -680,7 +806,7 @@ namespace Recipe_Writer {
         /// <summary>
         ///   Recherche une chaîne localisée semblable à Preparation : .
         /// </summary>
-        internal static string Preparation {
+        public static string Preparation {
             get {
                 return ResourceManager.GetString("Preparation", resourceCulture);
             }
@@ -689,7 +815,7 @@ namespace Recipe_Writer {
         /// <summary>
         ///   Recherche une chaîne localisée semblable à Quantity of ingredient needed :.
         /// </summary>
-        internal static string QtyIngredientNeeded {
+        public static string QtyIngredientNeeded {
             get {
                 return ResourceManager.GetString("QtyIngredientNeeded", resourceCulture);
             }
@@ -698,7 +824,7 @@ namespace Recipe_Writer {
         /// <summary>
         ///   Recherche une chaîne localisée semblable à Recipe language :.
         /// </summary>
-        internal static string RecipeLanguage {
+        public static string RecipeLanguage {
             get {
                 return ResourceManager.GetString("RecipeLanguage", resourceCulture);
             }
@@ -707,16 +833,52 @@ namespace Recipe_Writer {
         /// <summary>
         ///   Recherche une chaîne localisée semblable à Saturday.
         /// </summary>
-        internal static string Saturday {
+        public static string Saturday {
             get {
                 return ResourceManager.GetString("Saturday", resourceCulture);
             }
         }
         
         /// <summary>
+        ///   Recherche une chaîne localisée semblable à Search by ingredients.
+        /// </summary>
+        public static string SearchByIngredients {
+            get {
+                return ResourceManager.GetString("SearchByIngredients", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Recherche une chaîne localisée semblable à Ingredient 1.
+        /// </summary>
+        public static string SearchIngredient1 {
+            get {
+                return ResourceManager.GetString("SearchIngredient1", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Recherche une chaîne localisée semblable à Ingredient 2.
+        /// </summary>
+        public static string SearchIngredient2 {
+            get {
+                return ResourceManager.GetString("SearchIngredient2", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Recherche une chaîne localisée semblable à Ingredient 3.
+        /// </summary>
+        public static string SearchIngredient3 {
+            get {
+                return ResourceManager.GetString("SearchIngredient3", resourceCulture);
+            }
+        }
+        
+        /// <summary>
         ///   Recherche une chaîne localisée semblable à Select a recipe image.
         /// </summary>
-        internal static string SelectRecipeImage {
+        public static string SelectRecipeImage {
             get {
                 return ResourceManager.GetString("SelectRecipeImage", resourceCulture);
             }
@@ -725,7 +887,7 @@ namespace Recipe_Writer {
         /// <summary>
         ///   Recherche une chaîne localisée semblable à Settings.
         /// </summary>
-        internal static string Settings {
+        public static string Settings {
             get {
                 return ResourceManager.GetString("Settings", resourceCulture);
             }
@@ -734,7 +896,7 @@ namespace Recipe_Writer {
         /// <summary>
         ///   Recherche une chaîne localisée semblable à Spanish.
         /// </summary>
-        internal static string Spanish {
+        public static string Spanish {
             get {
                 return ResourceManager.GetString("Spanish", resourceCulture);
             }
@@ -743,7 +905,7 @@ namespace Recipe_Writer {
         /// <summary>
         ///   Recherche une chaîne localisée semblable à Sunday.
         /// </summary>
-        internal static string Sunday {
+        public static string Sunday {
             get {
                 return ResourceManager.GetString("Sunday", resourceCulture);
             }
@@ -752,7 +914,7 @@ namespace Recipe_Writer {
         /// <summary>
         ///   Recherche une chaîne localisée semblable à Meat / Fish / Seafood.
         /// </summary>
-        internal static string TabInventory_0 {
+        public static string TabInventory_0 {
             get {
                 return ResourceManager.GetString("TabInventory_0", resourceCulture);
             }
@@ -761,7 +923,7 @@ namespace Recipe_Writer {
         /// <summary>
         ///   Recherche une chaîne localisée semblable à Fruits / Vegetables / Legumes / Mushrooms.
         /// </summary>
-        internal static string TabInventory_1 {
+        public static string TabInventory_1 {
             get {
                 return ResourceManager.GetString("TabInventory_1", resourceCulture);
             }
@@ -770,7 +932,7 @@ namespace Recipe_Writer {
         /// <summary>
         ///   Recherche une chaîne localisée semblable à Dairy Products / Eggs.
         /// </summary>
-        internal static string TabInventory_2 {
+        public static string TabInventory_2 {
             get {
                 return ResourceManager.GetString("TabInventory_2", resourceCulture);
             }
@@ -779,7 +941,7 @@ namespace Recipe_Writer {
         /// <summary>
         ///   Recherche une chaîne localisée semblable à Cereals / Starches.
         /// </summary>
-        internal static string TabInventory_3 {
+        public static string TabInventory_3 {
             get {
                 return ResourceManager.GetString("TabInventory_3", resourceCulture);
             }
@@ -788,7 +950,7 @@ namespace Recipe_Writer {
         /// <summary>
         ///   Recherche une chaîne localisée semblable à Spices / Herbs / Condiments.
         /// </summary>
-        internal static string TabInventory_4 {
+        public static string TabInventory_4 {
             get {
                 return ResourceManager.GetString("TabInventory_4", resourceCulture);
             }
@@ -797,7 +959,7 @@ namespace Recipe_Writer {
         /// <summary>
         ///   Recherche une chaîne localisée semblable à Nuts / Seeds.
         /// </summary>
-        internal static string TabInventory_5 {
+        public static string TabInventory_5 {
             get {
                 return ResourceManager.GetString("TabInventory_5", resourceCulture);
             }
@@ -806,7 +968,7 @@ namespace Recipe_Writer {
         /// <summary>
         ///   Recherche une chaîne localisée semblable à Oils / Fats.
         /// </summary>
-        internal static string TabInventory_6 {
+        public static string TabInventory_6 {
             get {
                 return ResourceManager.GetString("TabInventory_6", resourceCulture);
             }
@@ -815,7 +977,7 @@ namespace Recipe_Writer {
         /// <summary>
         ///   Recherche une chaîne localisée semblable à Bakery / Pastry Products.
         /// </summary>
-        internal static string TabInventory_7 {
+        public static string TabInventory_7 {
             get {
                 return ResourceManager.GetString("TabInventory_7", resourceCulture);
             }
@@ -824,16 +986,25 @@ namespace Recipe_Writer {
         /// <summary>
         ///   Recherche une chaîne localisée semblable à Alcohol / Spirits / Sauces / Water.
         /// </summary>
-        internal static string TabInventory_8 {
+        public static string TabInventory_8 {
             get {
                 return ResourceManager.GetString("TabInventory_8", resourceCulture);
             }
         }
         
         /// <summary>
+        ///   Recherche une chaîne localisée semblable à Table creation script not found..
+        /// </summary>
+        public static string TableCreationScriptNotFound {
+            get {
+                return ResourceManager.GetString("TableCreationScriptNotFound", resourceCulture);
+            }
+        }
+        
+        /// <summary>
         ///   Recherche une chaîne localisée semblable à Thursday.
         /// </summary>
-        internal static string Thursday {
+        public static string Thursday {
             get {
                 return ResourceManager.GetString("Thursday", resourceCulture);
             }
@@ -842,7 +1013,7 @@ namespace Recipe_Writer {
         /// <summary>
         ///   Recherche une chaîne localisée semblable à Title :.
         /// </summary>
-        internal static string Title {
+        public static string Title {
             get {
                 return ResourceManager.GetString("Title", resourceCulture);
             }
@@ -851,7 +1022,7 @@ namespace Recipe_Writer {
         /// <summary>
         ///   Recherche une chaîne localisée semblable à Add ingredient to this recipe.
         /// </summary>
-        internal static string ToolStripMenuItemAddIngredientToThisRecipe {
+        public static string ToolStripMenuItemAddIngredientToThisRecipe {
             get {
                 return ResourceManager.GetString("ToolStripMenuItemAddIngredientToThisRecipe", resourceCulture);
             }
@@ -860,7 +1031,7 @@ namespace Recipe_Writer {
         /// <summary>
         ///   Recherche une chaîne localisée semblable à Add an instruction to this recipe.
         /// </summary>
-        internal static string ToolStripMenuItemAddInstructionToThisRecipe {
+        public static string ToolStripMenuItemAddInstructionToThisRecipe {
             get {
                 return ResourceManager.GetString("ToolStripMenuItemAddInstructionToThisRecipe", resourceCulture);
             }
@@ -869,7 +1040,7 @@ namespace Recipe_Writer {
         /// <summary>
         ///   Recherche une chaîne localisée semblable à Decrease instruction text size.
         /// </summary>
-        internal static string ToolStripMenuItemDecreaseInstructionFontSize {
+        public static string ToolStripMenuItemDecreaseInstructionFontSize {
             get {
                 return ResourceManager.GetString("ToolStripMenuItemDecreaseInstructionFontSize", resourceCulture);
             }
@@ -878,7 +1049,7 @@ namespace Recipe_Writer {
         /// <summary>
         ///   Recherche une chaîne localisée semblable à Delete.
         /// </summary>
-        internal static string ToolStripMenuItemDeleteIngredient {
+        public static string ToolStripMenuItemDeleteIngredient {
             get {
                 return ResourceManager.GetString("ToolStripMenuItemDeleteIngredient", resourceCulture);
             }
@@ -887,7 +1058,7 @@ namespace Recipe_Writer {
         /// <summary>
         ///   Recherche une chaîne localisée semblable à Delete selected ingredient from this recipe.
         /// </summary>
-        internal static string ToolStripMenuItemDeleteSelectedIngredientFromThisRecipe {
+        public static string ToolStripMenuItemDeleteSelectedIngredientFromThisRecipe {
             get {
                 return ResourceManager.GetString("ToolStripMenuItemDeleteSelectedIngredientFromThisRecipe", resourceCulture);
             }
@@ -896,7 +1067,7 @@ namespace Recipe_Writer {
         /// <summary>
         ///   Recherche une chaîne localisée semblable à Delete selected instruction.
         /// </summary>
-        internal static string ToolStripMenuItemDeleteSelectedInstruction {
+        public static string ToolStripMenuItemDeleteSelectedInstruction {
             get {
                 return ResourceManager.GetString("ToolStripMenuItemDeleteSelectedInstruction", resourceCulture);
             }
@@ -905,7 +1076,7 @@ namespace Recipe_Writer {
         /// <summary>
         ///   Recherche une chaîne localisée semblable à Delete this recipe.
         /// </summary>
-        internal static string ToolStripMenuItemDeleteThisRecipe {
+        public static string ToolStripMenuItemDeleteThisRecipe {
             get {
                 return ResourceManager.GetString("ToolStripMenuItemDeleteThisRecipe", resourceCulture);
             }
@@ -914,7 +1085,7 @@ namespace Recipe_Writer {
         /// <summary>
         ///   Recherche une chaîne localisée semblable à Edit recipe basic info.
         /// </summary>
-        internal static string ToolStripMenuItemEditBasicInfos {
+        public static string ToolStripMenuItemEditBasicInfos {
             get {
                 return ResourceManager.GetString("ToolStripMenuItemEditBasicInfos", resourceCulture);
             }
@@ -923,7 +1094,7 @@ namespace Recipe_Writer {
         /// <summary>
         ///   Recherche une chaîne localisée semblable à Edit selected instruction.
         /// </summary>
-        internal static string ToolStripMenuItemEditSelectedInstruction {
+        public static string ToolStripMenuItemEditSelectedInstruction {
             get {
                 return ResourceManager.GetString("ToolStripMenuItemEditSelectedInstruction", resourceCulture);
             }
@@ -932,7 +1103,7 @@ namespace Recipe_Writer {
         /// <summary>
         ///   Recherche une chaîne localisée semblable à Export this recipe to a web page.
         /// </summary>
-        internal static string ToolStripMenuItemExportThisRecipeToAWebPage {
+        public static string ToolStripMenuItemExportThisRecipeToAWebPage {
             get {
                 return ResourceManager.GetString("ToolStripMenuItemExportThisRecipeToAWebPage", resourceCulture);
             }
@@ -941,7 +1112,7 @@ namespace Recipe_Writer {
         /// <summary>
         ///   Recherche une chaîne localisée semblable à Friday.
         /// </summary>
-        internal static string ToolStripMenuItemFriday {
+        public static string ToolStripMenuItemFriday {
             get {
                 return ResourceManager.GetString("ToolStripMenuItemFriday", resourceCulture);
             }
@@ -950,7 +1121,7 @@ namespace Recipe_Writer {
         /// <summary>
         ///   Recherche une chaîne localisée semblable à Increase instruction text size.
         /// </summary>
-        internal static string ToolStripMenuItemIncreaseInstructionFontSize {
+        public static string ToolStripMenuItemIncreaseInstructionFontSize {
             get {
                 return ResourceManager.GetString("ToolStripMenuItemIncreaseInstructionFontSize", resourceCulture);
             }
@@ -959,7 +1130,7 @@ namespace Recipe_Writer {
         /// <summary>
         ///   Recherche une chaîne localisée semblable à Monday.
         /// </summary>
-        internal static string ToolStripMenuItemMonday {
+        public static string ToolStripMenuItemMonday {
             get {
                 return ResourceManager.GetString("ToolStripMenuItemMonday", resourceCulture);
             }
@@ -968,7 +1139,7 @@ namespace Recipe_Writer {
         /// <summary>
         ///   Recherche une chaîne localisée semblable à New recipe.
         /// </summary>
-        internal static string ToolStripMenuItemNewRecipe {
+        public static string ToolStripMenuItemNewRecipe {
             get {
                 return ResourceManager.GetString("ToolStripMenuItemNewRecipe", resourceCulture);
             }
@@ -977,7 +1148,7 @@ namespace Recipe_Writer {
         /// <summary>
         ///   Recherche une chaîne localisée semblable à Plan this recipe for.
         /// </summary>
-        internal static string ToolStripMenuItemPlanThisRecipeFor {
+        public static string ToolStripMenuItemPlanThisRecipeFor {
             get {
                 return ResourceManager.GetString("ToolStripMenuItemPlanThisRecipeFor", resourceCulture);
             }
@@ -986,7 +1157,7 @@ namespace Recipe_Writer {
         /// <summary>
         ///   Recherche une chaîne localisée semblable à Rename.
         /// </summary>
-        internal static string ToolStripMenuItemRenameIngredient {
+        public static string ToolStripMenuItemRenameIngredient {
             get {
                 return ResourceManager.GetString("ToolStripMenuItemRenameIngredient", resourceCulture);
             }
@@ -995,7 +1166,7 @@ namespace Recipe_Writer {
         /// <summary>
         ///   Recherche une chaîne localisée semblable à Saturday.
         /// </summary>
-        internal static string ToolStripMenuItemSaturday {
+        public static string ToolStripMenuItemSaturday {
             get {
                 return ResourceManager.GetString("ToolStripMenuItemSaturday", resourceCulture);
             }
@@ -1004,7 +1175,7 @@ namespace Recipe_Writer {
         /// <summary>
         ///   Recherche une chaîne localisée semblable à Sunday.
         /// </summary>
-        internal static string ToolStripMenuItemSunday {
+        public static string ToolStripMenuItemSunday {
             get {
                 return ResourceManager.GetString("ToolStripMenuItemSunday", resourceCulture);
             }
@@ -1013,7 +1184,7 @@ namespace Recipe_Writer {
         /// <summary>
         ///   Recherche une chaîne localisée semblable à Thursday.
         /// </summary>
-        internal static string ToolStripMenuItemThursday {
+        public static string ToolStripMenuItemThursday {
             get {
                 return ResourceManager.GetString("ToolStripMenuItemThursday", resourceCulture);
             }
@@ -1022,7 +1193,7 @@ namespace Recipe_Writer {
         /// <summary>
         ///   Recherche une chaîne localisée semblable à Tuesday.
         /// </summary>
-        internal static string ToolStripMenuItemTuesday {
+        public static string ToolStripMenuItemTuesday {
             get {
                 return ResourceManager.GetString("ToolStripMenuItemTuesday", resourceCulture);
             }
@@ -1031,7 +1202,7 @@ namespace Recipe_Writer {
         /// <summary>
         ///   Recherche une chaîne localisée semblable à Wednesday.
         /// </summary>
-        internal static string ToolStripMenuItemWednesday {
+        public static string ToolStripMenuItemWednesday {
             get {
                 return ResourceManager.GetString("ToolStripMenuItemWednesday", resourceCulture);
             }
@@ -1040,7 +1211,7 @@ namespace Recipe_Writer {
         /// <summary>
         ///   Recherche une chaîne localisée semblable à Indicates if you have enough ingredients to make the recipe..
         /// </summary>
-        internal static string ToolTipRecipeReadyToCookStatusText {
+        public static string ToolTipRecipeReadyToCookStatusText {
             get {
                 return ResourceManager.GetString("ToolTipRecipeReadyToCookStatusText", resourceCulture);
             }
@@ -1049,7 +1220,7 @@ namespace Recipe_Writer {
         /// <summary>
         ///   Recherche une chaîne localisée semblable à Tuesday.
         /// </summary>
-        internal static string Tuesday {
+        public static string Tuesday {
             get {
                 return ResourceManager.GetString("Tuesday", resourceCulture);
             }
@@ -1058,7 +1229,7 @@ namespace Recipe_Writer {
         /// <summary>
         ///   Recherche une chaîne localisée semblable à Type :.
         /// </summary>
-        internal static string TypeIngredient {
+        public static string TypeIngredient {
             get {
                 return ResourceManager.GetString("TypeIngredient", resourceCulture);
             }
@@ -1067,7 +1238,7 @@ namespace Recipe_Writer {
         /// <summary>
         ///   Recherche une chaîne localisée semblable à Wednesday.
         /// </summary>
-        internal static string Wednesday {
+        public static string Wednesday {
             get {
                 return ResourceManager.GetString("Wednesday", resourceCulture);
             }

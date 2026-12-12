@@ -1,8 +1,8 @@
 ﻿
 /// <file>DBConnection.cs</file>
 /// <author>Laurent Barraud</author>
-/// <version>1.2.2</version>
-/// <date>November 29th 2026</date>
+/// <version>1.2.3</version>
+/// <date>December 12th 2026</date>
 
 using System;
 using System.Data.SQLite;
@@ -50,7 +50,9 @@ namespace Recipe_Writer
             }
             catch (Exception ex)
             {
-                MessageBox.Show($"Database integrity check failed: {ex.Message}", "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                MessageBox.Show(string.Format(strings.DatabaseIntegrityCheckFailed, ex.Message),
+                strings.Error, MessageBoxButtons.OK, MessageBoxIcon.Error);
+                
                 return false;
             }
         }
@@ -84,7 +86,7 @@ namespace Recipe_Writer
             }
             else
             {
-                MessageBox.Show("Table creation script not found.", "Error", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                MessageBox.Show(strings.TableCreationScriptNotFound, strings.Error, MessageBoxButtons.OK, MessageBoxIcon.Warning);
             }
         }
 
@@ -105,7 +107,8 @@ namespace Recipe_Writer
             }
             else
             {
-                MessageBox.Show("Data insertion script not found.", "Error", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                MessageBox.Show(strings.DataInsertionScriptNotFound, strings.Error, MessageBoxButtons.OK,
+                MessageBoxIcon.Warning);
             }
         }
 
@@ -359,7 +362,9 @@ namespace Recipe_Writer
             }
             catch (Exception ex)
             {
-                MessageBox.Show($"Erreur pendant la suppression de l'ingrédient de la recette : {ex.Message}", "", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                MessageBox.Show(string.Format(strings.ErrorDeletingIngredientFromRecipe, ex.Message),
+                strings.Error, MessageBoxButtons.OK, MessageBoxIcon.Error);
+                
                 return false;
             }
         }
@@ -416,7 +421,7 @@ namespace Recipe_Writer
                                 // Shifts columns to fill the gap
                                 OffsetRowValuesToLeft(idRecipe);
 
-                                MessageBox.Show(strings.InfoIngredientDeletedFromDB, "Information", MessageBoxButtons.OK, 
+                                MessageBox.Show(strings.InfoIngredientDeletedFromDB, strings.Information, MessageBoxButtons.OK, 
                                     MessageBoxIcon.Information);
 
                                 break; // Exits loop once the ingredient is deleted
@@ -438,9 +443,12 @@ namespace Recipe_Writer
 
                 return true; // Operation successful
             }
+            
             catch (Exception ex)
             {
-                MessageBox.Show($"Erreur pendant la suppression de l'ingrédient: {ex.Message}", "", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                MessageBox.Show(string.Format(strings.ErrorDeletingIngredient, ex.Message),
+                strings.Error, MessageBoxButtons.OK, MessageBoxIcon.Error);
+                
                 return false;
             }
         }
@@ -583,7 +591,8 @@ namespace Recipe_Writer
             }
             catch (Exception ex)
             {
-                MessageBox.Show($"Erreur pendant le décalage des valeurs de la ligne : {ex.Message}");
+                MessageBox.Show(string.Format(strings.ErrorOffsettingColumnValues, ex.Message),
+                strings.Error, MessageBoxButtons.OK, MessageBoxIcon.Error);
             }
         }
 
@@ -630,7 +639,8 @@ namespace Recipe_Writer
 
             catch (Exception ex)
             {
-                MessageBox.Show($"Erreur lors de la réorganisation des ID: {ex.Message}");
+                MessageBox.Show(string.Format(strings.ErrorReorganizingIDs, ex.Message), 
+                    strings.Error, MessageBoxButtons.OK, MessageBoxIcon.Error);
             }
         }
 
@@ -645,7 +655,7 @@ namespace Recipe_Writer
             List<string> listAllIngredientsFoundInDB = new List<string>();
 
             // Normalizes language code
-            string selectedLanguage = Properties.Settings.Default.AppLanguageCode.ToString().ToLower();
+            string selectedLanguage = Settings.Default.AppLanguageCode.ToString().ToLower();
 
             // Fallback to English if unknown language
             if (selectedLanguage != "en" && selectedLanguage != "fr" && selectedLanguage != "es")
@@ -845,7 +855,7 @@ namespace Recipe_Writer
             var computedList = new List<(int, string, double, string)>();
 
             // Determines active language with fallback to English if unknown
-            string lang = Properties.Settings.Default.AppLanguageCode.ToLower();
+            string lang = Settings.Default.AppLanguageCode.ToLower();
 
             if (lang != "en" && lang != "fr" && lang != "es")
             {
@@ -921,13 +931,13 @@ namespace Recipe_Writer
                                 qtyIngredientNeeded = reader.GetDouble(reader.GetOrdinal(qtyColumn));
 
                                 // Adjust quantity based on number of persons
-                                if (Properties.Settings.Default.NbPortionsSet == 1 || Properties.Settings.Default.NbPortionsSet > 2)
+                                if (Settings.Default.NbPortionsSet == 1 || Settings.Default.NbPortionsSet > 2)
                                 {
                                     qtyIngredientNeeded /= 2;
                                 }
-                                if (Properties.Settings.Default.NbPortionsSet > 2)
+                                if (Settings.Default.NbPortionsSet > 2)
                                 {
-                                    qtyIngredientNeeded *= Properties.Settings.Default.NbPortionsSet;
+                                    qtyIngredientNeeded *= Settings.Default.NbPortionsSet;
                                 }
                             }
 
@@ -1298,7 +1308,7 @@ namespace Recipe_Writer
         public string ReadScaleNameForAnID(int scaleId)
         {
             string scaleNameFound = "";
-            string selectedLanguage = Properties.Settings.Default.AppLanguageCode.ToString();
+            string selectedLanguage = Settings.Default.AppLanguageCode.ToString();
 
             // Determining the correct column by language
             string scaleColumn = "scaleName_" + selectedLanguage;

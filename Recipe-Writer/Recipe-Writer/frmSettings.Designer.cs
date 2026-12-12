@@ -28,80 +28,78 @@
         /// </summary>
         private void InitializeComponent()
         {
-            this.lblInfosLicence = new System.Windows.Forms.Label();
-            this.cmbAppLanguage = new System.Windows.Forms.ComboBox();
-            this.lblAppLanguage = new System.Windows.Forms.Label();
-            this.cmdValidate = new System.Windows.Forms.Button();
-            this.SuspendLayout();
+            lblInfosLicence = new Label();
+            cmbAppLanguage = new ComboBox();
+            lblAppLanguage = new Label();
+            cmdValidate = new Button();
+            SuspendLayout();
             // 
             // lblInfosLicence
             // 
-            this.lblInfosLicence.BackColor = System.Drawing.Color.WhiteSmoke;
-            this.lblInfosLicence.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F);
-            this.lblInfosLicence.Location = new System.Drawing.Point(41, 19);
-            this.lblInfosLicence.Name = "lblInfosLicence";
-            this.lblInfosLicence.Size = new System.Drawing.Size(390, 201);
-            this.lblInfosLicence.TabIndex = 3;
-            this.lblInfosLicence.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
+            lblInfosLicence.BackColor = Color.WhiteSmoke;
+            lblInfosLicence.Font = new Font("Microsoft Sans Serif", 9F);
+            lblInfosLicence.Location = new Point(41, 19);
+            lblInfosLicence.Name = "lblInfosLicence";
+            lblInfosLicence.Size = new Size(390, 207);
+            lblInfosLicence.TabIndex = 3;
+            lblInfosLicence.TextAlign = ContentAlignment.MiddleCenter;
             // 
             // cmbAppLanguage
             // 
-            this.cmbAppLanguage.FormattingEnabled = true;
-            this.cmbAppLanguage.Items.AddRange(new object[] {
-            "anglais",
-            "français"});
-            this.cmbAppLanguage.Location = new System.Drawing.Point(245, 281);
-            this.cmbAppLanguage.Name = "cmbAppLanguage";
-            this.cmbAppLanguage.Size = new System.Drawing.Size(116, 24);
-            this.cmbAppLanguage.TabIndex = 6;
-            this.cmbAppLanguage.SelectionChangeCommitted += new System.EventHandler(this.cmbAppLanguage_SelectionChangeCommitted);
+            cmbAppLanguage.FormattingEnabled = true;
+            cmbAppLanguage.Items.AddRange(new object[] { "anglais", "français" });
+            cmbAppLanguage.Location = new Point(245, 276);
+            cmbAppLanguage.Name = "cmbAppLanguage";
+            cmbAppLanguage.Size = new Size(136, 28);
+            cmbAppLanguage.TabIndex = 6;
+            cmbAppLanguage.SelectionChangeCommitted += cmbAppLanguage_SelectionChangeCommitted;
             // 
             // lblAppLanguage
             // 
-            this.lblAppLanguage.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.lblAppLanguage.Location = new System.Drawing.Point(41, 282);
-            this.lblAppLanguage.Name = "lblAppLanguage";
-            this.lblAppLanguage.Size = new System.Drawing.Size(195, 23);
-            this.lblAppLanguage.TabIndex = 4;
-            this.lblAppLanguage.Text = "Langue de l\'application :";
-            this.lblAppLanguage.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
+            lblAppLanguage.ImageAlign = ContentAlignment.MiddleLeft;
+            lblAppLanguage.Location = new Point(41, 277);
+            lblAppLanguage.Name = "lblAppLanguage";
+            lblAppLanguage.Size = new Size(182, 23);
+            lblAppLanguage.TabIndex = 4;
+            lblAppLanguage.Text = "Langue de l'application :";
+            lblAppLanguage.TextAlign = ContentAlignment.MiddleRight;
             // 
             // cmdValidate
             // 
-            this.cmdValidate.BackColor = System.Drawing.Color.Transparent;
-            this.cmdValidate.BackgroundImage = global::Recipe_Writer.Properties.Resources.validate;
-            this.cmdValidate.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Zoom;
-            this.cmdValidate.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.cmdValidate.DialogResult = System.Windows.Forms.DialogResult.Cancel;
-            this.cmdValidate.FlatAppearance.BorderSize = 0;
-            this.cmdValidate.FlatAppearance.MouseDownBackColor = System.Drawing.Color.Transparent;
-            this.cmdValidate.FlatAppearance.MouseOverBackColor = System.Drawing.Color.Transparent;
-            this.cmdValidate.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.cmdValidate.Location = new System.Drawing.Point(218, 329);
-            this.cmdValidate.Name = "cmdValidate";
-            this.cmdValidate.Size = new System.Drawing.Size(36, 36);
-            this.cmdValidate.TabIndex = 2;
-            this.cmdValidate.UseVisualStyleBackColor = false;
-            this.cmdValidate.Click += new System.EventHandler(this.cmdValidate_Click);
-            this.cmdValidate.MouseEnter += new System.EventHandler(this.cmdValidate_MouseEnter);
-            this.cmdValidate.MouseLeave += new System.EventHandler(this.cmdValidate_MouseLeave);
+            cmdValidate.BackColor = Color.Transparent;
+            cmdValidate.BackgroundImage = Resources.validate;
+            cmdValidate.BackgroundImageLayout = ImageLayout.Zoom;
+            cmdValidate.Cursor = Cursors.Hand;
+            cmdValidate.DialogResult = DialogResult.Cancel;
+            cmdValidate.FlatAppearance.BorderSize = 0;
+            cmdValidate.FlatAppearance.MouseDownBackColor = Color.Transparent;
+            cmdValidate.FlatAppearance.MouseOverBackColor = Color.Transparent;
+            cmdValidate.FlatStyle = FlatStyle.Flat;
+            cmdValidate.Location = new Point(215, 346);
+            cmdValidate.Name = "cmdValidate";
+            cmdValidate.Size = new Size(36, 36);
+            cmdValidate.TabIndex = 2;
+            cmdValidate.UseVisualStyleBackColor = false;
+            cmdValidate.Click += cmdValidate_Click;
+            cmdValidate.MouseEnter += cmdValidate_MouseEnter;
+            cmdValidate.MouseLeave += cmdValidate_MouseLeave;
             // 
             // frmSettings
             // 
-            this.AutoScaleDimensions = new System.Drawing.SizeF(120F, 120F);
-            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Dpi;
-            this.CancelButton = this.cmdValidate;
-            this.ClientSize = new System.Drawing.Size(470, 387);
-            this.Controls.Add(this.cmbAppLanguage);
-            this.Controls.Add(this.lblAppLanguage);
-            this.Controls.Add(this.lblInfosLicence);
-            this.Controls.Add(this.cmdValidate);
-            this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedDialog;
-            this.MaximizeBox = false;
-            this.MinimizeBox = false;
-            this.Name = "frmSettings";
-            this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
-            this.ResumeLayout(false);
+            AutoScaleDimensions = new SizeF(120F, 120F);
+            AutoScaleMode = AutoScaleMode.Dpi;
+            CancelButton = cmdValidate;
+            ClientSize = new Size(470, 412);
+            Controls.Add(cmbAppLanguage);
+            Controls.Add(lblAppLanguage);
+            Controls.Add(lblInfosLicence);
+            Controls.Add(cmdValidate);
+            FormBorderStyle = FormBorderStyle.FixedDialog;
+            MaximizeBox = false;
+            MinimizeBox = false;
+            Name = "frmSettings";
+            StartPosition = FormStartPosition.CenterScreen;
+            ResumeLayout(false);
 
         }
 

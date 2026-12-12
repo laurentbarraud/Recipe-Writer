@@ -1,7 +1,7 @@
 ﻿/// <file>frmMealPlanner.cs</file>
 /// <author>Laurent Barraud</author>
-/// <version>1.2.2</version>
-/// <date>November 29th 2026</date>
+/// <version>1.2.3</version>
+/// <date>December 12th 2026</date>
 
 using System;
 using System.Collections.Generic;
@@ -103,7 +103,7 @@ namespace Recipe_Writer
         private void frmMealPlanner_Load(object sender, EventArgs e)
         {
             // Reads stored window coordinates
-            string storedMealPlannerWindowLastPosition = Properties.Settings.Default.MealPlannerLastPosition;
+            string storedMealPlannerWindowLastPosition = Settings.Default.MealPlannerLastPosition;
 
             bool positionRestored = false;
 
@@ -419,7 +419,7 @@ namespace Recipe_Writer
             }
 
             MessageBox.Show(strings.InfoAmountOfIngredientsNeededDeducted, strings.DeductionFromInventory,
-                            MessageBoxButtons.OK, MessageBoxIcon.Information);
+            MessageBoxButtons.OK, MessageBoxIcon.Information);
         }
 
         private void lblMondayRecipe_DoubleClick(object sender, EventArgs e)
@@ -825,8 +825,8 @@ namespace Recipe_Writer
             if (this.WindowState == FormWindowState.Normal)
             {
                 string newPosition = $"{this.Location.X};{this.Location.Y}";
-                Properties.Settings.Default.MealPlannerLastPosition = newPosition;
-                Properties.Settings.Default.Save();
+                Settings.Default.MealPlannerLastPosition = newPosition;
+                Settings.Default.Save();
             }
         }
 

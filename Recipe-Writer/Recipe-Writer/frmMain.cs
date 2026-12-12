@@ -1,16 +1,11 @@
 ﻿/// <file>frmMain.cs</file>
 /// <author>Laurent Barraud</author>
-/// <version>1.2.2</version>
-/// <date>November 29th 2026</date>
+/// <version>1.2.3</version>
+/// <date>December 12th 2026</date>
 
-using Recipe_Writer.Properties;
 using System;
-using System.Collections.Generic;
-using System.Drawing;
-using System.IO;
-using System.Linq;
+using System.ComponentModel;
 using System.Text;
-using System.Windows.Forms;
 
 namespace Recipe_Writer
 {
@@ -67,6 +62,7 @@ namespace Recipe_Writer
         private const int InstructionFontMin = 9;  
         private const int InstructionFontMax = 24;
 
+        [DesignerSerializationVisibility(DesignerSerializationVisibility.Hidden)]
         public int InstructionFontSize
         {
             get => _instructionFontSize;
@@ -85,8 +81,8 @@ namespace Recipe_Writer
 
                 _instructionFontSize = value;
 
-                Properties.Settings.Default.InstructionFontSize = value;
-                Properties.Settings.Default.Save();
+                Settings.Default.InstructionFontSize = value;
+                Settings.Default.Save();
             }
         }
 
@@ -123,7 +119,7 @@ namespace Recipe_Writer
                 fadeTimer.Start();
             }
 
-            int savedInstructionFontSize = Properties.Settings.Default.InstructionFontSize;
+            int savedInstructionFontSize = Settings.Default.InstructionFontSize;
 
             if (savedInstructionFontSize < InstructionFontMin || savedInstructionFontSize > InstructionFontMax)
             {
@@ -184,6 +180,15 @@ namespace Recipe_Writer
             
             // Labels
             lblPortions.Text = strings.Portions;
+
+            lblSearchByIngredients.Text = strings.SearchByIngredients;
+            lblSearchIngredient1.Text = strings.SearchIngredient1;
+            lblSearchIngredient2.Text = strings.SearchIngredient2;
+            lblSearchIngredient3.Text = strings.SearchIngredient3;
+
+            // Checkboxes
+            chkFilterRecipesForSmallBudget.Text = strings.FilterRecipesForSmallBudget;
+            chkFilterRecipesForThreeStars.Text = strings.FilterRecipesForThreeStars;
         }
 
         /// <summary>
@@ -194,7 +199,7 @@ namespace Recipe_Writer
         /// </summary>
         private void frmMain_Load(object sender, EventArgs e)
         {
-            int nbPersonsSet = Properties.Settings.Default.NbPortionsSet;
+            int nbPersonsSet = Settings.Default.NbPortionsSet;
             nudPortions.Value = nbPersonsSet;
 
             txtTitleSearch.Focus();
@@ -434,7 +439,7 @@ namespace Recipe_Writer
             if (!pnlSlideMenu.Visible)
             {
                 // Opening slide menu animation
-                pnlSlideMenu.Width = 360;
+                pnlSlideMenu.Width = 464;
                 Animations.Animate(pnlSlideMenu, Animations.Effect.Slide, 250, 0);
                 this.Refresh();
             }
@@ -1453,10 +1458,10 @@ namespace Recipe_Writer
                 return;
             }
 
-            Properties.Settings.Default.NbPortionsSet = Convert.ToInt32(nudPortions.Value);
+            Settings.Default.NbPortionsSet = Convert.ToInt32(nudPortions.Value);
 
             // Save value for next sessions
-            Properties.Settings.Default.Save();
+            Settings.Default.Save();
 
             // Calls the function that will read the ingredients needed to make the recipe
             DisplayRecipeInfos(_currentDisplayedRecipe.Id);
@@ -1472,7 +1477,7 @@ namespace Recipe_Writer
             {
                 // Forces dialog culture to match the app language
                 System.Threading.Thread.CurrentThread.CurrentUICulture =
-                    new System.Globalization.CultureInfo(Properties.Settings.Default.AppLanguageCode);
+                    new System.Globalization.CultureInfo(Settings.Default.AppLanguageCode);
 
                 // Creates a fresh dialog so it uses the correct culture
                 using (OpenFileDialog ofd = new OpenFileDialog())
@@ -1614,60 +1619,60 @@ namespace Recipe_Writer
 
         private void pnlScore_MouseHover(object sender, EventArgs e)
         {
-            picScore1.BackgroundImage = Recipe_Writer.Properties.Resources._1_star_disabled;
-            picScore2.BackgroundImage = Recipe_Writer.Properties.Resources._1_star_disabled;
-            picScore3.BackgroundImage = Recipe_Writer.Properties.Resources._1_star_disabled;
+            picScore1.BackgroundImage = Resources._1_star_disabled;
+            picScore2.BackgroundImage = Resources._1_star_disabled;
+            picScore3.BackgroundImage = Resources._1_star_disabled;
         }
 
         private void picScore1_MouseHover(object sender, EventArgs e)
         {
-            picScore1.BackgroundImage = Recipe_Writer.Properties.Resources._1_star;
-            picScore2.BackgroundImage = Recipe_Writer.Properties.Resources._1_star_disabled;
-            picScore3.BackgroundImage = Recipe_Writer.Properties.Resources._1_star_disabled;
+            picScore1.BackgroundImage = Resources._1_star;
+            picScore2.BackgroundImage = Resources._1_star_disabled;
+            picScore3.BackgroundImage = Resources._1_star_disabled;
         }
 
         private void picScore2_MouseHover(object sender, EventArgs e)
         {
-            picScore1.BackgroundImage = Recipe_Writer.Properties.Resources._1_star;
-            picScore2.BackgroundImage = Recipe_Writer.Properties.Resources._1_star;
-            picScore3.BackgroundImage = Recipe_Writer.Properties.Resources._1_star_disabled;
+            picScore1.BackgroundImage = Resources._1_star;
+            picScore2.BackgroundImage = Resources._1_star;
+            picScore3.BackgroundImage = Resources._1_star_disabled;
         }
 
         private void picScore3_MouseHover(object sender, EventArgs e)
         {
-            picScore1.BackgroundImage = Recipe_Writer.Properties.Resources._1_star;
-            picScore2.BackgroundImage = Recipe_Writer.Properties.Resources._1_star;
-            picScore3.BackgroundImage = Recipe_Writer.Properties.Resources._1_star;
+            picScore1.BackgroundImage = Resources._1_star;
+            picScore2.BackgroundImage = Resources._1_star;
+            picScore3.BackgroundImage = Resources._1_star;
         }
 
         private void pnlScore_MouseLeave(object sender, EventArgs e)
         {
             if (_currentDisplayedRecipe.Score == 0)
             {
-                picScore1.BackgroundImage = Recipe_Writer.Properties.Resources._1_star_disabled;
-                picScore2.BackgroundImage = Recipe_Writer.Properties.Resources._1_star_disabled;
-                picScore3.BackgroundImage = Recipe_Writer.Properties.Resources._1_star_disabled;
+                picScore1.BackgroundImage = Resources._1_star_disabled;
+                picScore2.BackgroundImage = Resources._1_star_disabled;
+                picScore3.BackgroundImage = Resources._1_star_disabled;
 
             }
             else if (_currentDisplayedRecipe.Score == 1)
             {
-                picScore1.BackgroundImage = Recipe_Writer.Properties.Resources._1_star;
-                picScore2.BackgroundImage = Recipe_Writer.Properties.Resources._1_star_disabled;
-                picScore3.BackgroundImage = Recipe_Writer.Properties.Resources._1_star_disabled;
+                picScore1.BackgroundImage = Resources._1_star;
+                picScore2.BackgroundImage = Resources._1_star_disabled;
+                picScore3.BackgroundImage = Resources._1_star_disabled;
 
             }
             else if (_currentDisplayedRecipe.Score == 2)
             {
-                picScore1.BackgroundImage = Recipe_Writer.Properties.Resources._1_star;
-                picScore2.BackgroundImage = Recipe_Writer.Properties.Resources._1_star;
-                picScore3.BackgroundImage = Recipe_Writer.Properties.Resources._1_star_disabled;
+                picScore1.BackgroundImage = Resources._1_star;
+                picScore2.BackgroundImage = Resources._1_star;
+                picScore3.BackgroundImage = Resources._1_star_disabled;
 
             }
             else if (_currentDisplayedRecipe.Score == 3)
             {
-                picScore1.BackgroundImage = Recipe_Writer.Properties.Resources._1_star;
-                picScore2.BackgroundImage = Recipe_Writer.Properties.Resources._1_star;
-                picScore3.BackgroundImage = Recipe_Writer.Properties.Resources._1_star;
+                picScore1.BackgroundImage = Resources._1_star;
+                picScore2.BackgroundImage = Resources._1_star;
+                picScore3.BackgroundImage = Resources._1_star;
             }
         }
 
@@ -1777,7 +1782,7 @@ namespace Recipe_Writer
             }
 
             // Appelle la base de données avec les filtres sélectionnés
-            List<string> listTitlesRequested = dbConn.SearchRecipesByIngredients(searchIngredientsInputList, Properties.Settings.Default.AppLanguageCode, filterForSmallBudget, filterForThreeStars);
+            List<string> listTitlesRequested = dbConn.SearchRecipesByIngredients(searchIngredientsInputList, Settings.Default.AppLanguageCode, filterForSmallBudget, filterForThreeStars);
 
             // Ajoute les résultats à la liste
             foreach (string titleItem in listTitlesRequested)

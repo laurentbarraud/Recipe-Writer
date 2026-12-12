@@ -1,7 +1,7 @@
 ﻿/// <file>frmNewRecipeBasicInfosInput.cs</file>
 /// <author>Laurent Barraud</author>
-/// <version>1.2.2</version>
-/// <date>November 29th 2026</date>
+/// <version>1.2.3</version>
+/// <date>December 12th 2026</date>
 
 using System;
 using System.Collections.Generic;
@@ -62,7 +62,7 @@ namespace Recipe_Writer
             cmbRecipeLanguage.DataSource = supportedLanguages;
 
             // Default selected language in the combo box based on the app language
-            string currentLanguageCode = Properties.Settings.Default.AppLanguageCode;
+            string currentLanguageCode = Settings.Default.AppLanguageCode;
             
             if (!supportedLanguages.Any(language => language.LanguageCode == currentLanguageCode))
             {

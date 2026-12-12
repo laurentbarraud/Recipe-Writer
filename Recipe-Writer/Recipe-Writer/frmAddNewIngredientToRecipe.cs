@@ -1,7 +1,7 @@
 ﻿/// <file>frmNewIngredient.cs</file>
 /// <author>Laurent Barraud</author>
-/// <version>1.2.2</version>
-/// <date>November 29th 2026</date>
+/// <version>1.2.3</version>
+/// <date>December 12th 2026</date>
 
 using System;
 using System.Collections.Generic;
@@ -66,7 +66,9 @@ namespace Recipe_Writer
         {
             if (!double.TryParse(txtQtyIngredientNeeded.Text, out double parsedQtyIngredient))
             {
-                MessageBox.Show("Veuillez entrer un nombre réel valide pour la quantité de l'ingrédient", "Erreur", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                MessageBox.Show(strings.ErrorInvalidIngredientQuantity, strings.Error,
+                MessageBoxButtons.OK, MessageBoxIcon.Error);
+                
                 return;
             }
 

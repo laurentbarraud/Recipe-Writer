@@ -1,10 +1,8 @@
 ﻿/// <file>frmAbout.cs</file>
 /// <author>Laurent Barraud</author>
-/// <version>1.2.2</version>
-/// <date>November 29th 2026</date>
+/// <version>1.2.3</version>
+/// <date>December 12th 2026</date>
 
-
-using Recipe_Writer.Properties;
 using System;
 using System.Collections.Generic;
 using System.Globalization;
@@ -16,7 +14,7 @@ using System.Windows.Forms;
 namespace Recipe_Writer
 {
     public partial class frmSettings : Form
-    { 
+    {
         // Reference to the main form
         private readonly frmMain _frmMain;
 
@@ -38,11 +36,11 @@ namespace Recipe_Writer
             // Form title
             this.Text = strings.Settings;
 
-            // Label
+            // Labels
             lblAppLanguage.Text = strings.AppLanguage;
-
+           
             // Language ComboBox initialization
-            string currentLanguageCode = Properties.Settings.Default.AppLanguageCode;
+            string currentLanguageCode = Settings.Default.AppLanguageCode;
 
             var supportedLanguages = new List<LanguageItem>
             {
@@ -125,10 +123,10 @@ namespace Recipe_Writer
             string selectedLanguageCode = cmbAppLanguage.SelectedValue.ToString();
 
             // Only proceeds if the language actually changed
-            if (selectedLanguageCode != Properties.Settings.Default.AppLanguageCode)
+            if (selectedLanguageCode != Settings.Default.AppLanguageCode)
             {
-                Properties.Settings.Default.AppLanguageCode = selectedLanguageCode;
-                Properties.Settings.Default.Save();
+                Settings.Default.AppLanguageCode = selectedLanguageCode;
+                Settings.Default.Save();
 
                 // Applies culture
                 CultureInfo culture = new CultureInfo(selectedLanguageCode);

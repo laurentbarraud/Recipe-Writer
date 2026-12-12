@@ -1,10 +1,11 @@
 ﻿/// <file>frmEditIngredientName.cs</file>
 /// <author>Laurent Barraud</author>
-/// <version>1.2.2</version>
-/// <date>November 29th 2026</date>
+/// <version>1.2.3</version>
+/// <date>December 12th 2026</date>
 
 using System;
 using System.Collections.Generic;
+using System.ComponentModel;
 using System.Windows.Forms;
 
 namespace Recipe_Writer
@@ -23,6 +24,7 @@ namespace Recipe_Writer
 
         // Public properties
 
+        [DesignerSerializationVisibility(DesignerSerializationVisibility.Hidden)]
         public int IdIngredientToEdit
         {
             get { return idIngredientToEdit; }
@@ -194,7 +196,7 @@ namespace Recipe_Writer
         private void LoadTypesAndScales()
         {
             // Determines active language with fallback to English
-            string appLanguageCode = Properties.Settings.Default.AppLanguageCode.ToLower();
+            string appLanguageCode = Settings.Default.AppLanguageCode.ToLower();
             if (appLanguageCode != "fr" && appLanguageCode != "en" && appLanguageCode != "es")
             {
                 appLanguageCode = "en";

@@ -210,7 +210,7 @@ ou rapport de bug,
 n’hésitez pas à me contacter.</value>
   </data>
   <data name="LicenceVersion" xml:space="preserve">
-    <value>v.1.2.1 - août 2026</value>
+    <value>v.1.2.3 - décembre 2026</value>
   </data>
   <data name="LicenceAuthor" xml:space="preserve">
     <value>Créé par Laurent Barraud.</value>
@@ -457,5 +457,62 @@ n’hésitez pas à me contacter.</value>
   </data>
   <data name="ToolStripMenuItemDeleteIngredient" xml:space="preserve">
     <value>Supprimer</value>
+  </data>
+  <data name="SearchByIngredients" xml:space="preserve">
+    <value>Rechercher par ingrédients</value>
+  </data>
+  <data name="SearchIngredient1" xml:space="preserve">
+    <value>Ingrédient 1</value>
+  </data>
+  <data name="SearchIngredient2" xml:space="preserve">
+    <value>Ingrédient 2</value>
+  </data>
+  <data name="SearchIngredient3" xml:space="preserve">
+    <value>Ingrédient 3</value>
+  </data>
+  <data name="FilterRecipesForSmallBudget" xml:space="preserve">
+    <value>Recettes à petit budget</value>
+  </data>
+  <data name="FilterRecipesForThreeStars" xml:space="preserve">
+    <value>Recettes 3 étoiles</value>
+  </data>
+  <data name="DataInsertionScriptNotFound" xml:space="preserve">
+    <value>Script d’insertion des données introuvable.</value>
+  </data>
+  <data name="TableCreationScriptNotFound" xml:space="preserve">
+    <value>No se encontró el script de creación de tablas.</value>
+  </data>
+  <data name="DatabaseIntegrityCheckFailed" xml:space="preserve">
+    <value>La vérification de l'intégrité de la base de données a échoué : {0}</value>
+  </data>
+  <data name="ErrorReorganizingIDs" xml:space="preserve">
+    <value>Une erreur est survenue lors de la réorganisation des identifiants : {0}</value>
+  </data>
+  <data name="ErrorDeletingIngredientFromRecipe" xml:space="preserve">
+    <value>Erreur pendant la suppression de l'ingrédient de la recette : {0}</value>
+  </data>
+  <data name="ErrorDeletingIngredient" xml:space="preserve">
+    <value>Erreur pendant la suppression de l'ingrédient : {0}</value>
+  </data>
+  <data name="ErrorOffsettingColumnValues" xml:space="preserve">
+    <value>Une erreur est survenue lors du décalage des valeurs de colonne : {0}</value>
+  </data>
+  <data name="Information" xml:space="preserve">
+    <value>Information</value>
+  </data>
+  <data name="ErrorInvalidIngredientQuantity" xml:space="preserve">
+    <value>Veuillez entrer un nombre réel valide pour la quantité de l'ingrédient.</value>
+  </data>
+  <data name="ErrorInstructionInsert" xml:space="preserve">
+    <value>Une erreur est survenue lors de l'ajout de l'instruction : {0}</value>
+  </data>
+  <data name="ImportIngredientsAndRecipes" xml:space="preserve">
+    <value>Importer les ingrédients et les recettes</value>
+  </data>
+  <data name="ExportAllIngredientsAndRecipes" xml:space="preserve">
+    <value>Exporter tous les ingrédients et toutes les recettes</value>
+  </data>
+  <data name="DeleteAllIngredientsAndRecipes" xml:space="preserve">
+    <value>Supprimer tous les ingrédients et toutes les recettes</value>
   </data>
 </root>

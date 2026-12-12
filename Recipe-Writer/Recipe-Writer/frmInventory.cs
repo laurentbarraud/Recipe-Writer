@@ -1,7 +1,7 @@
 ﻿/// <file>frmInventory.cs</file>
 /// <author>Laurent Barraud</author>
-/// <version>1.2.2</version>
-/// <date>November 29th 2026</date>
+/// <version>1.2.3</version>
+/// <date>December 12th 2026</date>
  
 using System;
 using System.ComponentModel;
@@ -65,7 +65,7 @@ namespace Recipe_Writer
         /// </summary>
         private void frmInventory_Load(object sender, EventArgs e)
         {
-            var cultureInfoCode = new System.Globalization.CultureInfo(Properties.Settings.Default.AppLanguageCode);
+            var cultureInfoCode = new System.Globalization.CultureInfo(Settings.Default.AppLanguageCode);
 
             // Tabs
             foreach (TabControl tabControl in this.Controls.OfType<TabControl>())
@@ -293,8 +293,7 @@ namespace Recipe_Writer
         private void mnuDeleteIngredient_Click(object sender, EventArgs e)
         {
             if (MessageBox.Show(strings.ConfirmDeleteIngredientFromDB,
-                   strings.ConfirmDeletion,
-                   MessageBoxButtons.YesNo,
+                   strings.ConfirmDeletion, MessageBoxButtons.YesNo,
                    MessageBoxIcon.Question) == DialogResult.Yes)
             {
                 _frmMain.dbConn.DeleteIngredientFromAllRecipesAndFromDB(_selectedIngredientId);

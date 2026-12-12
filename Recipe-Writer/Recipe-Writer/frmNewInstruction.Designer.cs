@@ -56,7 +56,7 @@
             // 
             // cmdValidate
             // 
-            this.cmdValidate.BackgroundImage = global::Recipe_Writer.Properties.Resources.validate;
+            this.cmdValidate.BackgroundImage = global::Recipe_Writer.Resources.validate;
             this.cmdValidate.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Zoom;
             this.cmdValidate.Cursor = System.Windows.Forms.Cursors.Hand;
             this.cmdValidate.FlatAppearance.BorderSize = 0;
@@ -70,7 +70,7 @@
             // 
             // cmdDelete
             // 
-            this.cmdDelete.BackgroundImage = global::Recipe_Writer.Properties.Resources.delete;
+            this.cmdDelete.BackgroundImage = global::Recipe_Writer.Resources.delete;
             this.cmdDelete.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Zoom;
             this.cmdDelete.Cursor = System.Windows.Forms.Cursors.Hand;
             this.cmdDelete.DialogResult = System.Windows.Forms.DialogResult.Cancel;

@@ -1,13 +1,13 @@
 ﻿/// <file>UIHoverHelper.cs</file>
 /// <author>Laurent Barraud</author>
-/// <version>1.2.2</version>
-/// <date>November 29th 2026</date>
+/// <version>1.2.3</version>
+/// <date>December 12th 2026</date>
 
+using Recipe_Writer;
 using System;
 using System.Collections.Generic;
 using System.Drawing;
 using System.Windows.Forms;
-using Recipe_Writer.Properties;
 
 public static class UIHoverHelper
 {

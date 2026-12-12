@@ -28,682 +28,597 @@
         /// </summary>
         private void InitializeComponent()
         {
-            this.lblHowToUse = new System.Windows.Forms.Label();
-            this.lblMondayRecipe = new System.Windows.Forms.Label();
-            this.lblTuesdayRecipe = new System.Windows.Forms.Label();
-            this.lblWednesdayRecipe = new System.Windows.Forms.Label();
-            this.lblThursdayRecipe = new System.Windows.Forms.Label();
-            this.lblFridayRecipe = new System.Windows.Forms.Label();
-            this.lblSaturdayRecipe = new System.Windows.Forms.Label();
-            this.lblSundayRecipe = new System.Windows.Forms.Label();
-            this.lblMonday = new System.Windows.Forms.Label();
-            this.lblTuesday = new System.Windows.Forms.Label();
-            this.lblWednesday = new System.Windows.Forms.Label();
-            this.lblThursday = new System.Windows.Forms.Label();
-            this.lblFriday = new System.Windows.Forms.Label();
-            this.lblSaturday = new System.Windows.Forms.Label();
-            this.lblSunday = new System.Windows.Forms.Label();
-            this.cmdSundayCooked = new System.Windows.Forms.Button();
-            this.cmdSaturdayCooked = new System.Windows.Forms.Button();
-            this.cmdFridayCooked = new System.Windows.Forms.Button();
-            this.cmdThursdayCooked = new System.Windows.Forms.Button();
-            this.cmdWednesdayCooked = new System.Windows.Forms.Button();
-            this.cmdTuesdayCooked = new System.Windows.Forms.Button();
-            this.cmdMondayCooked = new System.Windows.Forms.Button();
-            this.cmdSaturdayCancelled = new System.Windows.Forms.Button();
-            this.cmdFridayCancelled = new System.Windows.Forms.Button();
-            this.cmdThursdayCancelled = new System.Windows.Forms.Button();
-            this.cmdSundayCancelled = new System.Windows.Forms.Button();
-            this.cmdWednesdayCancelled = new System.Windows.Forms.Button();
-            this.cmdTuesdayCancelled = new System.Windows.Forms.Button();
-            this.cmdMondayCancelled = new System.Windows.Forms.Button();
-            this.cmdValidate = new System.Windows.Forms.Button();
-            this.nudMondayPortions = new System.Windows.Forms.NumericUpDown();
-            this.nudTuesdayPortions = new System.Windows.Forms.NumericUpDown();
-            this.nudWednesdayPortions = new System.Windows.Forms.NumericUpDown();
-            this.nudThursdayPortions = new System.Windows.Forms.NumericUpDown();
-            this.nudFridayPortions = new System.Windows.Forms.NumericUpDown();
-            this.nudSaturdayPortions = new System.Windows.Forms.NumericUpDown();
-            this.nudSundayPortions = new System.Windows.Forms.NumericUpDown();
-            ((System.ComponentModel.ISupportInitialize)(this.nudMondayPortions)).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)(this.nudTuesdayPortions)).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)(this.nudWednesdayPortions)).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)(this.nudThursdayPortions)).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)(this.nudFridayPortions)).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)(this.nudSaturdayPortions)).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)(this.nudSundayPortions)).BeginInit();
-            this.SuspendLayout();
+            lblHowToUse = new Label();
+            lblMondayRecipe = new Label();
+            lblTuesdayRecipe = new Label();
+            lblWednesdayRecipe = new Label();
+            lblThursdayRecipe = new Label();
+            lblFridayRecipe = new Label();
+            lblSaturdayRecipe = new Label();
+            lblSundayRecipe = new Label();
+            lblMonday = new Label();
+            lblTuesday = new Label();
+            lblWednesday = new Label();
+            lblThursday = new Label();
+            lblFriday = new Label();
+            lblSaturday = new Label();
+            lblSunday = new Label();
+            cmdSundayCooked = new Button();
+            cmdSaturdayCooked = new Button();
+            cmdFridayCooked = new Button();
+            cmdThursdayCooked = new Button();
+            cmdWednesdayCooked = new Button();
+            cmdTuesdayCooked = new Button();
+            cmdMondayCooked = new Button();
+            cmdSaturdayCancelled = new Button();
+            cmdFridayCancelled = new Button();
+            cmdThursdayCancelled = new Button();
+            cmdSundayCancelled = new Button();
+            cmdWednesdayCancelled = new Button();
+            cmdTuesdayCancelled = new Button();
+            cmdMondayCancelled = new Button();
+            cmdValidate = new Button();
+            nudMondayPortions = new NumericUpDown();
+            nudTuesdayPortions = new NumericUpDown();
+            nudWednesdayPortions = new NumericUpDown();
+            nudThursdayPortions = new NumericUpDown();
+            nudFridayPortions = new NumericUpDown();
+            nudSaturdayPortions = new NumericUpDown();
+            nudSundayPortions = new NumericUpDown();
+            ((System.ComponentModel.ISupportInitialize)nudMondayPortions).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)nudTuesdayPortions).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)nudWednesdayPortions).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)nudThursdayPortions).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)nudFridayPortions).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)nudSaturdayPortions).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)nudSundayPortions).BeginInit();
+            SuspendLayout();
             // 
             // lblHowToUse
             // 
-            this.lblHowToUse.Location = new System.Drawing.Point(234, 297);
-            this.lblHowToUse.Name = "lblHowToUse";
-            this.lblHowToUse.Size = new System.Drawing.Size(315, 70);
-            this.lblHowToUse.TabIndex = 29;
-            this.lblHowToUse.Text = "Glissez-déposez le titre d’une recette dans la case de votre choix, ou sélectionn" +
-    "ez son titre et double-cliquez sur une case vide pour l’attribuer.";
+            lblHowToUse.Location = new Point(234, 311);
+            lblHowToUse.Name = "lblHowToUse";
+            lblHowToUse.Size = new Size(315, 91);
+            lblHowToUse.TabIndex = 29;
+            lblHowToUse.Text = "Glissez-déposez le titre d’une recette dans la case de votre choix, ou sélectionnez son titre et double-cliquez sur une case vide pour l’attribuer.";
             // 
             // lblMondayRecipe
             // 
-            this.lblMondayRecipe.AllowDrop = true;
-            this.lblMondayRecipe.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            this.lblMondayRecipe.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F);
-            this.lblMondayRecipe.Location = new System.Drawing.Point(36, 46);
-            this.lblMondayRecipe.Name = "lblMondayRecipe";
-            this.lblMondayRecipe.Size = new System.Drawing.Size(167, 64);
-            this.lblMondayRecipe.TabIndex = 0;
-            this.lblMondayRecipe.TextChanged += new System.EventHandler(this.lblMondayRecipe_TextChanged);
-            this.lblMondayRecipe.DragDrop += new System.Windows.Forms.DragEventHandler(this.lblMondayRecipe_DragDrop);
-            this.lblMondayRecipe.DragEnter += new System.Windows.Forms.DragEventHandler(this.lblMondayRecipe_DragEnter);
-            this.lblMondayRecipe.DoubleClick += new System.EventHandler(this.lblMondayRecipe_DoubleClick);
+            lblMondayRecipe.AllowDrop = true;
+            lblMondayRecipe.BorderStyle = BorderStyle.FixedSingle;
+            lblMondayRecipe.Font = new Font("Microsoft Sans Serif", 9F);
+            lblMondayRecipe.Location = new Point(36, 46);
+            lblMondayRecipe.Name = "lblMondayRecipe";
+            lblMondayRecipe.Size = new Size(167, 64);
+            lblMondayRecipe.TabIndex = 0;
+            lblMondayRecipe.TextChanged += lblMondayRecipe_TextChanged;
+            lblMondayRecipe.DragDrop += lblMondayRecipe_DragDrop;
+            lblMondayRecipe.DragEnter += lblMondayRecipe_DragEnter;
+            lblMondayRecipe.DoubleClick += lblMondayRecipe_DoubleClick;
             // 
             // lblTuesdayRecipe
             // 
-            this.lblTuesdayRecipe.AllowDrop = true;
-            this.lblTuesdayRecipe.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            this.lblTuesdayRecipe.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F);
-            this.lblTuesdayRecipe.Location = new System.Drawing.Point(211, 45);
-            this.lblTuesdayRecipe.Name = "lblTuesdayRecipe";
-            this.lblTuesdayRecipe.Size = new System.Drawing.Size(166, 64);
-            this.lblTuesdayRecipe.TabIndex = 3;
-            this.lblTuesdayRecipe.TextChanged += new System.EventHandler(this.lblTuesdayRecipe_TextChanged);
-            this.lblTuesdayRecipe.DragDrop += new System.Windows.Forms.DragEventHandler(this.lblTuesdayRecipe_DragDrop);
-            this.lblTuesdayRecipe.DragEnter += new System.Windows.Forms.DragEventHandler(this.lblTuesdayRecipe_DragEnter);
-            this.lblTuesdayRecipe.DoubleClick += new System.EventHandler(this.lblTuesdayRecipe_DoubleClick);
+            lblTuesdayRecipe.AllowDrop = true;
+            lblTuesdayRecipe.BorderStyle = BorderStyle.FixedSingle;
+            lblTuesdayRecipe.Font = new Font("Microsoft Sans Serif", 9F);
+            lblTuesdayRecipe.Location = new Point(211, 45);
+            lblTuesdayRecipe.Name = "lblTuesdayRecipe";
+            lblTuesdayRecipe.Size = new Size(166, 64);
+            lblTuesdayRecipe.TabIndex = 3;
+            lblTuesdayRecipe.TextChanged += lblTuesdayRecipe_TextChanged;
+            lblTuesdayRecipe.DragDrop += lblTuesdayRecipe_DragDrop;
+            lblTuesdayRecipe.DragEnter += lblTuesdayRecipe_DragEnter;
+            lblTuesdayRecipe.DoubleClick += lblTuesdayRecipe_DoubleClick;
             // 
             // lblWednesdayRecipe
             // 
-            this.lblWednesdayRecipe.AllowDrop = true;
-            this.lblWednesdayRecipe.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            this.lblWednesdayRecipe.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F);
-            this.lblWednesdayRecipe.Location = new System.Drawing.Point(382, 46);
-            this.lblWednesdayRecipe.Name = "lblWednesdayRecipe";
-            this.lblWednesdayRecipe.Size = new System.Drawing.Size(166, 64);
-            this.lblWednesdayRecipe.TabIndex = 6;
-            this.lblWednesdayRecipe.TextChanged += new System.EventHandler(this.lblWednesdayRecipe_TextChanged);
-            this.lblWednesdayRecipe.DragDrop += new System.Windows.Forms.DragEventHandler(this.lblWednesdayRecipe_DragDrop);
-            this.lblWednesdayRecipe.DragEnter += new System.Windows.Forms.DragEventHandler(this.lblWednesdayRecipe_DragEnter);
-            this.lblWednesdayRecipe.DoubleClick += new System.EventHandler(this.lblWednesdayRecipe_DoubleClick);
+            lblWednesdayRecipe.AllowDrop = true;
+            lblWednesdayRecipe.BorderStyle = BorderStyle.FixedSingle;
+            lblWednesdayRecipe.Font = new Font("Microsoft Sans Serif", 9F);
+            lblWednesdayRecipe.Location = new Point(382, 46);
+            lblWednesdayRecipe.Name = "lblWednesdayRecipe";
+            lblWednesdayRecipe.Size = new Size(166, 64);
+            lblWednesdayRecipe.TabIndex = 6;
+            lblWednesdayRecipe.TextChanged += lblWednesdayRecipe_TextChanged;
+            lblWednesdayRecipe.DragDrop += lblWednesdayRecipe_DragDrop;
+            lblWednesdayRecipe.DragEnter += lblWednesdayRecipe_DragEnter;
+            lblWednesdayRecipe.DoubleClick += lblWednesdayRecipe_DoubleClick;
             // 
             // lblThursdayRecipe
             // 
-            this.lblThursdayRecipe.AllowDrop = true;
-            this.lblThursdayRecipe.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            this.lblThursdayRecipe.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F);
-            this.lblThursdayRecipe.Location = new System.Drawing.Point(37, 179);
-            this.lblThursdayRecipe.Name = "lblThursdayRecipe";
-            this.lblThursdayRecipe.Size = new System.Drawing.Size(166, 63);
-            this.lblThursdayRecipe.TabIndex = 9;
-            this.lblThursdayRecipe.TextChanged += new System.EventHandler(this.lblThursdayRecipe_TextChanged);
-            this.lblThursdayRecipe.DragDrop += new System.Windows.Forms.DragEventHandler(this.lblThursdayRecipe_DragDrop);
-            this.lblThursdayRecipe.DragEnter += new System.Windows.Forms.DragEventHandler(this.lblThursdayRecipe_DragEnter);
-            this.lblThursdayRecipe.DoubleClick += new System.EventHandler(this.lblThursdayRecipe_DoubleClick);
+            lblThursdayRecipe.AllowDrop = true;
+            lblThursdayRecipe.BorderStyle = BorderStyle.FixedSingle;
+            lblThursdayRecipe.Font = new Font("Microsoft Sans Serif", 9F);
+            lblThursdayRecipe.Location = new Point(37, 179);
+            lblThursdayRecipe.Name = "lblThursdayRecipe";
+            lblThursdayRecipe.Size = new Size(166, 63);
+            lblThursdayRecipe.TabIndex = 9;
+            lblThursdayRecipe.TextChanged += lblThursdayRecipe_TextChanged;
+            lblThursdayRecipe.DragDrop += lblThursdayRecipe_DragDrop;
+            lblThursdayRecipe.DragEnter += lblThursdayRecipe_DragEnter;
+            lblThursdayRecipe.DoubleClick += lblThursdayRecipe_DoubleClick;
             // 
             // lblFridayRecipe
             // 
-            this.lblFridayRecipe.AllowDrop = true;
-            this.lblFridayRecipe.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            this.lblFridayRecipe.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F);
-            this.lblFridayRecipe.Location = new System.Drawing.Point(211, 179);
-            this.lblFridayRecipe.Name = "lblFridayRecipe";
-            this.lblFridayRecipe.Size = new System.Drawing.Size(166, 63);
-            this.lblFridayRecipe.TabIndex = 12;
-            this.lblFridayRecipe.TextChanged += new System.EventHandler(this.lblFridayRecipe_TextChanged);
-            this.lblFridayRecipe.DragDrop += new System.Windows.Forms.DragEventHandler(this.lblFridayRecipe_DragDrop);
-            this.lblFridayRecipe.DragEnter += new System.Windows.Forms.DragEventHandler(this.lblFridayRecipe_DragEnter);
-            this.lblFridayRecipe.DoubleClick += new System.EventHandler(this.lblFridayRecipe_DoubleClick);
+            lblFridayRecipe.AllowDrop = true;
+            lblFridayRecipe.BorderStyle = BorderStyle.FixedSingle;
+            lblFridayRecipe.Font = new Font("Microsoft Sans Serif", 9F);
+            lblFridayRecipe.Location = new Point(211, 179);
+            lblFridayRecipe.Name = "lblFridayRecipe";
+            lblFridayRecipe.Size = new Size(166, 63);
+            lblFridayRecipe.TabIndex = 12;
+            lblFridayRecipe.TextChanged += lblFridayRecipe_TextChanged;
+            lblFridayRecipe.DragDrop += lblFridayRecipe_DragDrop;
+            lblFridayRecipe.DragEnter += lblFridayRecipe_DragEnter;
+            lblFridayRecipe.DoubleClick += lblFridayRecipe_DoubleClick;
             // 
             // lblSaturdayRecipe
             // 
-            this.lblSaturdayRecipe.AllowDrop = true;
-            this.lblSaturdayRecipe.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            this.lblSaturdayRecipe.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F);
-            this.lblSaturdayRecipe.Location = new System.Drawing.Point(382, 179);
-            this.lblSaturdayRecipe.Name = "lblSaturdayRecipe";
-            this.lblSaturdayRecipe.Size = new System.Drawing.Size(166, 63);
-            this.lblSaturdayRecipe.TabIndex = 15;
-            this.lblSaturdayRecipe.TextChanged += new System.EventHandler(this.lblSaturdayRecipe_TextChanged);
-            this.lblSaturdayRecipe.DragDrop += new System.Windows.Forms.DragEventHandler(this.lblSaturdayRecipe_DragDrop);
-            this.lblSaturdayRecipe.DragEnter += new System.Windows.Forms.DragEventHandler(this.lblSaturdayRecipe_DragEnter);
-            this.lblSaturdayRecipe.DoubleClick += new System.EventHandler(this.lblSaturdayRecipe_DoubleClick);
+            lblSaturdayRecipe.AllowDrop = true;
+            lblSaturdayRecipe.BorderStyle = BorderStyle.FixedSingle;
+            lblSaturdayRecipe.Font = new Font("Microsoft Sans Serif", 9F);
+            lblSaturdayRecipe.Location = new Point(382, 179);
+            lblSaturdayRecipe.Name = "lblSaturdayRecipe";
+            lblSaturdayRecipe.Size = new Size(166, 63);
+            lblSaturdayRecipe.TabIndex = 15;
+            lblSaturdayRecipe.TextChanged += lblSaturdayRecipe_TextChanged;
+            lblSaturdayRecipe.DragDrop += lblSaturdayRecipe_DragDrop;
+            lblSaturdayRecipe.DragEnter += lblSaturdayRecipe_DragEnter;
+            lblSaturdayRecipe.DoubleClick += lblSaturdayRecipe_DoubleClick;
             // 
             // lblSundayRecipe
             // 
-            this.lblSundayRecipe.AllowDrop = true;
-            this.lblSundayRecipe.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            this.lblSundayRecipe.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F);
-            this.lblSundayRecipe.Location = new System.Drawing.Point(37, 313);
-            this.lblSundayRecipe.Name = "lblSundayRecipe";
-            this.lblSundayRecipe.Size = new System.Drawing.Size(166, 63);
-            this.lblSundayRecipe.TabIndex = 18;
-            this.lblSundayRecipe.TextChanged += new System.EventHandler(this.lblSundayRecipe_TextChanged);
-            this.lblSundayRecipe.DragDrop += new System.Windows.Forms.DragEventHandler(this.lblSundayRecipe_DragDrop);
-            this.lblSundayRecipe.DragEnter += new System.Windows.Forms.DragEventHandler(this.lblSundayRecipe_DragEnter);
-            this.lblSundayRecipe.DoubleClick += new System.EventHandler(this.lblSundayRecipe_DoubleClick);
+            lblSundayRecipe.AllowDrop = true;
+            lblSundayRecipe.BorderStyle = BorderStyle.FixedSingle;
+            lblSundayRecipe.Font = new Font("Microsoft Sans Serif", 9F);
+            lblSundayRecipe.Location = new Point(37, 313);
+            lblSundayRecipe.Name = "lblSundayRecipe";
+            lblSundayRecipe.Size = new Size(166, 63);
+            lblSundayRecipe.TabIndex = 18;
+            lblSundayRecipe.TextChanged += lblSundayRecipe_TextChanged;
+            lblSundayRecipe.DragDrop += lblSundayRecipe_DragDrop;
+            lblSundayRecipe.DragEnter += lblSundayRecipe_DragEnter;
+            lblSundayRecipe.DoubleClick += lblSundayRecipe_DoubleClick;
             // 
             // lblMonday
             // 
-            this.lblMonday.Font = new System.Drawing.Font("Microsoft Sans Serif", 10.2F);
-            this.lblMonday.Location = new System.Drawing.Point(35, 14);
-            this.lblMonday.Name = "lblMonday";
-            this.lblMonday.Size = new System.Drawing.Size(168, 23);
-            this.lblMonday.TabIndex = 22;
-            this.lblMonday.Text = "Lundi";
-            this.lblMonday.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
+            lblMonday.Font = new Font("Microsoft Sans Serif", 10.2F);
+            lblMonday.Location = new Point(35, 14);
+            lblMonday.Name = "lblMonday";
+            lblMonday.Size = new Size(168, 23);
+            lblMonday.TabIndex = 22;
+            lblMonday.Text = "Lundi";
+            lblMonday.TextAlign = ContentAlignment.MiddleCenter;
             // 
             // lblTuesday
             // 
-            this.lblTuesday.Font = new System.Drawing.Font("Microsoft Sans Serif", 10.2F);
-            this.lblTuesday.Location = new System.Drawing.Point(212, 14);
-            this.lblTuesday.Name = "lblTuesday";
-            this.lblTuesday.Size = new System.Drawing.Size(168, 23);
-            this.lblTuesday.TabIndex = 23;
-            this.lblTuesday.Text = "Mardi";
-            this.lblTuesday.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
+            lblTuesday.Font = new Font("Microsoft Sans Serif", 10.2F);
+            lblTuesday.Location = new Point(212, 14);
+            lblTuesday.Name = "lblTuesday";
+            lblTuesday.Size = new Size(168, 23);
+            lblTuesday.TabIndex = 23;
+            lblTuesday.Text = "Mardi";
+            lblTuesday.TextAlign = ContentAlignment.MiddleCenter;
             // 
             // lblWednesday
             // 
-            this.lblWednesday.Font = new System.Drawing.Font("Microsoft Sans Serif", 10.2F);
-            this.lblWednesday.Location = new System.Drawing.Point(381, 14);
-            this.lblWednesday.Name = "lblWednesday";
-            this.lblWednesday.Size = new System.Drawing.Size(168, 23);
-            this.lblWednesday.TabIndex = 24;
-            this.lblWednesday.Text = "Mercredi";
-            this.lblWednesday.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
+            lblWednesday.Font = new Font("Microsoft Sans Serif", 10.2F);
+            lblWednesday.Location = new Point(381, 14);
+            lblWednesday.Name = "lblWednesday";
+            lblWednesday.Size = new Size(168, 23);
+            lblWednesday.TabIndex = 24;
+            lblWednesday.Text = "Mercredi";
+            lblWednesday.TextAlign = ContentAlignment.MiddleCenter;
             // 
             // lblThursday
             // 
-            this.lblThursday.Font = new System.Drawing.Font("Microsoft Sans Serif", 10.2F);
-            this.lblThursday.Location = new System.Drawing.Point(33, 145);
-            this.lblThursday.Name = "lblThursday";
-            this.lblThursday.Size = new System.Drawing.Size(168, 23);
-            this.lblThursday.TabIndex = 25;
-            this.lblThursday.Text = "Jeudi";
-            this.lblThursday.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
+            lblThursday.Font = new Font("Microsoft Sans Serif", 10.2F);
+            lblThursday.Location = new Point(33, 145);
+            lblThursday.Name = "lblThursday";
+            lblThursday.Size = new Size(168, 23);
+            lblThursday.TabIndex = 25;
+            lblThursday.Text = "Jeudi";
+            lblThursday.TextAlign = ContentAlignment.MiddleCenter;
             // 
             // lblFriday
             // 
-            this.lblFriday.Font = new System.Drawing.Font("Microsoft Sans Serif", 10.2F);
-            this.lblFriday.Location = new System.Drawing.Point(208, 145);
-            this.lblFriday.Name = "lblFriday";
-            this.lblFriday.Size = new System.Drawing.Size(168, 23);
-            this.lblFriday.TabIndex = 26;
-            this.lblFriday.Text = "Vendredi";
-            this.lblFriday.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
+            lblFriday.Font = new Font("Microsoft Sans Serif", 10.2F);
+            lblFriday.Location = new Point(208, 145);
+            lblFriday.Name = "lblFriday";
+            lblFriday.Size = new Size(168, 23);
+            lblFriday.TabIndex = 26;
+            lblFriday.Text = "Vendredi";
+            lblFriday.TextAlign = ContentAlignment.MiddleCenter;
             // 
             // lblSaturday
             // 
-            this.lblSaturday.Font = new System.Drawing.Font("Microsoft Sans Serif", 10.2F);
-            this.lblSaturday.Location = new System.Drawing.Point(380, 145);
-            this.lblSaturday.Name = "lblSaturday";
-            this.lblSaturday.Size = new System.Drawing.Size(168, 23);
-            this.lblSaturday.TabIndex = 27;
-            this.lblSaturday.Text = "Samedi";
-            this.lblSaturday.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
+            lblSaturday.Font = new Font("Microsoft Sans Serif", 10.2F);
+            lblSaturday.Location = new Point(380, 145);
+            lblSaturday.Name = "lblSaturday";
+            lblSaturday.Size = new Size(168, 23);
+            lblSaturday.TabIndex = 27;
+            lblSaturday.Text = "Samedi";
+            lblSaturday.TextAlign = ContentAlignment.MiddleCenter;
             // 
             // lblSunday
             // 
-            this.lblSunday.Font = new System.Drawing.Font("Microsoft Sans Serif", 10.2F);
-            this.lblSunday.Location = new System.Drawing.Point(35, 273);
-            this.lblSunday.Name = "lblSunday";
-            this.lblSunday.Size = new System.Drawing.Size(168, 23);
-            this.lblSunday.TabIndex = 28;
-            this.lblSunday.Text = "Dimanche";
-            this.lblSunday.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
+            lblSunday.Font = new Font("Microsoft Sans Serif", 10.2F);
+            lblSunday.Location = new Point(35, 273);
+            lblSunday.Name = "lblSunday";
+            lblSunday.Size = new Size(168, 23);
+            lblSunday.TabIndex = 28;
+            lblSunday.Text = "Dimanche";
+            lblSunday.TextAlign = ContentAlignment.MiddleCenter;
             // 
             // cmdSundayCooked
             // 
-            this.cmdSundayCooked.BackgroundImage = global::Recipe_Writer.Properties.Resources.recipeCooked;
-            this.cmdSundayCooked.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Zoom;
-            this.cmdSundayCooked.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.cmdSundayCooked.FlatAppearance.BorderSize = 0;
-            this.cmdSundayCooked.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.cmdSundayCooked.Location = new System.Drawing.Point(146, 377);
-            this.cmdSundayCooked.Name = "cmdSundayCooked";
-            this.cmdSundayCooked.Size = new System.Drawing.Size(50, 25);
-            this.cmdSundayCooked.TabIndex = 20;
-            this.cmdSundayCooked.UseVisualStyleBackColor = true;
-            this.cmdSundayCooked.Visible = false;
-            this.cmdSundayCooked.Click += new System.EventHandler(this.cmdSundayCooked_Click);
+            cmdSundayCooked.BackgroundImage = Resources.recipeCooked;
+            cmdSundayCooked.BackgroundImageLayout = ImageLayout.Zoom;
+            cmdSundayCooked.Cursor = Cursors.Hand;
+            cmdSundayCooked.FlatAppearance.BorderSize = 0;
+            cmdSundayCooked.FlatStyle = FlatStyle.Flat;
+            cmdSundayCooked.Location = new Point(146, 377);
+            cmdSundayCooked.Name = "cmdSundayCooked";
+            cmdSundayCooked.Size = new Size(50, 25);
+            cmdSundayCooked.TabIndex = 20;
+            cmdSundayCooked.UseVisualStyleBackColor = true;
+            cmdSundayCooked.Visible = false;
+            cmdSundayCooked.Click += cmdSundayCooked_Click;
             // 
             // cmdSaturdayCooked
             // 
-            this.cmdSaturdayCooked.BackgroundImage = global::Recipe_Writer.Properties.Resources.recipeCooked;
-            this.cmdSaturdayCooked.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Zoom;
-            this.cmdSaturdayCooked.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.cmdSaturdayCooked.FlatAppearance.BorderSize = 0;
-            this.cmdSaturdayCooked.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.cmdSaturdayCooked.Location = new System.Drawing.Point(491, 245);
-            this.cmdSaturdayCooked.Name = "cmdSaturdayCooked";
-            this.cmdSaturdayCooked.Size = new System.Drawing.Size(50, 25);
-            this.cmdSaturdayCooked.TabIndex = 17;
-            this.cmdSaturdayCooked.UseVisualStyleBackColor = true;
-            this.cmdSaturdayCooked.Visible = false;
-            this.cmdSaturdayCooked.Click += new System.EventHandler(this.cmdSaturdayCooked_Click);
+            cmdSaturdayCooked.BackgroundImage = Resources.recipeCooked;
+            cmdSaturdayCooked.BackgroundImageLayout = ImageLayout.Zoom;
+            cmdSaturdayCooked.Cursor = Cursors.Hand;
+            cmdSaturdayCooked.FlatAppearance.BorderSize = 0;
+            cmdSaturdayCooked.FlatStyle = FlatStyle.Flat;
+            cmdSaturdayCooked.Location = new Point(491, 245);
+            cmdSaturdayCooked.Name = "cmdSaturdayCooked";
+            cmdSaturdayCooked.Size = new Size(50, 25);
+            cmdSaturdayCooked.TabIndex = 17;
+            cmdSaturdayCooked.UseVisualStyleBackColor = true;
+            cmdSaturdayCooked.Visible = false;
+            cmdSaturdayCooked.Click += cmdSaturdayCooked_Click;
             // 
             // cmdFridayCooked
             // 
-            this.cmdFridayCooked.BackgroundImage = global::Recipe_Writer.Properties.Resources.recipeCooked;
-            this.cmdFridayCooked.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Zoom;
-            this.cmdFridayCooked.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.cmdFridayCooked.FlatAppearance.BorderSize = 0;
-            this.cmdFridayCooked.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.cmdFridayCooked.Location = new System.Drawing.Point(322, 244);
-            this.cmdFridayCooked.Name = "cmdFridayCooked";
-            this.cmdFridayCooked.Size = new System.Drawing.Size(50, 25);
-            this.cmdFridayCooked.TabIndex = 14;
-            this.cmdFridayCooked.UseVisualStyleBackColor = true;
-            this.cmdFridayCooked.Visible = false;
-            this.cmdFridayCooked.Click += new System.EventHandler(this.cmdFridayCooked_Click);
+            cmdFridayCooked.BackgroundImage = Resources.recipeCooked;
+            cmdFridayCooked.BackgroundImageLayout = ImageLayout.Zoom;
+            cmdFridayCooked.Cursor = Cursors.Hand;
+            cmdFridayCooked.FlatAppearance.BorderSize = 0;
+            cmdFridayCooked.FlatStyle = FlatStyle.Flat;
+            cmdFridayCooked.Location = new Point(322, 244);
+            cmdFridayCooked.Name = "cmdFridayCooked";
+            cmdFridayCooked.Size = new Size(50, 25);
+            cmdFridayCooked.TabIndex = 14;
+            cmdFridayCooked.UseVisualStyleBackColor = true;
+            cmdFridayCooked.Visible = false;
+            cmdFridayCooked.Click += cmdFridayCooked_Click;
             // 
             // cmdThursdayCooked
             // 
-            this.cmdThursdayCooked.BackgroundImage = global::Recipe_Writer.Properties.Resources.recipeCooked;
-            this.cmdThursdayCooked.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Zoom;
-            this.cmdThursdayCooked.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.cmdThursdayCooked.FlatAppearance.BorderSize = 0;
-            this.cmdThursdayCooked.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.cmdThursdayCooked.Location = new System.Drawing.Point(146, 244);
-            this.cmdThursdayCooked.Name = "cmdThursdayCooked";
-            this.cmdThursdayCooked.Size = new System.Drawing.Size(50, 25);
-            this.cmdThursdayCooked.TabIndex = 11;
-            this.cmdThursdayCooked.UseVisualStyleBackColor = true;
-            this.cmdThursdayCooked.Visible = false;
-            this.cmdThursdayCooked.Click += new System.EventHandler(this.cmdThursdayCooked_Click);
+            cmdThursdayCooked.BackgroundImage = Resources.recipeCooked;
+            cmdThursdayCooked.BackgroundImageLayout = ImageLayout.Zoom;
+            cmdThursdayCooked.Cursor = Cursors.Hand;
+            cmdThursdayCooked.FlatAppearance.BorderSize = 0;
+            cmdThursdayCooked.FlatStyle = FlatStyle.Flat;
+            cmdThursdayCooked.Location = new Point(146, 244);
+            cmdThursdayCooked.Name = "cmdThursdayCooked";
+            cmdThursdayCooked.Size = new Size(50, 25);
+            cmdThursdayCooked.TabIndex = 11;
+            cmdThursdayCooked.UseVisualStyleBackColor = true;
+            cmdThursdayCooked.Visible = false;
+            cmdThursdayCooked.Click += cmdThursdayCooked_Click;
             // 
             // cmdWednesdayCooked
             // 
-            this.cmdWednesdayCooked.BackgroundImage = global::Recipe_Writer.Properties.Resources.recipeCooked;
-            this.cmdWednesdayCooked.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Zoom;
-            this.cmdWednesdayCooked.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.cmdWednesdayCooked.FlatAppearance.BorderSize = 0;
-            this.cmdWednesdayCooked.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.cmdWednesdayCooked.Location = new System.Drawing.Point(492, 113);
-            this.cmdWednesdayCooked.Name = "cmdWednesdayCooked";
-            this.cmdWednesdayCooked.Size = new System.Drawing.Size(50, 25);
-            this.cmdWednesdayCooked.TabIndex = 8;
-            this.cmdWednesdayCooked.UseVisualStyleBackColor = true;
-            this.cmdWednesdayCooked.Visible = false;
-            this.cmdWednesdayCooked.Click += new System.EventHandler(this.cmdWednesdayCooked_Click);
+            cmdWednesdayCooked.BackgroundImage = Resources.recipeCooked;
+            cmdWednesdayCooked.BackgroundImageLayout = ImageLayout.Zoom;
+            cmdWednesdayCooked.Cursor = Cursors.Hand;
+            cmdWednesdayCooked.FlatAppearance.BorderSize = 0;
+            cmdWednesdayCooked.FlatStyle = FlatStyle.Flat;
+            cmdWednesdayCooked.Location = new Point(492, 113);
+            cmdWednesdayCooked.Name = "cmdWednesdayCooked";
+            cmdWednesdayCooked.Size = new Size(50, 25);
+            cmdWednesdayCooked.TabIndex = 8;
+            cmdWednesdayCooked.UseVisualStyleBackColor = true;
+            cmdWednesdayCooked.Visible = false;
+            cmdWednesdayCooked.Click += cmdWednesdayCooked_Click;
             // 
             // cmdTuesdayCooked
             // 
-            this.cmdTuesdayCooked.BackgroundImage = global::Recipe_Writer.Properties.Resources.recipeCooked;
-            this.cmdTuesdayCooked.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Zoom;
-            this.cmdTuesdayCooked.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.cmdTuesdayCooked.FlatAppearance.BorderSize = 0;
-            this.cmdTuesdayCooked.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.cmdTuesdayCooked.Location = new System.Drawing.Point(322, 112);
-            this.cmdTuesdayCooked.Name = "cmdTuesdayCooked";
-            this.cmdTuesdayCooked.Size = new System.Drawing.Size(50, 25);
-            this.cmdTuesdayCooked.TabIndex = 5;
-            this.cmdTuesdayCooked.UseVisualStyleBackColor = true;
-            this.cmdTuesdayCooked.Visible = false;
-            this.cmdTuesdayCooked.Click += new System.EventHandler(this.cmdTuesdayCooked_Click);
+            cmdTuesdayCooked.BackgroundImage = Resources.recipeCooked;
+            cmdTuesdayCooked.BackgroundImageLayout = ImageLayout.Zoom;
+            cmdTuesdayCooked.Cursor = Cursors.Hand;
+            cmdTuesdayCooked.FlatAppearance.BorderSize = 0;
+            cmdTuesdayCooked.FlatStyle = FlatStyle.Flat;
+            cmdTuesdayCooked.Location = new Point(322, 112);
+            cmdTuesdayCooked.Name = "cmdTuesdayCooked";
+            cmdTuesdayCooked.Size = new Size(50, 25);
+            cmdTuesdayCooked.TabIndex = 5;
+            cmdTuesdayCooked.UseVisualStyleBackColor = true;
+            cmdTuesdayCooked.Visible = false;
+            cmdTuesdayCooked.Click += cmdTuesdayCooked_Click;
             // 
             // cmdMondayCooked
             // 
-            this.cmdMondayCooked.BackgroundImage = global::Recipe_Writer.Properties.Resources.recipeCooked;
-            this.cmdMondayCooked.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Zoom;
-            this.cmdMondayCooked.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.cmdMondayCooked.FlatAppearance.BorderSize = 0;
-            this.cmdMondayCooked.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.cmdMondayCooked.Location = new System.Drawing.Point(148, 113);
-            this.cmdMondayCooked.Name = "cmdMondayCooked";
-            this.cmdMondayCooked.Size = new System.Drawing.Size(50, 25);
-            this.cmdMondayCooked.TabIndex = 2;
-            this.cmdMondayCooked.UseVisualStyleBackColor = true;
-            this.cmdMondayCooked.Visible = false;
-            this.cmdMondayCooked.Click += new System.EventHandler(this.cmdMondayCooked_Click);
+            cmdMondayCooked.BackgroundImage = Resources.recipeCooked;
+            cmdMondayCooked.BackgroundImageLayout = ImageLayout.Zoom;
+            cmdMondayCooked.Cursor = Cursors.Hand;
+            cmdMondayCooked.FlatAppearance.BorderSize = 0;
+            cmdMondayCooked.FlatStyle = FlatStyle.Flat;
+            cmdMondayCooked.Location = new Point(148, 113);
+            cmdMondayCooked.Name = "cmdMondayCooked";
+            cmdMondayCooked.Size = new Size(50, 25);
+            cmdMondayCooked.TabIndex = 2;
+            cmdMondayCooked.UseVisualStyleBackColor = true;
+            cmdMondayCooked.Visible = false;
+            cmdMondayCooked.Click += cmdMondayCooked_Click;
             // 
             // cmdSaturdayCancelled
             // 
-            this.cmdSaturdayCancelled.BackgroundImage = global::Recipe_Writer.Properties.Resources.delete;
-            this.cmdSaturdayCancelled.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Zoom;
-            this.cmdSaturdayCancelled.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.cmdSaturdayCancelled.FlatAppearance.BorderSize = 0;
-            this.cmdSaturdayCancelled.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.cmdSaturdayCancelled.Location = new System.Drawing.Point(382, 244);
-            this.cmdSaturdayCancelled.Name = "cmdSaturdayCancelled";
-            this.cmdSaturdayCancelled.Size = new System.Drawing.Size(50, 25);
-            this.cmdSaturdayCancelled.TabIndex = 16;
-            this.cmdSaturdayCancelled.UseVisualStyleBackColor = true;
-            this.cmdSaturdayCancelled.Visible = false;
-            this.cmdSaturdayCancelled.Click += new System.EventHandler(this.cmdSaturdayCancelled_Click);
+            cmdSaturdayCancelled.BackgroundImage = Resources.delete;
+            cmdSaturdayCancelled.BackgroundImageLayout = ImageLayout.Zoom;
+            cmdSaturdayCancelled.Cursor = Cursors.Hand;
+            cmdSaturdayCancelled.FlatAppearance.BorderSize = 0;
+            cmdSaturdayCancelled.FlatStyle = FlatStyle.Flat;
+            cmdSaturdayCancelled.Location = new Point(382, 244);
+            cmdSaturdayCancelled.Name = "cmdSaturdayCancelled";
+            cmdSaturdayCancelled.Size = new Size(50, 25);
+            cmdSaturdayCancelled.TabIndex = 16;
+            cmdSaturdayCancelled.UseVisualStyleBackColor = true;
+            cmdSaturdayCancelled.Visible = false;
+            cmdSaturdayCancelled.Click += cmdSaturdayCancelled_Click;
             // 
             // cmdFridayCancelled
             // 
-            this.cmdFridayCancelled.BackgroundImage = global::Recipe_Writer.Properties.Resources.delete;
-            this.cmdFridayCancelled.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Zoom;
-            this.cmdFridayCancelled.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.cmdFridayCancelled.FlatAppearance.BorderSize = 0;
-            this.cmdFridayCancelled.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.cmdFridayCancelled.Location = new System.Drawing.Point(212, 244);
-            this.cmdFridayCancelled.Name = "cmdFridayCancelled";
-            this.cmdFridayCancelled.Size = new System.Drawing.Size(50, 25);
-            this.cmdFridayCancelled.TabIndex = 13;
-            this.cmdFridayCancelled.UseVisualStyleBackColor = true;
-            this.cmdFridayCancelled.Visible = false;
-            this.cmdFridayCancelled.Click += new System.EventHandler(this.cmdFridayCancelled_Click);
+            cmdFridayCancelled.BackgroundImage = Resources.delete;
+            cmdFridayCancelled.BackgroundImageLayout = ImageLayout.Zoom;
+            cmdFridayCancelled.Cursor = Cursors.Hand;
+            cmdFridayCancelled.FlatAppearance.BorderSize = 0;
+            cmdFridayCancelled.FlatStyle = FlatStyle.Flat;
+            cmdFridayCancelled.Location = new Point(212, 244);
+            cmdFridayCancelled.Name = "cmdFridayCancelled";
+            cmdFridayCancelled.Size = new Size(50, 25);
+            cmdFridayCancelled.TabIndex = 13;
+            cmdFridayCancelled.UseVisualStyleBackColor = true;
+            cmdFridayCancelled.Visible = false;
+            cmdFridayCancelled.Click += cmdFridayCancelled_Click;
             // 
             // cmdThursdayCancelled
             // 
-            this.cmdThursdayCancelled.BackgroundImage = global::Recipe_Writer.Properties.Resources.delete;
-            this.cmdThursdayCancelled.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Zoom;
-            this.cmdThursdayCancelled.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.cmdThursdayCancelled.FlatAppearance.BorderSize = 0;
-            this.cmdThursdayCancelled.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.cmdThursdayCancelled.Location = new System.Drawing.Point(35, 245);
-            this.cmdThursdayCancelled.Name = "cmdThursdayCancelled";
-            this.cmdThursdayCancelled.Size = new System.Drawing.Size(50, 25);
-            this.cmdThursdayCancelled.TabIndex = 10;
-            this.cmdThursdayCancelled.UseVisualStyleBackColor = true;
-            this.cmdThursdayCancelled.Visible = false;
-            this.cmdThursdayCancelled.Click += new System.EventHandler(this.cmdThursdayCancelled_Click);
+            cmdThursdayCancelled.BackgroundImage = Resources.delete;
+            cmdThursdayCancelled.BackgroundImageLayout = ImageLayout.Zoom;
+            cmdThursdayCancelled.Cursor = Cursors.Hand;
+            cmdThursdayCancelled.FlatAppearance.BorderSize = 0;
+            cmdThursdayCancelled.FlatStyle = FlatStyle.Flat;
+            cmdThursdayCancelled.Location = new Point(35, 245);
+            cmdThursdayCancelled.Name = "cmdThursdayCancelled";
+            cmdThursdayCancelled.Size = new Size(50, 25);
+            cmdThursdayCancelled.TabIndex = 10;
+            cmdThursdayCancelled.UseVisualStyleBackColor = true;
+            cmdThursdayCancelled.Visible = false;
+            cmdThursdayCancelled.Click += cmdThursdayCancelled_Click;
             // 
             // cmdSundayCancelled
             // 
-            this.cmdSundayCancelled.BackgroundImage = global::Recipe_Writer.Properties.Resources.delete;
-            this.cmdSundayCancelled.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Zoom;
-            this.cmdSundayCancelled.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.cmdSundayCancelled.FlatAppearance.BorderSize = 0;
-            this.cmdSundayCancelled.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.cmdSundayCancelled.Location = new System.Drawing.Point(35, 377);
-            this.cmdSundayCancelled.Name = "cmdSundayCancelled";
-            this.cmdSundayCancelled.Size = new System.Drawing.Size(50, 25);
-            this.cmdSundayCancelled.TabIndex = 19;
-            this.cmdSundayCancelled.UseVisualStyleBackColor = true;
-            this.cmdSundayCancelled.Visible = false;
-            this.cmdSundayCancelled.Click += new System.EventHandler(this.cmdSundayCancelled_Click);
+            cmdSundayCancelled.BackgroundImage = Resources.delete;
+            cmdSundayCancelled.BackgroundImageLayout = ImageLayout.Zoom;
+            cmdSundayCancelled.Cursor = Cursors.Hand;
+            cmdSundayCancelled.FlatAppearance.BorderSize = 0;
+            cmdSundayCancelled.FlatStyle = FlatStyle.Flat;
+            cmdSundayCancelled.Location = new Point(35, 377);
+            cmdSundayCancelled.Name = "cmdSundayCancelled";
+            cmdSundayCancelled.Size = new Size(50, 25);
+            cmdSundayCancelled.TabIndex = 19;
+            cmdSundayCancelled.UseVisualStyleBackColor = true;
+            cmdSundayCancelled.Visible = false;
+            cmdSundayCancelled.Click += cmdSundayCancelled_Click;
             // 
             // cmdWednesdayCancelled
             // 
-            this.cmdWednesdayCancelled.BackgroundImage = global::Recipe_Writer.Properties.Resources.delete;
-            this.cmdWednesdayCancelled.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Zoom;
-            this.cmdWednesdayCancelled.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.cmdWednesdayCancelled.FlatAppearance.BorderSize = 0;
-            this.cmdWednesdayCancelled.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.cmdWednesdayCancelled.Location = new System.Drawing.Point(382, 112);
-            this.cmdWednesdayCancelled.Name = "cmdWednesdayCancelled";
-            this.cmdWednesdayCancelled.Size = new System.Drawing.Size(50, 25);
-            this.cmdWednesdayCancelled.TabIndex = 7;
-            this.cmdWednesdayCancelled.UseVisualStyleBackColor = true;
-            this.cmdWednesdayCancelled.Visible = false;
-            this.cmdWednesdayCancelled.Click += new System.EventHandler(this.cmdWednesdayCancelled_Click);
+            cmdWednesdayCancelled.BackgroundImage = Resources.delete;
+            cmdWednesdayCancelled.BackgroundImageLayout = ImageLayout.Zoom;
+            cmdWednesdayCancelled.Cursor = Cursors.Hand;
+            cmdWednesdayCancelled.FlatAppearance.BorderSize = 0;
+            cmdWednesdayCancelled.FlatStyle = FlatStyle.Flat;
+            cmdWednesdayCancelled.Location = new Point(382, 112);
+            cmdWednesdayCancelled.Name = "cmdWednesdayCancelled";
+            cmdWednesdayCancelled.Size = new Size(50, 25);
+            cmdWednesdayCancelled.TabIndex = 7;
+            cmdWednesdayCancelled.UseVisualStyleBackColor = true;
+            cmdWednesdayCancelled.Visible = false;
+            cmdWednesdayCancelled.Click += cmdWednesdayCancelled_Click;
             // 
             // cmdTuesdayCancelled
             // 
-            this.cmdTuesdayCancelled.BackgroundImage = global::Recipe_Writer.Properties.Resources.delete;
-            this.cmdTuesdayCancelled.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Zoom;
-            this.cmdTuesdayCancelled.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.cmdTuesdayCancelled.FlatAppearance.BorderSize = 0;
-            this.cmdTuesdayCancelled.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.cmdTuesdayCancelled.Location = new System.Drawing.Point(212, 112);
-            this.cmdTuesdayCancelled.Name = "cmdTuesdayCancelled";
-            this.cmdTuesdayCancelled.Size = new System.Drawing.Size(50, 25);
-            this.cmdTuesdayCancelled.TabIndex = 4;
-            this.cmdTuesdayCancelled.UseVisualStyleBackColor = true;
-            this.cmdTuesdayCancelled.Visible = false;
-            this.cmdTuesdayCancelled.Click += new System.EventHandler(this.cmdTuesdayCancelled_Click);
+            cmdTuesdayCancelled.BackgroundImage = Resources.delete;
+            cmdTuesdayCancelled.BackgroundImageLayout = ImageLayout.Zoom;
+            cmdTuesdayCancelled.Cursor = Cursors.Hand;
+            cmdTuesdayCancelled.FlatAppearance.BorderSize = 0;
+            cmdTuesdayCancelled.FlatStyle = FlatStyle.Flat;
+            cmdTuesdayCancelled.Location = new Point(212, 112);
+            cmdTuesdayCancelled.Name = "cmdTuesdayCancelled";
+            cmdTuesdayCancelled.Size = new Size(50, 25);
+            cmdTuesdayCancelled.TabIndex = 4;
+            cmdTuesdayCancelled.UseVisualStyleBackColor = true;
+            cmdTuesdayCancelled.Visible = false;
+            cmdTuesdayCancelled.Click += cmdTuesdayCancelled_Click;
             // 
             // cmdMondayCancelled
             // 
-            this.cmdMondayCancelled.BackgroundImage = global::Recipe_Writer.Properties.Resources.delete;
-            this.cmdMondayCancelled.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Zoom;
-            this.cmdMondayCancelled.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.cmdMondayCancelled.FlatAppearance.BorderSize = 0;
-            this.cmdMondayCancelled.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.cmdMondayCancelled.Location = new System.Drawing.Point(35, 113);
-            this.cmdMondayCancelled.Name = "cmdMondayCancelled";
-            this.cmdMondayCancelled.Size = new System.Drawing.Size(50, 25);
-            this.cmdMondayCancelled.TabIndex = 1;
-            this.cmdMondayCancelled.UseVisualStyleBackColor = true;
-            this.cmdMondayCancelled.Visible = false;
-            this.cmdMondayCancelled.Click += new System.EventHandler(this.cmdMondayCancelled_Click);
+            cmdMondayCancelled.BackgroundImage = Resources.delete;
+            cmdMondayCancelled.BackgroundImageLayout = ImageLayout.Zoom;
+            cmdMondayCancelled.Cursor = Cursors.Hand;
+            cmdMondayCancelled.FlatAppearance.BorderSize = 0;
+            cmdMondayCancelled.FlatStyle = FlatStyle.Flat;
+            cmdMondayCancelled.Location = new Point(35, 113);
+            cmdMondayCancelled.Name = "cmdMondayCancelled";
+            cmdMondayCancelled.Size = new Size(50, 25);
+            cmdMondayCancelled.TabIndex = 1;
+            cmdMondayCancelled.UseVisualStyleBackColor = true;
+            cmdMondayCancelled.Visible = false;
+            cmdMondayCancelled.Click += cmdMondayCancelled_Click;
             // 
             // cmdValidate
             // 
-            this.cmdValidate.BackgroundImage = global::Recipe_Writer.Properties.Resources.validate;
-            this.cmdValidate.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Zoom;
-            this.cmdValidate.DialogResult = System.Windows.Forms.DialogResult.Cancel;
-            this.cmdValidate.FlatAppearance.BorderSize = 0;
-            this.cmdValidate.FlatAppearance.MouseDownBackColor = System.Drawing.Color.Transparent;
-            this.cmdValidate.FlatAppearance.MouseOverBackColor = System.Drawing.Color.Transparent;
-            this.cmdValidate.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.cmdValidate.Location = new System.Drawing.Point(453, 370);
-            this.cmdValidate.Name = "cmdValidate";
-            this.cmdValidate.Size = new System.Drawing.Size(36, 36);
-            this.cmdValidate.TabIndex = 21;
-            this.cmdValidate.UseVisualStyleBackColor = true;
-            this.cmdValidate.Click += new System.EventHandler(this.cmdValidate_Click);
+            cmdValidate.BackgroundImage = Resources.validate;
+            cmdValidate.BackgroundImageLayout = ImageLayout.Zoom;
+            cmdValidate.DialogResult = DialogResult.Cancel;
+            cmdValidate.FlatAppearance.BorderSize = 0;
+            cmdValidate.FlatAppearance.MouseDownBackColor = Color.Transparent;
+            cmdValidate.FlatAppearance.MouseOverBackColor = Color.Transparent;
+            cmdValidate.FlatStyle = FlatStyle.Flat;
+            cmdValidate.Location = new Point(453, 401);
+            cmdValidate.Name = "cmdValidate";
+            cmdValidate.Size = new Size(36, 36);
+            cmdValidate.TabIndex = 21;
+            cmdValidate.UseVisualStyleBackColor = true;
+            cmdValidate.Click += cmdValidate_Click;
             // 
             // nudMondayPortions
             // 
-            this.nudMondayPortions.Location = new System.Drawing.Point(92, 113);
-            this.nudMondayPortions.Maximum = new decimal(new int[] {
-            99,
-            0,
-            0,
-            0});
-            this.nudMondayPortions.Minimum = new decimal(new int[] {
-            1,
-            0,
-            0,
-            0});
-            this.nudMondayPortions.Name = "nudMondayPortions";
-            this.nudMondayPortions.Size = new System.Drawing.Size(50, 22);
-            this.nudMondayPortions.TabIndex = 30;
-            this.nudMondayPortions.Value = new decimal(new int[] {
-            2,
-            0,
-            0,
-            0});
-            this.nudMondayPortions.Visible = false;
-            this.nudMondayPortions.ValueChanged += new System.EventHandler(this.nudMondayPortions_ValueChanged);
+            nudMondayPortions.Location = new Point(92, 113);
+            nudMondayPortions.Maximum = new decimal(new int[] { 99, 0, 0, 0 });
+            nudMondayPortions.Minimum = new decimal(new int[] { 1, 0, 0, 0 });
+            nudMondayPortions.Name = "nudMondayPortions";
+            nudMondayPortions.Size = new Size(50, 27);
+            nudMondayPortions.TabIndex = 30;
+            nudMondayPortions.Value = new decimal(new int[] { 2, 0, 0, 0 });
+            nudMondayPortions.Visible = false;
+            nudMondayPortions.ValueChanged += nudMondayPortions_ValueChanged;
             // 
             // nudTuesdayPortions
             // 
-            this.nudTuesdayPortions.Location = new System.Drawing.Point(268, 111);
-            this.nudTuesdayPortions.Maximum = new decimal(new int[] {
-            99,
-            0,
-            0,
-            0});
-            this.nudTuesdayPortions.Minimum = new decimal(new int[] {
-            1,
-            0,
-            0,
-            0});
-            this.nudTuesdayPortions.Name = "nudTuesdayPortions";
-            this.nudTuesdayPortions.Size = new System.Drawing.Size(50, 22);
-            this.nudTuesdayPortions.TabIndex = 31;
-            this.nudTuesdayPortions.Value = new decimal(new int[] {
-            2,
-            0,
-            0,
-            0});
-            this.nudTuesdayPortions.Visible = false;
-            this.nudTuesdayPortions.ValueChanged += new System.EventHandler(this.nudTuesdayPortions_ValueChanged);
+            nudTuesdayPortions.Location = new Point(268, 111);
+            nudTuesdayPortions.Maximum = new decimal(new int[] { 99, 0, 0, 0 });
+            nudTuesdayPortions.Minimum = new decimal(new int[] { 1, 0, 0, 0 });
+            nudTuesdayPortions.Name = "nudTuesdayPortions";
+            nudTuesdayPortions.Size = new Size(50, 27);
+            nudTuesdayPortions.TabIndex = 31;
+            nudTuesdayPortions.Value = new decimal(new int[] { 2, 0, 0, 0 });
+            nudTuesdayPortions.Visible = false;
+            nudTuesdayPortions.ValueChanged += nudTuesdayPortions_ValueChanged;
             // 
             // nudWednesdayPortions
             // 
-            this.nudWednesdayPortions.Location = new System.Drawing.Point(439, 112);
-            this.nudWednesdayPortions.Maximum = new decimal(new int[] {
-            99,
-            0,
-            0,
-            0});
-            this.nudWednesdayPortions.Minimum = new decimal(new int[] {
-            1,
-            0,
-            0,
-            0});
-            this.nudWednesdayPortions.Name = "nudWednesdayPortions";
-            this.nudWednesdayPortions.Size = new System.Drawing.Size(50, 22);
-            this.nudWednesdayPortions.TabIndex = 32;
-            this.nudWednesdayPortions.Value = new decimal(new int[] {
-            2,
-            0,
-            0,
-            0});
-            this.nudWednesdayPortions.Visible = false;
-            this.nudWednesdayPortions.ValueChanged += new System.EventHandler(this.nudWednesdayPortions_ValueChanged);
+            nudWednesdayPortions.Location = new Point(439, 112);
+            nudWednesdayPortions.Maximum = new decimal(new int[] { 99, 0, 0, 0 });
+            nudWednesdayPortions.Minimum = new decimal(new int[] { 1, 0, 0, 0 });
+            nudWednesdayPortions.Name = "nudWednesdayPortions";
+            nudWednesdayPortions.Size = new Size(50, 27);
+            nudWednesdayPortions.TabIndex = 32;
+            nudWednesdayPortions.Value = new decimal(new int[] { 2, 0, 0, 0 });
+            nudWednesdayPortions.Visible = false;
+            nudWednesdayPortions.ValueChanged += nudWednesdayPortions_ValueChanged;
             // 
             // nudThursdayPortions
             // 
-            this.nudThursdayPortions.Location = new System.Drawing.Point(90, 244);
-            this.nudThursdayPortions.Maximum = new decimal(new int[] {
-            99,
-            0,
-            0,
-            0});
-            this.nudThursdayPortions.Minimum = new decimal(new int[] {
-            1,
-            0,
-            0,
-            0});
-            this.nudThursdayPortions.Name = "nudThursdayPortions";
-            this.nudThursdayPortions.Size = new System.Drawing.Size(50, 22);
-            this.nudThursdayPortions.TabIndex = 33;
-            this.nudThursdayPortions.Value = new decimal(new int[] {
-            2,
-            0,
-            0,
-            0});
-            this.nudThursdayPortions.Visible = false;
-            this.nudThursdayPortions.ValueChanged += new System.EventHandler(this.nudThursdayPortions_ValueChanged);
+            nudThursdayPortions.Location = new Point(90, 244);
+            nudThursdayPortions.Maximum = new decimal(new int[] { 99, 0, 0, 0 });
+            nudThursdayPortions.Minimum = new decimal(new int[] { 1, 0, 0, 0 });
+            nudThursdayPortions.Name = "nudThursdayPortions";
+            nudThursdayPortions.Size = new Size(50, 27);
+            nudThursdayPortions.TabIndex = 33;
+            nudThursdayPortions.Value = new decimal(new int[] { 2, 0, 0, 0 });
+            nudThursdayPortions.Visible = false;
+            nudThursdayPortions.ValueChanged += nudThursdayPortions_ValueChanged;
             // 
             // nudFridayPortions
             // 
-            this.nudFridayPortions.Location = new System.Drawing.Point(267, 244);
-            this.nudFridayPortions.Maximum = new decimal(new int[] {
-            99,
-            0,
-            0,
-            0});
-            this.nudFridayPortions.Minimum = new decimal(new int[] {
-            1,
-            0,
-            0,
-            0});
-            this.nudFridayPortions.Name = "nudFridayPortions";
-            this.nudFridayPortions.Size = new System.Drawing.Size(50, 22);
-            this.nudFridayPortions.TabIndex = 34;
-            this.nudFridayPortions.Value = new decimal(new int[] {
-            2,
-            0,
-            0,
-            0});
-            this.nudFridayPortions.Visible = false;
-            this.nudFridayPortions.ValueChanged += new System.EventHandler(this.nudFridayPortions_ValueChanged);
+            nudFridayPortions.Location = new Point(267, 244);
+            nudFridayPortions.Maximum = new decimal(new int[] { 99, 0, 0, 0 });
+            nudFridayPortions.Minimum = new decimal(new int[] { 1, 0, 0, 0 });
+            nudFridayPortions.Name = "nudFridayPortions";
+            nudFridayPortions.Size = new Size(50, 27);
+            nudFridayPortions.TabIndex = 34;
+            nudFridayPortions.Value = new decimal(new int[] { 2, 0, 0, 0 });
+            nudFridayPortions.Visible = false;
+            nudFridayPortions.ValueChanged += nudFridayPortions_ValueChanged;
             // 
             // nudSaturdayPortions
             // 
-            this.nudSaturdayPortions.Location = new System.Drawing.Point(439, 244);
-            this.nudSaturdayPortions.Maximum = new decimal(new int[] {
-            99,
-            0,
-            0,
-            0});
-            this.nudSaturdayPortions.Minimum = new decimal(new int[] {
-            1,
-            0,
-            0,
-            0});
-            this.nudSaturdayPortions.Name = "nudSaturdayPortions";
-            this.nudSaturdayPortions.Size = new System.Drawing.Size(50, 22);
-            this.nudSaturdayPortions.TabIndex = 35;
-            this.nudSaturdayPortions.Value = new decimal(new int[] {
-            2,
-            0,
-            0,
-            0});
-            this.nudSaturdayPortions.Visible = false;
-            this.nudSaturdayPortions.ValueChanged += new System.EventHandler(this.nudSaturdayPortions_ValueChanged);
+            nudSaturdayPortions.Location = new Point(439, 244);
+            nudSaturdayPortions.Maximum = new decimal(new int[] { 99, 0, 0, 0 });
+            nudSaturdayPortions.Minimum = new decimal(new int[] { 1, 0, 0, 0 });
+            nudSaturdayPortions.Name = "nudSaturdayPortions";
+            nudSaturdayPortions.Size = new Size(50, 27);
+            nudSaturdayPortions.TabIndex = 35;
+            nudSaturdayPortions.Value = new decimal(new int[] { 2, 0, 0, 0 });
+            nudSaturdayPortions.Visible = false;
+            nudSaturdayPortions.ValueChanged += nudSaturdayPortions_ValueChanged;
             // 
             // nudSundayPortions
             // 
-            this.nudSundayPortions.Location = new System.Drawing.Point(90, 377);
-            this.nudSundayPortions.Maximum = new decimal(new int[] {
-            99,
-            0,
-            0,
-            0});
-            this.nudSundayPortions.Minimum = new decimal(new int[] {
-            1,
-            0,
-            0,
-            0});
-            this.nudSundayPortions.Name = "nudSundayPortions";
-            this.nudSundayPortions.Size = new System.Drawing.Size(50, 22);
-            this.nudSundayPortions.TabIndex = 36;
-            this.nudSundayPortions.Value = new decimal(new int[] {
-            2,
-            0,
-            0,
-            0});
-            this.nudSundayPortions.Visible = false;
-            this.nudSundayPortions.ValueChanged += new System.EventHandler(this.nudSundayPortions_ValueChanged);
+            nudSundayPortions.Location = new Point(90, 377);
+            nudSundayPortions.Maximum = new decimal(new int[] { 99, 0, 0, 0 });
+            nudSundayPortions.Minimum = new decimal(new int[] { 1, 0, 0, 0 });
+            nudSundayPortions.Name = "nudSundayPortions";
+            nudSundayPortions.Size = new Size(50, 27);
+            nudSundayPortions.TabIndex = 36;
+            nudSundayPortions.Value = new decimal(new int[] { 2, 0, 0, 0 });
+            nudSundayPortions.Visible = false;
+            nudSundayPortions.ValueChanged += nudSundayPortions_ValueChanged;
             // 
             // frmMealPlanner
             // 
-            this.AutoScaleDimensions = new System.Drawing.SizeF(120F, 120F);
-            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Dpi;
-            this.CancelButton = this.cmdValidate;
-            this.ClientSize = new System.Drawing.Size(585, 425);
-            this.Controls.Add(this.nudSundayPortions);
-            this.Controls.Add(this.nudSaturdayPortions);
-            this.Controls.Add(this.nudFridayPortions);
-            this.Controls.Add(this.nudThursdayPortions);
-            this.Controls.Add(this.nudWednesdayPortions);
-            this.Controls.Add(this.nudTuesdayPortions);
-            this.Controls.Add(this.nudMondayPortions);
-            this.Controls.Add(this.cmdSundayCooked);
-            this.Controls.Add(this.cmdSaturdayCooked);
-            this.Controls.Add(this.cmdFridayCooked);
-            this.Controls.Add(this.cmdThursdayCooked);
-            this.Controls.Add(this.cmdWednesdayCooked);
-            this.Controls.Add(this.cmdTuesdayCooked);
-            this.Controls.Add(this.cmdMondayCooked);
-            this.Controls.Add(this.cmdSaturdayCancelled);
-            this.Controls.Add(this.cmdFridayCancelled);
-            this.Controls.Add(this.cmdThursdayCancelled);
-            this.Controls.Add(this.cmdSundayCancelled);
-            this.Controls.Add(this.cmdWednesdayCancelled);
-            this.Controls.Add(this.cmdTuesdayCancelled);
-            this.Controls.Add(this.cmdMondayCancelled);
-            this.Controls.Add(this.lblSunday);
-            this.Controls.Add(this.lblSaturday);
-            this.Controls.Add(this.lblFriday);
-            this.Controls.Add(this.lblThursday);
-            this.Controls.Add(this.lblWednesday);
-            this.Controls.Add(this.lblTuesday);
-            this.Controls.Add(this.lblMonday);
-            this.Controls.Add(this.lblSundayRecipe);
-            this.Controls.Add(this.lblSaturdayRecipe);
-            this.Controls.Add(this.lblFridayRecipe);
-            this.Controls.Add(this.lblThursdayRecipe);
-            this.Controls.Add(this.lblWednesdayRecipe);
-            this.Controls.Add(this.lblTuesdayRecipe);
-            this.Controls.Add(this.lblMondayRecipe);
-            this.Controls.Add(this.cmdValidate);
-            this.Controls.Add(this.lblHowToUse);
-            this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedToolWindow;
-            this.MaximizeBox = false;
-            this.MinimizeBox = false;
-            this.Name = "frmMealPlanner";
-            this.StartPosition = System.Windows.Forms.FormStartPosition.Manual;
-            this.Text = "Planificateur de repas";
-            this.TopMost = true;
-            this.Load += new System.EventHandler(this.frmMealPlanner_Load);
-            ((System.ComponentModel.ISupportInitialize)(this.nudMondayPortions)).EndInit();
-            ((System.ComponentModel.ISupportInitialize)(this.nudTuesdayPortions)).EndInit();
-            ((System.ComponentModel.ISupportInitialize)(this.nudWednesdayPortions)).EndInit();
-            ((System.ComponentModel.ISupportInitialize)(this.nudThursdayPortions)).EndInit();
-            ((System.ComponentModel.ISupportInitialize)(this.nudFridayPortions)).EndInit();
-            ((System.ComponentModel.ISupportInitialize)(this.nudSaturdayPortions)).EndInit();
-            ((System.ComponentModel.ISupportInitialize)(this.nudSundayPortions)).EndInit();
-            this.ResumeLayout(false);
+            AutoScaleDimensions = new SizeF(120F, 120F);
+            AutoScaleMode = AutoScaleMode.Dpi;
+            CancelButton = cmdValidate;
+            ClientSize = new Size(589, 458);
+            Controls.Add(nudSundayPortions);
+            Controls.Add(nudSaturdayPortions);
+            Controls.Add(nudFridayPortions);
+            Controls.Add(nudThursdayPortions);
+            Controls.Add(nudWednesdayPortions);
+            Controls.Add(nudTuesdayPortions);
+            Controls.Add(nudMondayPortions);
+            Controls.Add(cmdSundayCooked);
+            Controls.Add(cmdSaturdayCooked);
+            Controls.Add(cmdFridayCooked);
+            Controls.Add(cmdThursdayCooked);
+            Controls.Add(cmdWednesdayCooked);
+            Controls.Add(cmdTuesdayCooked);
+            Controls.Add(cmdMondayCooked);
+            Controls.Add(cmdSaturdayCancelled);
+            Controls.Add(cmdFridayCancelled);
+            Controls.Add(cmdThursdayCancelled);
+            Controls.Add(cmdSundayCancelled);
+            Controls.Add(cmdWednesdayCancelled);
+            Controls.Add(cmdTuesdayCancelled);
+            Controls.Add(cmdMondayCancelled);
+            Controls.Add(lblSunday);
+            Controls.Add(lblSaturday);
+            Controls.Add(lblFriday);
+            Controls.Add(lblThursday);
+            Controls.Add(lblWednesday);
+            Controls.Add(lblTuesday);
+            Controls.Add(lblMonday);
+            Controls.Add(lblSundayRecipe);
+            Controls.Add(lblSaturdayRecipe);
+            Controls.Add(lblFridayRecipe);
+            Controls.Add(lblThursdayRecipe);
+            Controls.Add(lblWednesdayRecipe);
+            Controls.Add(lblTuesdayRecipe);
+            Controls.Add(lblMondayRecipe);
+            Controls.Add(cmdValidate);
+            Controls.Add(lblHowToUse);
+            FormBorderStyle = FormBorderStyle.FixedToolWindow;
+            MaximizeBox = false;
+            MinimizeBox = false;
+            Name = "frmMealPlanner";
+            StartPosition = FormStartPosition.Manual;
+            Text = "Planificateur de repas";
+            TopMost = true;
+            Load += frmMealPlanner_Load;
+            ((System.ComponentModel.ISupportInitialize)nudMondayPortions).EndInit();
+            ((System.ComponentModel.ISupportInitialize)nudTuesdayPortions).EndInit();
+            ((System.ComponentModel.ISupportInitialize)nudWednesdayPortions).EndInit();
+            ((System.ComponentModel.ISupportInitialize)nudThursdayPortions).EndInit();
+            ((System.ComponentModel.ISupportInitialize)nudFridayPortions).EndInit();
+            ((System.ComponentModel.ISupportInitialize)nudSaturdayPortions).EndInit();
+            ((System.ComponentModel.ISupportInitialize)nudSundayPortions).EndInit();
+            ResumeLayout(false);
 
         }
 

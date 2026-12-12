@@ -29,116 +29,114 @@
         private void InitializeComponent()
         {
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(frmAddNewIngredientToRecipe));
-            this.lblNewIngredientName = new System.Windows.Forms.Label();
-            this.lblQtyIngredientNeeded = new System.Windows.Forms.Label();
-            this.txtQtyIngredientNeeded = new System.Windows.Forms.TextBox();
-            this.cmbIngredientsListedInDB = new System.Windows.Forms.ComboBox();
-            this.lblScaleAssociatedWithIngredientSelected = new System.Windows.Forms.Label();
-            this.cmdValidate = new System.Windows.Forms.Button();
-            this.cmdDelete = new System.Windows.Forms.Button();
-            this.SuspendLayout();
+            lblNewIngredientName = new Label();
+            lblQtyIngredientNeeded = new Label();
+            txtQtyIngredientNeeded = new TextBox();
+            cmbIngredientsListedInDB = new ComboBox();
+            lblScaleAssociatedWithIngredientSelected = new Label();
+            cmdValidate = new Button();
+            cmdDelete = new Button();
+            SuspendLayout();
             // 
             // lblNewIngredientName
             // 
-            this.lblNewIngredientName.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F);
-            this.lblNewIngredientName.Location = new System.Drawing.Point(28, 42);
-            this.lblNewIngredientName.Name = "lblNewIngredientName";
-            this.lblNewIngredientName.Size = new System.Drawing.Size(213, 22);
-            this.lblNewIngredientName.TabIndex = 5;
-            this.lblNewIngredientName.Text = "Nom de l\'ingrédient : ";
-            this.lblNewIngredientName.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
+            lblNewIngredientName.Font = new Font("Microsoft Sans Serif", 9F);
+            lblNewIngredientName.Location = new Point(28, 42);
+            lblNewIngredientName.Name = "lblNewIngredientName";
+            lblNewIngredientName.Size = new Size(213, 22);
+            lblNewIngredientName.TabIndex = 5;
+            lblNewIngredientName.Text = "Nom de l'ingrédient : ";
+            lblNewIngredientName.TextAlign = ContentAlignment.MiddleRight;
             // 
             // lblQtyIngredientNeeded
             // 
-            this.lblQtyIngredientNeeded.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F);
-            this.lblQtyIngredientNeeded.Location = new System.Drawing.Point(31, 95);
-            this.lblQtyIngredientNeeded.Name = "lblQtyIngredientNeeded";
-            this.lblQtyIngredientNeeded.Size = new System.Drawing.Size(210, 18);
-            this.lblQtyIngredientNeeded.TabIndex = 6;
-            this.lblQtyIngredientNeeded.Text = "Quantité nécessaire : ";
-            this.lblQtyIngredientNeeded.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
+            lblQtyIngredientNeeded.Font = new Font("Microsoft Sans Serif", 9F);
+            lblQtyIngredientNeeded.Location = new Point(31, 95);
+            lblQtyIngredientNeeded.Name = "lblQtyIngredientNeeded";
+            lblQtyIngredientNeeded.Size = new Size(210, 18);
+            lblQtyIngredientNeeded.TabIndex = 6;
+            lblQtyIngredientNeeded.Text = "Quantité nécessaire : ";
+            lblQtyIngredientNeeded.TextAlign = ContentAlignment.MiddleRight;
             // 
             // txtQtyIngredientNeeded
             // 
-            this.txtQtyIngredientNeeded.Location = new System.Drawing.Point(283, 91);
-            this.txtQtyIngredientNeeded.Name = "txtQtyIngredientNeeded";
-            this.txtQtyIngredientNeeded.Size = new System.Drawing.Size(100, 22);
-            this.txtQtyIngredientNeeded.TabIndex = 1;
+            txtQtyIngredientNeeded.Location = new Point(283, 91);
+            txtQtyIngredientNeeded.Name = "txtQtyIngredientNeeded";
+            txtQtyIngredientNeeded.Size = new Size(100, 27);
+            txtQtyIngredientNeeded.TabIndex = 1;
             // 
             // cmbIngredientsListedInDB
             // 
-            this.cmbIngredientsListedInDB.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
-            this.cmbIngredientsListedInDB.FormattingEnabled = true;
-            this.cmbIngredientsListedInDB.Location = new System.Drawing.Point(249, 40);
-            this.cmbIngredientsListedInDB.Name = "cmbIngredientsListedInDB";
-            this.cmbIngredientsListedInDB.Size = new System.Drawing.Size(249, 24);
-            this.cmbIngredientsListedInDB.TabIndex = 7;
-            this.cmbIngredientsListedInDB.SelectedIndexChanged += new System.EventHandler(this.cmbIngredientsList_SelectedIndexChanged);
+            cmbIngredientsListedInDB.DropDownStyle = ComboBoxStyle.DropDownList;
+            cmbIngredientsListedInDB.FormattingEnabled = true;
+            cmbIngredientsListedInDB.Location = new Point(249, 40);
+            cmbIngredientsListedInDB.Name = "cmbIngredientsListedInDB";
+            cmbIngredientsListedInDB.Size = new Size(249, 28);
+            cmbIngredientsListedInDB.TabIndex = 7;
+            cmbIngredientsListedInDB.SelectedIndexChanged += cmbIngredientsList_SelectedIndexChanged;
             // 
             // lblScaleAssociatedWithIngredientSelected
             // 
-            this.lblScaleAssociatedWithIngredientSelected.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F);
-            this.lblScaleAssociatedWithIngredientSelected.Location = new System.Drawing.Point(393, 91);
-            this.lblScaleAssociatedWithIngredientSelected.Name = "lblScaleAssociatedWithIngredientSelected";
-            this.lblScaleAssociatedWithIngredientSelected.Size = new System.Drawing.Size(70, 22);
-            this.lblScaleAssociatedWithIngredientSelected.TabIndex = 8;
+            lblScaleAssociatedWithIngredientSelected.Font = new Font("Microsoft Sans Serif", 9F);
+            lblScaleAssociatedWithIngredientSelected.Location = new Point(393, 91);
+            lblScaleAssociatedWithIngredientSelected.Name = "lblScaleAssociatedWithIngredientSelected";
+            lblScaleAssociatedWithIngredientSelected.Size = new Size(70, 22);
+            lblScaleAssociatedWithIngredientSelected.TabIndex = 8;
             // 
             // cmdValidate
             // 
-            this.cmdValidate.BackgroundImage = global::Recipe_Writer.Properties.Resources.validate;
-            this.cmdValidate.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Zoom;
-            this.cmdValidate.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.cmdValidate.Enabled = false;
-            this.cmdValidate.FlatAppearance.BorderSize = 0;
-            this.cmdValidate.FlatAppearance.MouseDownBackColor = System.Drawing.Color.Transparent;
-            this.cmdValidate.FlatAppearance.MouseOverBackColor = System.Drawing.Color.Transparent;
-            this.cmdValidate.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.cmdValidate.Location = new System.Drawing.Point(469, 141);
-            this.cmdValidate.Name = "cmdValidate";
-            this.cmdValidate.Size = new System.Drawing.Size(34, 32);
-            this.cmdValidate.TabIndex = 4;
-            this.cmdValidate.UseVisualStyleBackColor = true;
-            this.cmdValidate.Click += new System.EventHandler(this.cmdValidate_Click);
+            cmdValidate.BackgroundImage = Resources.validate;
+            cmdValidate.BackgroundImageLayout = ImageLayout.Zoom;
+            cmdValidate.Cursor = Cursors.Hand;
+            cmdValidate.Enabled = false;
+            cmdValidate.FlatAppearance.BorderSize = 0;
+            cmdValidate.FlatAppearance.MouseDownBackColor = Color.Transparent;
+            cmdValidate.FlatAppearance.MouseOverBackColor = Color.Transparent;
+            cmdValidate.FlatStyle = FlatStyle.Flat;
+            cmdValidate.Location = new Point(469, 141);
+            cmdValidate.Name = "cmdValidate";
+            cmdValidate.Size = new Size(34, 32);
+            cmdValidate.TabIndex = 4;
+            cmdValidate.UseVisualStyleBackColor = true;
+            cmdValidate.Click += cmdValidate_Click;
             // 
             // cmdDelete
             // 
-            this.cmdDelete.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("cmdDelete.BackgroundImage")));
-            this.cmdDelete.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Zoom;
-            this.cmdDelete.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.cmdDelete.DialogResult = System.Windows.Forms.DialogResult.Cancel;
-            this.cmdDelete.FlatAppearance.BorderSize = 0;
-            this.cmdDelete.FlatAppearance.MouseDownBackColor = System.Drawing.Color.Transparent;
-            this.cmdDelete.FlatAppearance.MouseOverBackColor = System.Drawing.Color.Transparent;
-            this.cmdDelete.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.cmdDelete.Location = new System.Drawing.Point(414, 141);
-            this.cmdDelete.Name = "cmdDelete";
-            this.cmdDelete.Size = new System.Drawing.Size(34, 32);
-            this.cmdDelete.TabIndex = 3;
-            this.cmdDelete.UseVisualStyleBackColor = true;
-            this.cmdDelete.Click += new System.EventHandler(this.cmdDelete_Click);
+            cmdDelete.BackgroundImage = (Image)resources.GetObject("cmdDelete.BackgroundImage");
+            cmdDelete.BackgroundImageLayout = ImageLayout.Zoom;
+            cmdDelete.Cursor = Cursors.Hand;
+            cmdDelete.DialogResult = DialogResult.Cancel;
+            cmdDelete.FlatAppearance.BorderSize = 0;
+            cmdDelete.FlatStyle = FlatStyle.Flat;
+            cmdDelete.Location = new Point(414, 141);
+            cmdDelete.Name = "cmdDelete";
+            cmdDelete.Size = new Size(34, 32);
+            cmdDelete.TabIndex = 3;
+            cmdDelete.UseVisualStyleBackColor = true;
+            cmdDelete.Click += cmdDelete_Click;
             // 
             // frmAddNewIngredientToRecipe
             // 
-            this.AutoScaleDimensions = new System.Drawing.SizeF(120F, 120F);
-            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Dpi;
-            this.CancelButton = this.cmdDelete;
-            this.ClientSize = new System.Drawing.Size(549, 195);
-            this.Controls.Add(this.lblScaleAssociatedWithIngredientSelected);
-            this.Controls.Add(this.cmbIngredientsListedInDB);
-            this.Controls.Add(this.txtQtyIngredientNeeded);
-            this.Controls.Add(this.lblQtyIngredientNeeded);
-            this.Controls.Add(this.lblNewIngredientName);
-            this.Controls.Add(this.cmdDelete);
-            this.Controls.Add(this.cmdValidate);
-            this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedDialog;
-            this.MaximizeBox = false;
-            this.MinimizeBox = false;
-            this.Name = "frmAddNewIngredientToRecipe";
-            this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
-            this.Text = "Ajout d\'un nouvel ingrédient à la recette";
-            this.Load += new System.EventHandler(this.frmNewIngredient_Load);
-            this.ResumeLayout(false);
-            this.PerformLayout();
+            AutoScaleDimensions = new SizeF(120F, 120F);
+            AutoScaleMode = AutoScaleMode.Dpi;
+            CancelButton = cmdDelete;
+            ClientSize = new Size(549, 195);
+            Controls.Add(lblScaleAssociatedWithIngredientSelected);
+            Controls.Add(cmbIngredientsListedInDB);
+            Controls.Add(txtQtyIngredientNeeded);
+            Controls.Add(lblQtyIngredientNeeded);
+            Controls.Add(lblNewIngredientName);
+            Controls.Add(cmdDelete);
+            Controls.Add(cmdValidate);
+            FormBorderStyle = FormBorderStyle.FixedDialog;
+            MaximizeBox = false;
+            MinimizeBox = false;
+            Name = "frmAddNewIngredientToRecipe";
+            StartPosition = FormStartPosition.CenterScreen;
+            Text = "Ajout d'un nouvel ingrédient à la recette";
+            Load += frmNewIngredient_Load;
+            ResumeLayout(false);
+            PerformLayout();
 
         }
 

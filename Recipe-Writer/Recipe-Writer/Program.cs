@@ -1,27 +1,19 @@
-﻿/// <file>Program.cs</file>
-/// <author>Laurent Barraud</author>
-/// <version>1.2.2</version>
-/// <date>November 29th 2026</date>
-
-using Recipe_Writer.Properties;
-using System;
 using System.Globalization;
-using System.IO;
-using System.Threading;
-using System.Windows.Forms;
 
 namespace Recipe_Writer
 {
-    static class Program
+    internal static class Program
     {
         public static ApplicationContext appContext;
         public static DBConnection DbConn;
 
+        /// <summary>
+        ///  The main entry point for the application.
+        /// </summary>
         [STAThread]
         static void Main()
         {
-            Application.EnableVisualStyles();
-            Application.SetCompatibleTextRenderingDefault(false);
+            ApplicationConfiguration.Initialize();
 
             ApplyLocalization();
 
@@ -62,7 +54,7 @@ namespace Recipe_Writer
             if (!File.Exists(dbPath))
             {
                 MessageBox.Show(strings.DBfileNotFound + "\n" + strings.DBWillBeBuiltWithInitialData,
-                    "Information", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                    strings.Information, MessageBoxButtons.OK, MessageBoxIcon.Information);
 
                 DbConn.CreateFile();
                 DbConn.Open();
@@ -77,7 +69,7 @@ namespace Recipe_Writer
             if (!isDBValid)
             {
                 MessageBox.Show(strings.ErrorDatabaseCorrupted + "\n" + strings.DBWillBeBuiltWithInitialData,
-                    "Information", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                    strings.Information, MessageBoxButtons.OK, MessageBoxIcon.Information);
 
                 DbConn.CreateTables();
                 DbConn.InsertInitialData();

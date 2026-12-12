@@ -1,10 +1,11 @@
 ﻿/// <file>frmEditRecipeTitle.cs</file>
 /// <author>Laurent Barraud</author>
-/// <version>1.2.2</version>
-/// <date>November 29th 2026</date>
+/// <version>1.2.3</version>
+/// <date>December 12th 2026</date>
 
 using System;
 using System.Collections.Generic;
+using System.ComponentModel;
 using System.Linq;
 using System.Windows.Forms;
 
@@ -20,23 +21,28 @@ namespace Recipe_Writer
         private int recipeCompletionTime = 0;
         private int lowBudgetStatus = 0;
 
+        [DesignerSerializationVisibility(DesignerSerializationVisibility.Hidden)]
         public int IdRecipeToEdit
         {
             get { return idRecipeToEdit; }
             set { idRecipeToEdit = value; }
         }
+
+        [DesignerSerializationVisibility(DesignerSerializationVisibility.Hidden)]
         public string RecipeTitleToEdit
         {
             get { return recipeTitleToEdit; }
             set { recipeTitleToEdit = value; }
         }
-
+        
+        [DesignerSerializationVisibility(DesignerSerializationVisibility.Hidden)]
         public int RecipeCompletionTime
         {
             get { return recipeCompletionTime; }
             set { recipeCompletionTime = value; }
         }
 
+        [DesignerSerializationVisibility(DesignerSerializationVisibility.Hidden)]
         public int LowBudgetStatus
         {
             get { return lowBudgetStatus; }

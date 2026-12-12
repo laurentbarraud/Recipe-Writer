@@ -210,7 +210,7 @@ Feel free to contact me
 for any improvement or bug report.</value>
   </data>
   <data name="LicenceVersion" xml:space="preserve">
-    <value>v.1.2.1 - august 2026</value>
+    <value>v.1.2.3 - december 2026</value>
   </data>
   <data name="LicenceAuthor" xml:space="preserve">
     <value>Created by Laurent Barraud.</value>
@@ -457,5 +457,62 @@ for any improvement or bug report.</value>
   </data>
   <data name="ToolStripMenuItemDeleteIngredient" xml:space="preserve">
     <value>Delete</value>
+  </data>
+  <data name="SearchByIngredients" xml:space="preserve">
+    <value>Search by ingredients</value>
+  </data>
+  <data name="SearchIngredient1" xml:space="preserve">
+    <value>Ingredient 1</value>
+  </data>
+  <data name="SearchIngredient2" xml:space="preserve">
+    <value>Ingredient 2</value>
+  </data>
+  <data name="SearchIngredient3" xml:space="preserve">
+    <value>Ingredient 3</value>
+  </data>
+  <data name="FilterRecipesForSmallBudget" xml:space="preserve">
+    <value>Budget-friendly recipes</value>
+  </data>
+  <data name="FilterRecipesForThreeStars" xml:space="preserve">
+    <value>3-star recipes</value>
+  </data>
+  <data name="DataInsertionScriptNotFound" xml:space="preserve">
+    <value>Data insertion script not found.</value>
+  </data>
+  <data name="TableCreationScriptNotFound" xml:space="preserve">
+    <value>Table creation script not found.</value>
+  </data>
+  <data name="DatabaseIntegrityCheckFailed" xml:space="preserve">
+    <value>Database integrity check failed: {0}</value>
+  </data>
+  <data name="ErrorReorganizingIDs" xml:space="preserve">
+    <value>An error occurred while reorganizing IDs: {0}</value>
+  </data>
+  <data name="ErrorDeletingIngredientFromRecipe" xml:space="preserve">
+    <value>Error while deleting the ingredient from the recipe: {0}</value>
+  </data>
+  <data name="ErrorDeletingIngredient" xml:space="preserve">
+    <value>Error while deleting the ingredient: {0}</value>
+  </data>
+  <data name="ErrorOffsettingColumnValues" xml:space="preserve">
+    <value>An error occurred while offsetting column values: {0}</value>
+  </data>
+  <data name="Information" xml:space="preserve">
+    <value>Information</value>
+  </data>
+  <data name="ErrorInvalidIngredientQuantity" xml:space="preserve">
+    <value>Please enter a valid decimal number for the ingredient quantity.</value>
+  </data>
+  <data name="ErrorInstructionInsert" xml:space="preserve">
+    <value>An error occurred while adding the instruction: {0}</value>
+  </data>
+  <data name="ImportIngredientsAndRecipes" xml:space="preserve">
+    <value>Import ingredients and recipes</value>
+  </data>
+  <data name="ExportAllIngredientsAndRecipes" xml:space="preserve">
+    <value>Export all ingredients and recipes</value>
+  </data>
+  <data name="DeleteAllIngredientsAndRecipes" xml:space="preserve">
+    <value>Delete all ingredients and recipes</value>
   </data>
 </root>
