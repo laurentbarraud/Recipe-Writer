@@ -29,7 +29,7 @@ Developed as a school project for the final examination of the Computer Speciali
 - 🥣 When a planned meal has been cooked, a "Prepared" button lets you deduct each used ingredient quantities from the inventory  
 - 📝 Add your own recipes with your illustration and instructions
 - 🍄 Add your own custom ingredients
-- 🌐 Localized in English, French and Spanish.
+- 🌐 Localized in French, Spanish and English.
   
 ### How to Run
 
@@ -40,6 +40,6 @@ Developed as a school project for the final examination of the Computer Speciali
 ### Download
 
 Go to the [Releases](https://github.com/laurentbarraud/Recipe-Writer/releases/) section to download a ready-to-use installer,  
-designed for x64-based Windows systems (Windows 7 and above). 
+designed for x64-based Windows systems. 
 
 If you find this project useful or inspiring, feel free to drop a star — it’s always appreciated.
