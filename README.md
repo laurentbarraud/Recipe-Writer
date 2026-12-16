@@ -43,7 +43,6 @@ Developed as a school project for the final examination of the Computer Speciali
 
 ### Download
 
-Go to the [Releases](https://github.com/laurentbarraud/Recipe-Writer/releases/) section to download a ready-to-use installer,  
-designed for x64-based Windows systems. 
+Go to the [Releases](https://github.com/laurentbarraud/Recipe-Writer/releases/) section to download a packaged setup. Recommended if you prefer testing without installing Visual Studio.
 
 If you find this project useful or inspiring, feel free to drop a star — it’s always appreciated.
