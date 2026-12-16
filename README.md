@@ -33,9 +33,13 @@ Developed as a school project for the final examination of the Computer Speciali
   
 ### How to Run
 
-- Clone the repository using Git
-- Open the solution (.sln) file in Visual Studio 2022
-- Build the project with Ctrl+B then run it.
+- Click on the green Code button of this page and copy the link .git
+- Open Visual Studio 2026
+- Click on Clone a repository
+- Paste the .git link into repository location and click on Clone button
+- Once the project is loaded, switch the build configuration to Release in the top toolbar
+- Build the project with Ctrl+B
+- Run it.
 
 ### Download
 
