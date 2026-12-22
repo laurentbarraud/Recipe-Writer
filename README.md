@@ -10,6 +10,8 @@ Data storage is powered by a local SQLite database.
 <img src="https://raw.githubusercontent.com/laurentbarraud/Recipe-Writer/refs/heads/master/Recipe-Writer/Recipe-Writer/doc/recipe-writer-screenshot.jpg" width="500" alt="Screenshot of the main form">
 </p>
 
+Start by typing keywords above to search titles. 
+
 <p align="center">
 <img src="https://raw.githubusercontent.com/laurentbarraud/Recipe-Writer/refs/heads/master/Recipe-Writer/Recipe-Writer/doc/recipe-writer-inventory-screenshot.jpg" width="500" alt="Screenshot of the inventory showing ingredient management tabs">
 </p>
@@ -33,7 +35,7 @@ Developed as a school project for the final examination of the Computer Speciali
   
 ### How to Run
 
-- Click on the green Code button of this page and copy the link .git
+- Click on the green Code button of this page and copy the .git link
 - Open Visual Studio 2026
 - Click on Clone a repository
 - Paste the .git link into repository location and click on Clone button
