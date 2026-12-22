@@ -10,8 +10,6 @@ Data storage is powered by a local SQLite database.
 <img src="https://raw.githubusercontent.com/laurentbarraud/Recipe-Writer/refs/heads/master/Recipe-Writer/Recipe-Writer/doc/recipe-writer-screenshot.jpg" width="500" alt="Screenshot of the main form">
 </p>
 
-Start by typing keywords above to search titles. 
-
 <p align="center">
 <img src="https://raw.githubusercontent.com/laurentbarraud/Recipe-Writer/refs/heads/master/Recipe-Writer/Recipe-Writer/doc/recipe-writer-inventory-screenshot.jpg" width="500" alt="Screenshot of the inventory showing ingredient management tabs">
 </p>
